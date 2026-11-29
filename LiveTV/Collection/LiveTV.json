@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28 12:12:07",
+  "date": "2026-11-29 11:31:45",
   "channels": {
     "news": [
       {
@@ -325,11 +325,32 @@
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tgcom24/live.livx/playlist.m3u8"
       },
       {
-        "name": "7info",
+        "name": "7info HD",
         "logo": "https://i.imgur.com/jcl1nNR.png",
         "group": "news",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8"
+      },
+      {
+        "name": "France24 spanish HD",
+        "logo": "https://picserve.netplus.ch/channels/france24.png",
+        "group": "news",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8"
+      },
+      {
+        "name": "BFM TV HD",
+        "logo": "https://picserve.netplus.ch/channels/bfmtv.png",
+        "group": "news",
+        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/bfmtv/browser-HLS8/bfmtv.m3u8"
+      },
+      {
+        "name": "sky news",
+        "logo": "https://picserve.netplus.ch/channels/skynews.png",
+        "group": "news",
+        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/skynews/browser-HLS8/skynews.m3u8"
       }
     ],
     "Generalist": [
@@ -451,6 +472,69 @@
         "group": "Generalist",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8"
+      },
+      {
+        "name": "TF1 CH HD",
+        "logo": "https://picserve.netplus.ch/channels/tf1hd.png",
+        "group": "Generalist",
+        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/tf1hd/browser-HLS8/tf1hd.m3u8"
+      },
+      {
+        "name": "France2 HD",
+        "logo": "https://picserve.netplus.ch/channels/france2hd.png",
+        "group": "Generalist",
+        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/france2hd/browser-HLS8/france2hd.m3u8"
+      },
+      {
+        "name": "France3 HD",
+        "logo": "https://picserve.netplus.ch/channels/france3hd.png",
+        "group": "Generalist",
+        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/france3hd/browser-HLS8/france3hd.m3u8"
+      },
+      {
+        "name": "M6 CH HD",
+        "logo": "https://picserve.netplus.ch/channels/m6hd.png",
+        "group": "Generalist",
+        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/m6hd/browser-HLS8/m6hd.m3u8"
+      },
+      {
+        "name": "TMC HD",
+        "logo": "https://picserve.netplus.ch/channels/tmc.png",
+        "group": "Generalist",
+        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/tmc/browser-HLS8/tmc.m3u8"
+      },
+      {
+        "name": "W9 HD",
+        "logo": "https://picserve.netplus.ch/channels/w9.png",
+        "group": "Generalist",
+        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/w9/browser-HLS8/w9.m3u8"
+      },
+      {
+        "name": "TFX HD",
+        "logo": "https://picserve.netplus.ch/channels/nt1.png",
+        "group": "Generalist",
+        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/nt1/browser-HLS8/nt1.m3u8"
+      },
+      {
+        "name": "T18 HD",
+        "logo": "https://picserve.netplus.ch/channels/t18.png",
+        "group": "Generalist",
+        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/t18/browser-HLS8/t18.m3u8"
+      },
+      {
+        "name": "CSTAR HD",
+        "logo": "https://picserve.netplus.ch/channels/d17.png",
+        "group": "Generalist",
+        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/d17/browser-HLS8/d17.m3u8"
       }
     ],
     "regional": [
@@ -1376,18 +1460,39 @@
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8"
       },
       {
-        "name": "Benin web TV",
+        "name": "Benin web TV HD",
         "logo": "https://i.imgur.com/CYy4n0N.png",
         "group": "generalist",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://stream.beninwebtv.bj/2/live/stream.m3u8"
       },
       {
-        "name": "sene web",
+        "name": "sene web HD",
         "logo": "https://i.imgur.com/i9P2qjs.png",
         "group": "generalist",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://vdo2.pro-fhi.net:3297/stream/play.m3u8"
+      },
+      {
+        "name": "arte F HD",
+        "logo": "https://picserve.netplus.ch/channels/artehd.png",
+        "group": "generalist",
+        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/artehd/browser-HLS8/artehd.m3u8"
+      },
+      {
+        "name": "CANALE Italia",
+        "logo": "https://picserve.netplus.ch/channels/canaleit.png",
+        "group": "generalist",
+        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
+        "url": "https://liveac115b.b-cdn.net/canale1.smil/m.m3u8"
+      },
+      {
+        "name": "channel4 HD",
+        "logo": "https://picserve.netplus.ch/channels/channel4.png",
+        "group": "generalist",
+        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/channel4/browser-HLS8/channel4.m3u8"
       }
     ],
     "movies/documentary": [
@@ -1487,6 +1592,13 @@
         "group": "documentary",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8"
+      },
+      {
+        "name": "TOUTE L'HISTOIRE HD",
+        "logo": "https://thumb.wikimedia.org/wikipedia/fr/thumb/c/c2/Toute_l%27Histoire_%282013%29.svg/120px-Toute_l%27Histoire_%282013%29.svg.png",
+        "group": "documentary",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8"
       }
     ],
     "sport": [
@@ -1638,11 +1750,18 @@
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8"
       },
       {
-        "name": "MGGTV",
-        "logo": "https://freebox.cdn.scw.iliad.fr/large_MGGTV_LOGO_Vertical_81d21eee36.png",
+        "name": "MGGTV HD",
+        "logo": "https://freebox.cdn.scw.iliad.fr/small_MGGTV_LOGO_Vertical_81d21eee36.png",
         "group": "sport",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8"
+      },
+      {
+        "name": "La chaine L'EQUIPE",
+        "logo": "https://picserve.netplus.ch/channels/lequipe21.png",
+        "group": "sport",
+        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/lequipe21/browser-HLS8/lequipe21.m3u8"
       }
     ],
     "series": [
@@ -1666,6 +1785,13 @@
         "group": "series",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://viamotionhsi.netplus.ch/live/eds/starhd/browser-HLS8/starhd.m3u8"
+      },
+      {
+        "name": "Serie Club HD",
+        "logo": "https://thumb.wikimedia.org/wikipedia/fr/thumb/4/4c/Serieclub_%282012%29.svg/120px-Serieclub_%282012%29.svg.png",
+        "group": "series",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8"
       }
     ],
     "movies": [
@@ -1763,7 +1889,7 @@
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8"
       },
       {
-        "name": "Benin TV Junior",
+        "name": "Benin TV Junior HD",
         "logo": "https://i.imgur.com/pxFamLr.png",
         "group": "cartoons",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
@@ -1909,18 +2035,18 @@
         "url": "https://799d3689.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/V2Vkb1RWLWV1X01vdmllTXVzaWNieVN0aW5ncmF5X0hMUw/f03a879d-41f6-4bf1-9e9d-c0985374a99a/3.m3u8"
       },
       {
-        "name": "dJazz STINGRAY HD",
+        "name": "STINGRAY djazz HD",
         "logo": "https://www.stingray.com/wp-content/uploads/2024/01/stingray_djazz.svg",
         "group": "music",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://8af87da5.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/V2Vkb1RWLWV1X1N0aW5ncmF5REpBWlpfSExT/a1941365-77da-4bb2-98b2-307abbb35d4e/3.m3u8"
       },
       {
-        "name": "Classica STINGRAY HD",
+        "name": "STINGRAY classica HD",
         "logo": "https://www.stingray.com/wp-content/uploads/2024/01/stingray_classica.svg",
         "group": "music",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://3b388da9.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/V2Vkb1RWLWV1X1N0aW5ncmF5Q2xhc3NpY2FfSExT/4547056c-4a43-4209-b017-81137f725997/3.m3u8"
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/stingray_classica/live.livx/playlist.m3u8"
       },
       {
         "name": "TRACE BRASIL HD",
@@ -1995,6 +2121,20 @@
         "group": "religion",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://streamcdnm1-a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/chunklist_b3392000.m3u8"
+      },
+      {
+        "name": "Daystar TV HD",
+        "logo": "https://i.imgur.com/uVdKHMG.png",
+        "group": "religion",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8"
+      },
+      {
+        "name": "kto HD",
+        "logo": "https://picserve.netplus.ch/channels/kto.png",
+        "group": "religion",
+        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/kto/browser-HLS8/kto.m3u8"
       }
     ],
     "Religion": [
@@ -2729,13 +2869,6 @@
         "group": "IT generalist",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8"
-      },
-      {
-        "name": "CANALE Italia",
-        "logo": "https://picserve.netplus.ch/channels/canaleit.png",
-        "group": "IT generalist",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://liveac115b.b-cdn.net/canale1.smil/m.m3u8"
       }
     ],
     "Lifestyle": [
@@ -2797,13 +2930,6 @@
         "group": "FR generalist",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8"
-      },
-      {
-        "name": "arte F HD",
-        "logo": "https://picserve.netplus.ch/channels/artehd.png",
-        "group": "FR generalist",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/artehd/browser-HLS8/artehd.m3u8"
       }
     ],
     "auto moto": [
@@ -2849,132 +2975,22 @@
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/playlist.m3u8"
       }
     ],
-    "FR Generalist": [
-      {
-        "name": "TF1 CH HD",
-        "logo": "https://picserve.netplus.ch/channels/tf1hd.png",
-        "group": "FR Generalist",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/tf1hd/browser-HLS8/tf1hd.m3u8"
-      },
-      {
-        "name": "France2 HD",
-        "logo": "https://picserve.netplus.ch/channels/france2hd.png",
-        "group": "FR Generalist",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/france2hd/browser-HLS8/france2hd.m3u8"
-      },
-      {
-        "name": "France3 HD",
-        "logo": "https://picserve.netplus.ch/channels/france3hd.png",
-        "group": "FR Generalist",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/france3hd/browser-HLS8/france3hd.m3u8"
-      },
-      {
-        "name": "M6 CH HD",
-        "logo": "https://picserve.netplus.ch/channels/m6hd.png",
-        "group": "FR Generalist",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/m6hd/browser-HLS8/m6hd.m3u8"
-      },
-      {
-        "name": "TMC HD",
-        "logo": "https://picserve.netplus.ch/channels/tmc.png",
-        "group": "FR Generalist",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/tmc/browser-HLS8/tmc.m3u8"
-      },
-      {
-        "name": "W9 HD",
-        "logo": "https://picserve.netplus.ch/channels/w9.png",
-        "group": "FR Generalist",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/w9/browser-HLS8/w9.m3u8"
-      },
-      {
-        "name": "TFX HD",
-        "logo": "https://picserve.netplus.ch/channels/nt1.png",
-        "group": "FR Generalist",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/nt1/browser-HLS8/nt1.m3u8"
-      },
-      {
-        "name": "T18 HD",
-        "logo": "https://picserve.netplus.ch/channels/t18.png",
-        "group": "FR Generalist",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/t18/browser-HLS8/t18.m3u8"
-      },
-      {
-        "name": "CSTAR HD",
-        "logo": "https://picserve.netplus.ch/channels/d17.png",
-        "group": "FR Generalist",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/d17/browser-HLS8/d17.m3u8"
-      }
-    ],
-    "FR Child/music": [
+    "Child/music": [
       {
         "name": "France4 HD",
         "logo": "https://picserve.netplus.ch/channels/france4hd.png",
-        "group": "FR Child/music",
+        "group": "Child/music",
         "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
         "url": "https://viamotionhsi.netplus.ch/live/eds/france4hd/browser-HLS8/france4hd.m3u8"
       }
     ],
-    "FR travel documentary": [
+    "travel documentary": [
       {
         "name": "France5 HD",
         "logo": "https://picserve.netplus.ch/channels/france5hd.png",
-        "group": "FR travel documentary",
+        "group": "travel documentary",
         "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
         "url": "https://viamotionhsi.netplus.ch/live/eds/france5hd/browser-HLS8/france5hd.m3u8"
-      }
-    ],
-    "FR sport": [
-      {
-        "name": "La chaine L'EQUIPE",
-        "logo": "https://picserve.netplus.ch/channels/lequipe21.png",
-        "group": "FR sport",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/lequipe21/browser-HLS8/lequipe21.m3u8"
-      }
-    ],
-    "FR news": [
-      {
-        "name": "BFM TV HD",
-        "logo": "https://picserve.netplus.ch/channels/bfmtv.png",
-        "group": "FR news",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/bfmtv/browser-HLS8/bfmtv.m3u8"
-      }
-    ],
-    "FR religion": [
-      {
-        "name": "kto HD",
-        "logo": "https://picserve.netplus.ch/channels/kto.png",
-        "group": "FR religion",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/kto/browser-HLS8/kto.m3u8"
-      }
-    ],
-    "UK news": [
-      {
-        "name": "sky news",
-        "logo": "https://picserve.netplus.ch/channels/skynews.png",
-        "group": "UK news",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/skynews/browser-HLS8/skynews.m3u8"
-      }
-    ],
-    "UK generalist": [
-      {
-        "name": "channel4 HD",
-        "logo": "https://picserve.netplus.ch/channels/channel4.png",
-        "group": "UK generalist",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/channel4/browser-HLS8/channel4.m3u8"
       }
     ]
   }
