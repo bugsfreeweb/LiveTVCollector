@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30 11:23:55",
+  "date": "2026-12-01 19:28:10",
   "channels": {
     "TV": [
       {
@@ -28,7 +28,7 @@
         "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVI.pt.png",
         "group": "TV",
         "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
-        "url": "https://d28hnoqioi2jsa.cloudfront.net/playlist.m3u8"
+        "url": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/TVI.m3u8"
       },
       {
         "name": "RTP Notícias",
@@ -140,14 +140,14 @@
         "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICReplay.pt.png",
         "group": "TV",
         "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
-        "url": "https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/channels/d9070446-8448-455e-8075-773b1ba12562/d47eae0f-ad77-414a-9a1d-2a6628ba18c3/media_.m3u8"
+        "url": "https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/channels/d9070446-8448-455e-8075-773b1ba12562/bec73a74-9427-4443-9829-dc5aba354a07/index.m3u8"
       },
       {
         "name": "SIC Alta Definição",
         "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICAltaDefinicao.pt.png",
         "group": "TV",
         "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
-        "url": "https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/fc831b20-f252-4e7d-8cc5-2d05f4d43c1c/media_.m3u8"
+        "url": "https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/cf37a93d-f1fe-472f-b03a-13b53377746b/index.m3u8"
       },
       {
         "name": "Porto Canal",
@@ -6103,6 +6103,13 @@
     ],
     "IEGCQT": [
       {
+        "name": "IEGCQT S14E13 29-11-2026",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",
+        "group": "IEGCQT",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_w3zic9pb/v/1/ev/7/flavorId/1_,05s596r2,u346rr92,msb3sgaj,t1ib1wnk,1k25pnvz,c6zzkucv,/forceproxy/true/name/a.mp4.urlset/manifest.mpd"
+      },
+      {
         "name": "IEGCQT S14E12 22-11-2026",
         "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",
         "group": "IEGCQT",
@@ -7013,6 +7020,13 @@
     ],
     "Undefined": [
       {
+        "name": "SIC Alta Definicao (1080p)",
+        "logo": "https://i.imgur.com/VdPwyQv.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/pt.m3u",
+        "url": "https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/fc831b20-f252-4e7d-8cc5-2d05f4d43c1c/media_.m3u8"
+      },
+      {
         "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Undefined\",SIC Mulher",
         "logo": "https://upload.wikimedia.org/wikipedia/en/c/c4/Sicmulher.png",
         "group": "Undefined",
@@ -7025,6 +7039,13 @@
         "group": "Undefined",
         "source": "https://iptv-org.github.io/iptv/countries/pt.m3u",
         "url": "http://znty.dyndns.org:5010/hls/sicr.m3u8"
+      },
+      {
+        "name": "SIC Replay (1080p)",
+        "logo": "https://i.imgur.com/fj84mXz.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/pt.m3u",
+        "url": "https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/channels/d9070446-8448-455e-8075-773b1ba12562/d47eae0f-ad77-414a-9a1d-2a6628ba18c3/media_.m3u8"
       }
     ],
     "Comedy": [
@@ -7139,7 +7160,7 @@
         "logo": "https://logo.m3uassets.com/tviinternacional.png",
         "group": "Portugal 🇵🇹",
         "source": "https://raw.githubusercontent.com/inspirationlinks/m3u/refs/heads/live/Freetv.m3u",
-        "url": "https://video-auth6.iol.pt/live_tvi_internacional/live_tvi_internacional/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjkvMjAyNiAxMDo0NTo0NyBQTSZoYXNoX3ZhbHVlPVljQU9EWmJCOEtlNnAzTnlGRHEwcUE9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD0zZTU5YTY5Yy0xOGEwLTRmZjEtOTU5MS03NzNiNDFhZjU5YWQ=/"
+        "url": "https://video-auth6.iol.pt/live_tvi_internacional/live_tvi_internacional/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6NDg6MjcgQU0maGFzaF92YWx1ZT1NcmdyT21KYUpGcHNtZ0pqOVZORitnPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9NmYzYTI2NTUtNzA3Ni00MmE4LTk4YzUtZjE4YjkxYjlmNjQx/"
       },
       {
         "name": "TVI 🇵🇹",
@@ -7153,7 +7174,7 @@
         "logo": "https://github.com/iprtl/p1/raw/master/logo/tvi.webp",
         "group": "Portugal 🇵🇹",
         "source": "https://raw.githubusercontent.com/inspirationlinks/m3u/refs/heads/live/Freetv.m3u",
-        "url": "https://video-auth6.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjkvMjAyNiAxMDo0NTo0NiBQTSZoYXNoX3ZhbHVlPVNhZWpJOFRFTWJnM3RySnB4d1BGNkE9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD04Yjk0OGRkYy0yYjIxLTRjOWYtYmVmMS1hMjdkNTc3YzhjNjk=/"
+        "url": "https://video-auth6.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6NDg6MjYgQU0maGFzaF92YWx1ZT0rc1NSN2cxSGExVUJuRVB0UnlmSVp3PT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9MWI2M2ViYzQtNTcwMy00MTRiLTlhMWMtOWM4NTRmM2EyYmY3/"
       },
       {
         "name": "V+ TVI 🇵🇹",
@@ -7267,7 +7288,7 @@
         "logo": "https://github.com/iprtl/p1/raw/master/logo/cnnpt.png",
         "group": "News 🇵🇹🇧🇷",
         "source": "https://raw.githubusercontent.com/inspirationlinks/m3u/refs/heads/live/Freetv.m3u",
-        "url": "https://video-auth7.iol.pt/live_cnn/live_cnn/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjkvMjAyNiAxMDo0NTo0NyBQTSZoYXNoX3ZhbHVlPXJacXgrekNrTU9IRDJ1bUpzTkV3eEE9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD1iODMxNzI5ZS1jNGU5LTQ1OGItYjQ1OC1mZTQzOWM4NDUzZTY=/"
+        "url": "https://video-auth7.iol.pt/live_cnn/live_cnn/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6NDg6MjYgQU0maGFzaF92YWx1ZT1Canp4SU0wZFJRVC9yWG44clJJYTlBPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9Y2RlYjgyOTctM2ZhMi00ZTVkLWE1YjYtNzFlNTJjMjFjNDgy/"
       },
       {
         "name": "Euronews 🇵🇹",
