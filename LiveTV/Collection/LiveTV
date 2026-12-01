@@ -162,10 +162,16 @@
     "img": "https://picserve.netplus.ch/channels/africanews.png"
   },
   {
+    "name": "TV5MONDE Info HD",
+    "type": "news",
+    "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8",
+    "img": "https://picserve.netplus.ch/channels/fast_tv5mondeinfofr.png"
+  },
+  {
     "name": "Russia Today HD",
     "type": "news",
     "url": "https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8",
-    "img": "https://www.lyngsat.com/logo/tv/rr/rt-france-ru.svg"
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png"
   },
   {
     "name": "Figaro TV HD",
@@ -174,16 +180,40 @@
     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Le_Figaro_TV_IDF_%282023%29.png/250px-Le_Figaro_TV_IDF_%282023%29.png"
   },
   {
+    "name": "Al24news HD",
+    "type": "news",
+    "url": "https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_1080p/chunks.m3u8",
+    "img": "https://picserve.netplus.ch/channels/al24news.png"
+  },
+  {
     "name": "Haiti News HD",
     "type": "news",
     "url": "https://cdn.haititivi.com/website/haitinews/manifest.m3u8",
     "img": "https://haitinewstv.com/wp-content/uploads/2020/06/logo-hnews-logo-site-2.png"
   },
   {
+    "name": "BFM2. HD",
+    "type": "news",
+    "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM2/index.m3u8",
+    "img": "https://www.bfmtv.com/assets/v29/images/bfm2_direct_logo.bfd86ff55d6f8abea0d6bf696cc89388.svg"
+  },
+  {
+    "name": "TECH&CO",
+    "type": "news",
+    "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?start=LIVE&end=END",
+    "img": "https://freebox.cdn.scw.iliad.fr/medium_logo_TECH_and_Co_fondblanc_freebox_1000x1000_dbcd77195a.png"
+  },
+  {
     "name": "ERT news HD EPT news HD",
     "type": "news",
     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8",
     "img": "https://www.ert.gr/wp-content/uploads/2025/09/ert-news-white-bg-menu-optimized.svg"
+  },
+  {
+    "name": "Fox LiveNOW",
+    "type": "news",
+    "url": "https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8",
+    "img": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2023/01/1184/666/LiveNOW-logo-1280x720.jpg"
   },
   {
     "name": "tagesschau24 HD",
@@ -210,10 +240,16 @@
     "img": "https://gamako.net/iptv/logos/blacklogos/tv_logobbg.png"
   },
   {
-    "name": "DW English",
+    "name": "DW english",
     "type": "news",
     "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
     "img": " tvg-country="
+  },
+  {
+    "name": "GB News HD",
+    "type": "news",
+    "url": "https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8",
+    "img": "https://static.epg.best/gb/gbnews.gb.png"
   },
   {
     "name": "Bild TV HD",
@@ -240,6 +276,30 @@
     "img": "https://static.epg.best/uk/france24.uk.png"
   },
   {
+    "name": "TVR INFO Romania INFO HD",
+    "type": "news",
+    "url": "https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/index.m3u8",
+    "img": "https://tvrinfo.ro/wp-content/themes/tvr/images/white-logo.svg"
+  },
+  {
+    "name": "TRT WORLD HD",
+    "type": "news",
+    "url": "https://tv-trtworld.medya.trt.com.tr/master_720.m3u8",
+    "img": "https://static.epg.best/tr/trtworld.tr.png"
+  },
+  {
+    "name": "1+1 NEWS Ukrain",
+    "type": "news",
+    "url": "https://1936287162.rsc.cdn77.org/hls/54jCArWE/stream.m3u8",
+    "img": "https://static.epg.best/ua/1plus1.ua.png"
+  },
+  {
+    "name": "euronews. de HD",
+    "type": "news",
+    "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8",
+    "img": "https://static.epg.best/de/euronews.de.png"
+  },
+  {
     "name": "euronews. it HD",
     "type": "news",
     "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8",
@@ -261,7 +321,7 @@
     "name": "CGTN français HD",
     "type": "news",
     "url": "https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8",
-    "img": "https://static.epg.best/cn/CGTNFrench.cn.png"
+    "img": "https://static.epg.best/cn/CGTNfrench.cn.png"
   },
   {
     "name": "i24NEWS",
@@ -288,6 +348,18 @@
     "img": "https://picserve.netplus.ch/channels/france24.png"
   },
   {
+    "name": "European Broadcasting Service",
+    "type": "news",
+    "url": "https://streams.prd.commavservices.eu/live/ebs/index.m3u8",
+    "img": "https://i.imgur.com/DIIRPNN.png"
+  },
+  {
+    "name": "European Broadcasting Service+",
+    "type": "news",
+    "url": "https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8",
+    "img": "https://i.imgur.com/DIIRPNN.png"
+  },
+  {
     "name": "BFM TV HD",
     "type": "news",
     "url": "https://viamotionhsi.netplus.ch/live/eds/bfmtv/browser-HLS8/bfmtv.m3u8",
@@ -301,357 +373,39 @@
   },
   {
     "name": "RTS 1 HD",
-    "type": "Generalist",
+    "type": "generalist",
     "url": "https://viamotionhsi.netplus.ch/live/eds/rts1hd/browser-HLS8/rts1hd.m3u8",
     "img": "https://picserve.netplus.ch/channels/rts1hd.png"
   },
   {
     "name": "RTS 2 HD",
-    "type": "Generalist",
+    "type": "generalist",
     "url": "https://viamotionhsi.netplus.ch/live/eds/rts2hd/browser-HLS8/rts2hd.m3u8",
     "img": "https://picserve.netplus.ch/channels/rts2hd.png"
   },
   {
     "name": "TF1 CH HD",
-    "type": "Generalist",
+    "type": "generalist",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8",
     "img": "https://picserve.netplus.ch/channels/tf1hd.png"
   },
   {
     "name": "France2 HD",
-    "type": "Generalist",
+    "type": "generalist",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8",
     "img": "https://picserve.netplus.ch/channels/france2hd.png"
   },
   {
     "name": "M6 CH HD",
-    "type": "Generalist",
+    "type": "generalist",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
     "img": "https://picserve.netplus.ch/channels/m6hd.png"
   },
   {
     "name": "France3 HD",
-    "type": "Generalist",
+    "type": "generalist",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8",
     "img": "https://picserve.netplus.ch/channels/france3hd.png"
-  },
-  {
-    "name": "TMC HD",
-    "type": "Generalist",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/tmc.png"
-  },
-  {
-    "name": "W9 HD",
-    "type": "Generalist",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/w9.png"
-  },
-  {
-    "name": "TFX HD",
-    "type": "Generalist",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/nt1.png"
-  },
-  {
-    "name": "T18 HD",
-    "type": "Generalist",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/t18.png"
-  },
-  {
-    "name": "CSTAR HD",
-    "type": "Generalist",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/d17.png"
-  },
-  {
-    "name": "6ter CH HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/6ter/browser-HLS8/6ter.m3u8",
-    "img": "https://picserve.netplus.ch/channels/6ter.png"
-  },
-  {
-    "name": "RMC Life HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/cherie25/browser-HLS8/cherie25.m3u8",
-    "img": "https://picserve.netplus.ch/channels/cherie25.png"
-  },
-  {
-    "name": "NOVO19 HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/novo19/browser-HLS8/novo19.m3u8",
-    "img": "https://picserve.netplus.ch/channels/novo19.png"
-  },
-  {
-    "name": "3+ ADRENALIN HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/tv24/browser-HLS8/tv24.m3u8",
-    "img": "https://picserve.netplus.ch/channels/tv24.png"
-  },
-  {
-    "name": "arte d HD",
-    "type": "Generalist",
-    "url": "https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8",
-    "img": "https://api-cdn.arte.tv/img/v2/image/EJNxrqJoyTicNtX7uuZTTC/1920x1080"
-  },
-  {
-    "name": "ICI Television Québec HD",
-    "type": "Generalist",
-    "url": "https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8",
-    "img": "https://icitelevision.ca/wp-content/uploads/2017/07/logoretina-3.png"
-  },
-  {
-    "name": "TF1 CH HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/tf1hd/browser-HLS8/tf1hd.m3u8",
-    "img": "https://picserve.netplus.ch/channels/tf1hd.png"
-  },
-  {
-    "name": "France2 HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/france2hd/browser-HLS8/france2hd.m3u8",
-    "img": "https://picserve.netplus.ch/channels/france2hd.png"
-  },
-  {
-    "name": "France3 HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/france3hd/browser-HLS8/france3hd.m3u8",
-    "img": "https://picserve.netplus.ch/channels/france3hd.png"
-  },
-  {
-    "name": "M6 CH HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/m6hd/browser-HLS8/m6hd.m3u8",
-    "img": "https://picserve.netplus.ch/channels/m6hd.png"
-  },
-  {
-    "name": "TMC HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/tmc/browser-HLS8/tmc.m3u8",
-    "img": "https://picserve.netplus.ch/channels/tmc.png"
-  },
-  {
-    "name": "W9 HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/w9/browser-HLS8/w9.m3u8",
-    "img": "https://picserve.netplus.ch/channels/w9.png"
-  },
-  {
-    "name": "TFX HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/nt1/browser-HLS8/nt1.m3u8",
-    "img": "https://picserve.netplus.ch/channels/nt1.png"
-  },
-  {
-    "name": "T18 HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/t18/browser-HLS8/t18.m3u8",
-    "img": "https://picserve.netplus.ch/channels/t18.png"
-  },
-  {
-    "name": "CSTAR HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/d17/browser-HLS8/d17.m3u8",
-    "img": "https://picserve.netplus.ch/channels/d17.png"
-  },
-  {
-    "name": "Canal9 HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/canal9/browser-HLS8/canal9.m3u8",
-    "img": "https://picserve.netplus.ch/channels/canal9.png"
-  },
-  {
-    "name": "Léman bleu HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/lemanbleu/browser-HLS8/lemanbleu.m3u8",
-    "img": "https://picserve.netplus.ch/channels/lemanbleu.png"
-  },
-  {
-    "name": "LA TELE HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/latele/browser-HLS8/latele.m3u8",
-    "img": "https://picserve.netplus.ch/channels/latele.png"
-  },
-  {
-    "name": "Canal Alpha JU HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/canalalphaju/browser-HLS8/canalalphaju.m3u8",
-    "img": "https://picserve.netplus.ch/channels/canalalphaju.png"
-  },
-  {
-    "name": "Canal B HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/canalbfr/browser-HLS8/canalbfr.m3u8",
-    "img": "https://picserve.netplus.ch/channels/canalbfr.png"
-  },
-  {
-    "name": "Rhone TV HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/rhonefmtv/browser-HLS8/rhonefmtv.m3u8",
-    "img": "https://picserve.netplus.ch/channels/rhonefmtv.png"
-  },
-  {
-    "name": "carac2 HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/onetv/browser-HLS8/onetv.m3u8",
-    "img": "https://picserve.netplus.ch/channels/onetv.png"
-  },
-  {
-    "name": "carac3 HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/lfmtv/browser-HLS8/lfmtv.m3u8",
-    "img": "https://picserve.netplus.ch/channels/lfmtv.png"
-  },
-  {
-    "name": "carac4 HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/tvsuisseplus/browser-HLS8/tvsuisseplus.m3u8",
-    "img": "https://picserve.netplus.ch/channels/tvsuisseplus.png"
-  },
-  {
-    "name": "carac5 HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/teleswizz/browser-HLS8/teleswizz.m3u8",
-    "img": "https://picserve.netplus.ch/channels/teleswizz.png"
-  },
-  {
-    "name": "nrtv HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/nrtv/browser-HLS8/nrtv.m3u8",
-    "img": "https://picserve.netplus.ch/channels/nrtv.png"
-  },
-  {
-    "name": "8Mont-Blanc HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/tv8montblanc/browser-HLS8/tv8montblanc.m3u8",
-    "img": "https://picserve.netplus.ch/channels/tv8montblanc.png"
-  },
-  {
-    "name": "Val TV HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/valtv/browser-HLS8/valtv.m3u8",
-    "img": "https://picserve.netplus.ch/channels/valtv.png"
-  },
-  {
-    "name": "Canal Alpha NE HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/canalalphane/browser-HLS8/canalalphane.m3u8",
-    "img": "https://picserve.netplus.ch/channels/canalalphane.png"
-  },
-  {
-    "name": "Kanal B HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/canalbde/browser-HLS8/canalbde.m3u8",
-    "img": "https://picserve.netplus.ch/channels/canalbde.png"
-  },
-  {
-    "name": "kanal9 HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/kanal9/browser-HLS8/kanal9.m3u8",
-    "img": "https://picserve.netplus.ch/channels/kanal9.png"
-  },
-  {
-    "name": "TeleBärn HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/telebaern/browser-HLS8/telebaern.m3u8",
-    "img": "https://picserve.netplus.ch/channels/telebaern.png"
-  },
-  {
-    "name": "TB2 HD",
-    "type": "regional",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/telebielingue/browser-HLS8/telebielingue.m3u8",
-    "img": "https://picserve.netplus.ch/channels/telebielingue.png"
-  },
-  {
-    "name": "Canal32 HD",
-    "type": "regional",
-    "url": "https://canal32-lineaire.b-cdn.net/master.m3u8",
-    "img": "https://www.canal32.fr/wp-content/uploads/2026/04/logo-canal-32.svg"
-  },
-  {
-    "name": "TeleTop",
-    "type": "regional",
-    "url": "https://teletop.vedge.infomaniak.com/livecast/ik:teletop/manifest.m3u8",
-    "img": "https://picserve.netplus.ch/channels/teletop.png"
-  },
-  {
-    "name": "TeleBasel HD",
-    "type": "regional",
-    "url": "https://tb-simplex-cdn-live.akamaized.net/smsla-o-1080-720-360/ngrp:simplex-live-srt-49166.stream_all/manifest.m3u8",
-    "img": "https://picserve.netplus.ch/channels/telebasel.png"
-  },
-  {
-    "name": "teletecino HD",
-    "type": "regional",
-    "url": "https://vstream-cdn.ch/hls/teleticino_720p/index.m3u8",
-    "img": "https://www.teleticino.ch/corporate/Teleticino.svg"
-  },
-  {
-    "name": "BFMTV Alsace",
-    "type": "regional",
-    "url": "https://live-cdn-bfmtvals-euw1.bfmtv.bct.nextradiotv.com/m2/media.m3u8",
-    "img": "https://picserve.netplus.ch/channels/alsace20.png"
-  },
-  {
-    "name": "alpe d'huez tv HD",
-    "type": "regional",
-    "url": "https://adhtv.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8",
-    "img": "https://static.wixstatic.com/media/dd5ade_19f789617d654077a0f66846c2e75056~mv2.png"
-  },
-  {
-    "name": "TVD TV Découverte",
-    "type": "regional",
-    "url": "https://tvdecouverte.vedge.infomaniak.com/livecast/ik:tvdecouverte/manifest.m3u8",
-    "img": "https://tvdecouverte.ch/wp-content/uploads/2022/11/Couleur_2_TVDecouverte-1536x277.png"
-  },
-  {
-    "name": "lilo.TV HD",
-    "type": "regional",
-    "url": "https://muc2.iptv-playoutcenter.de/volksmusik/volksmusik-sat1/playlist.m3u8",
-    "img": "https://www.lilotv.de/wp-content/uploads/2024/01/logo.png"
-  },
-  {
-    "name": "PARIS PREMIERE HD",
-    "type": "regional",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8",
-    "img": "https://i.imgur.com/ily4bEm.png"
-  },
-  {
-    "name": "France4 HD",
-    "type": "kids",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/france4hd.png"
-  },
-  {
-    "name": "gulli HD",
-    "type": "kids",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/gulli/browser-HLS8/gulli.m3u8",
-    "img": "https://picserve.netplus.ch/channels/gulli.png"
-  },
-  {
-    "name": "RTL SUPER HD",
-    "type": "kids",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/superrtl/browser-HLS8/superrtl.m3u8",
-    "img": "https://picserve.netplus.ch/channels/superrtl.png"
-  },
-  {
-    "name": "KIKA HD",
-    "type": "kids",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/kikahd/browser-HLS8/kikahd.m3u8",
-    "img": "https://picserve.netplus.ch/channels/kika.png"
-  },
-  {
-    "name": "Rai Gulp HD",
-    "type": "kids",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/raigulp/browser-HLS8/raigulp.m3u8",
-    "img": "https://picserve.netplus.ch/channels/raigulp.png"
-  },
-  {
-    "name": "Nickelodeon",
-    "type": "kids",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/nickelodeon.png"
   },
   {
     "name": "France5 HD",
@@ -660,10 +414,64 @@
     "img": "https://picserve.netplus.ch/channels/france5hd.png"
   },
   {
+    "name": "TMC HD",
+    "type": "generalist",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/tmc.png"
+  },
+  {
+    "name": "W9 HD",
+    "type": "generalist",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/w9.png"
+  },
+  {
     "name": "carac1 HD",
     "type": "generalist",
     "url": "https://viamotionhsi.netplus.ch/live/eds/rougetv/browser-HLS8/rougetv.m3u8",
     "img": "https://picserve.netplus.ch/channels/rougetv.png"
+  },
+  {
+    "name": "TFX HD",
+    "type": "generalist",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/nt1.png"
+  },
+  {
+    "name": "T18 HD",
+    "type": "generalist",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/t18.png"
+  },
+  {
+    "name": "CSTAR HD",
+    "type": "generalist",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/d17.png"
+  },
+  {
+    "name": "RTL9 HD",
+    "type": "generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/rtl9/browser-HLS8/rtl9.m3u8",
+    "img": "https://picserve.netplus.ch/channels/rtl9.png"
+  },
+  {
+    "name": "6ter CH HD",
+    "type": "generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/6ter/browser-HLS8/6ter.m3u8",
+    "img": "https://picserve.netplus.ch/channels/6ter.png"
+  },
+  {
+    "name": "RMC Life HD",
+    "type": "generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/cherie25/browser-HLS8/cherie25.m3u8",
+    "img": "https://picserve.netplus.ch/channels/cherie25.png"
+  },
+  {
+    "name": "NOVO19 HD",
+    "type": "generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/novo19/browser-HLS8/novo19.m3u8",
+    "img": "https://picserve.netplus.ch/channels/novo19.png"
   },
   {
     "name": "arte HD",
@@ -766,6 +574,12 @@
     "type": "generalist",
     "url": "https://viamotionhsi.netplus.ch/live/eds/swrbw/browser-HLS8/swrbw.m3u8",
     "img": "https://picserve.netplus.ch/channels/swrbw.png"
+  },
+  {
+    "name": "3+ ADRENALIN HD",
+    "type": "generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/tv24/browser-HLS8/tv24.m3u8",
+    "img": "https://picserve.netplus.ch/channels/tv24.png"
   },
   {
     "name": "ORF2 HD",
@@ -1176,6 +990,12 @@
     "img": "https://picserve.netplus.ch/channels/hrt4.png"
   },
   {
+    "name": "ivoire channel",
+    "type": "generalist",
+    "url": "https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8",
+    "img": "https://gamako.net/iptv/logos/blacklogos/ivoirechannel_logobbg.png"
+  },
+  {
     "name": "CHADA TV HD",
     "type": "generalist",
     "url": "https://chadatv.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8",
@@ -1188,16 +1008,34 @@
     "img": "https://i.ibb.co/pdnMrZn/a24.png"
   },
   {
+    "name": "RIK SAT HD",
+    "type": "generalist",
+    "url": "https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8",
+    "img": "https://cybc-live-c0d88c0c0329463880899f538858-629d3a6.aldryn-media.com/images/new_rik-sat-logo.original.png"
+  },
+  {
     "name": "LGF Pop HD",
     "type": "generalist",
     "url": "https://kalactv.vedge.infomaniak.com/livecast/ik:kalactv/manifest.m3u8",
     "img": "https://lgfmedias.com/logos/pop-mono.svg"
   },
   {
+    "name": "arte d HD",
+    "type": "generalist",
+    "url": "https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8",
+    "img": "https://api-cdn.arte.tv/img/v2/image/EJNxrqJoyTicNtX7uuZTTC/1920x1080"
+  },
+  {
     "name": "arirang korea HD",
     "type": "generalist",
     "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/i.m3u8",
     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Arirang.svg/500px-Arirang.svg.png"
+  },
+  {
+    "name": "ICI Television Québec HD",
+    "type": "generalist",
+    "url": "https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8",
+    "img": "https://icitelevision.ca/wp-content/uploads/2017/07/logoretina-3.png"
   },
   {
     "name": "ICI RDI Télé - Radio Canada HD",
@@ -1212,10 +1050,40 @@
     "img": "https://static.epg.best/de/WeltDerWunder.de.png"
   },
   {
+    "name": "RTL Luxembourg HD",
+    "type": "generalist",
+    "url": "https://stream.rtl.lu/data/live/tele/channel1/720p.m3u8",
+    "img": "https://static.epg.best/lu/RTL.bj.png"
+  },
+  {
+    "name": "DISCOVERY IT",
+    "type": "generalist",
+    "url": "https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8",
+    "img": "https://static.epg.best/it/discovery.it.png"
+  },
+  {
+    "name": "Giallo IT",
+    "type": "generalist",
+    "url": "https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8",
+    "img": "https://static.epg.best/it/giallo.it.png"
+  },
+  {
+    "name": "Real Time IT HD",
+    "type": "generalist",
+    "url": "https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8",
+    "img": "https://static.epg.best/it/realtime.it.png"
+  },
+  {
     "name": "RTVi HD",
     "type": "generalist",
     "url": "https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8",
     "img": "https://static.epg.best/ru/RTVi.ru.png"
+  },
+  {
+    "name": "TV5Monde Europe HD",
+    "type": "generalist",
+    "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8",
+    "img": "https://w7.pngwing.com/pngs/92/18/png-transparent-logo-europe-tv5monde-brand-trademark-ultra-europe-logo-television-blue-text.png"
   },
   {
     "name": "Black TVs HD",
@@ -1224,10 +1092,10 @@
     "img": "https://blacktvs.com/wp-content/uploads/2021/10/My-Post-22-ccc84d3d8eff6cdfb7c3e4ad79005e04.jpg"
   },
   {
-    "name": "MATELE",
+    "name": "rtbf La une",
     "type": "generalist",
-    "url": "https://live.matele.be/hls/live.m3u8",
-    "img": "https://i.imgur.com/.png"
+    "url": "http://41.205.93.154/LA-UNE/index.m3u8",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/RTBF_la_une_logo_2025.svg/langfr-960px-RTBF_la_une_logo_2025.svg.png"
   },
   {
     "name": "TV Breizh",
@@ -1272,22 +1140,394 @@
     "img": "https://picserve.netplus.ch/channels/channel4.png"
   },
   {
-    "name": "RTL9 HD",
-    "type": "movies/documentary",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/rtl9/browser-HLS8/rtl9.m3u8",
-    "img": "https://picserve.netplus.ch/channels/rtl9.png"
+    "name": "Canal9 HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/canal9/browser-HLS8/canal9.m3u8",
+    "img": "https://picserve.netplus.ch/channels/canal9.png"
+  },
+  {
+    "name": "Léman bleu HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/lemanbleu/browser-HLS8/lemanbleu.m3u8",
+    "img": "https://picserve.netplus.ch/channels/lemanbleu.png"
+  },
+  {
+    "name": "LA TELE HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/latele/browser-HLS8/latele.m3u8",
+    "img": "https://picserve.netplus.ch/channels/latele.png"
+  },
+  {
+    "name": "Canal Alpha JU HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/canalalphaju/browser-HLS8/canalalphaju.m3u8",
+    "img": "https://picserve.netplus.ch/channels/canalalphaju.png"
+  },
+  {
+    "name": "Canal B HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/canalbfr/browser-HLS8/canalbfr.m3u8",
+    "img": "https://picserve.netplus.ch/channels/canalbfr.png"
+  },
+  {
+    "name": "Rhone TV HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/rhonefmtv/browser-HLS8/rhonefmtv.m3u8",
+    "img": "https://picserve.netplus.ch/channels/rhonefmtv.png"
+  },
+  {
+    "name": "carac2 HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/onetv/browser-HLS8/onetv.m3u8",
+    "img": "https://picserve.netplus.ch/channels/onetv.png"
+  },
+  {
+    "name": "carac3 HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/lfmtv/browser-HLS8/lfmtv.m3u8",
+    "img": "https://picserve.netplus.ch/channels/lfmtv.png"
+  },
+  {
+    "name": "carac4 HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/tvsuisseplus/browser-HLS8/tvsuisseplus.m3u8",
+    "img": "https://picserve.netplus.ch/channels/tvsuisseplus.png"
+  },
+  {
+    "name": "carac5 HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/teleswizz/browser-HLS8/teleswizz.m3u8",
+    "img": "https://picserve.netplus.ch/channels/teleswizz.png"
+  },
+  {
+    "name": "nrtv HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/nrtv/browser-HLS8/nrtv.m3u8",
+    "img": "https://picserve.netplus.ch/channels/nrtv.png"
+  },
+  {
+    "name": "8Mont-Blanc HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/tv8montblanc/browser-HLS8/tv8montblanc.m3u8",
+    "img": "https://picserve.netplus.ch/channels/tv8montblanc.png"
+  },
+  {
+    "name": "Val TV HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/valtv/browser-HLS8/valtv.m3u8",
+    "img": "https://picserve.netplus.ch/channels/valtv.png"
+  },
+  {
+    "name": "Canal Alpha NE HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/canalalphane/browser-HLS8/canalalphane.m3u8",
+    "img": "https://picserve.netplus.ch/channels/canalalphane.png"
+  },
+  {
+    "name": "Kanal B HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/canalbde/browser-HLS8/canalbde.m3u8",
+    "img": "https://picserve.netplus.ch/channels/canalbde.png"
+  },
+  {
+    "name": "kanal9 HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/kanal9/browser-HLS8/kanal9.m3u8",
+    "img": "https://picserve.netplus.ch/channels/kanal9.png"
+  },
+  {
+    "name": "TeleBärn HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/telebaern/browser-HLS8/telebaern.m3u8",
+    "img": "https://picserve.netplus.ch/channels/telebaern.png"
+  },
+  {
+    "name": "TB2 HD",
+    "type": "regional",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/telebielingue/browser-HLS8/telebielingue.m3u8",
+    "img": "https://picserve.netplus.ch/channels/telebielingue.png"
+  },
+  {
+    "name": "Canal32 HD",
+    "type": "regional",
+    "url": "https://canal32-lineaire.b-cdn.net/master.m3u8",
+    "img": "https://www.canal32.fr/wp-content/uploads/2026/04/logo-canal-32.svg"
+  },
+  {
+    "name": "TeleTop",
+    "type": "regional",
+    "url": "https://teletop.vedge.infomaniak.com/livecast/ik:teletop/manifest.m3u8",
+    "img": "https://picserve.netplus.ch/channels/teletop.png"
+  },
+  {
+    "name": "TeleBasel HD",
+    "type": "regional",
+    "url": "https://tb-simplex-cdn-live.akamaized.net/smsla-o-1080-720-360/ngrp:simplex-live-srt-49166.stream_all/manifest.m3u8",
+    "img": "https://picserve.netplus.ch/channels/telebasel.png"
+  },
+  {
+    "name": "teletecino HD",
+    "type": "regional",
+    "url": "https://vstream-cdn.ch/hls/teleticino_720p/index.m3u8",
+    "img": "https://www.teleticino.ch/corporate/Teleticino.svg"
+  },
+  {
+    "name": "BFMTV Alsace",
+    "type": "regional",
+    "url": "https://live-cdn-bfmtvals-euw1.bfmtv.bct.nextradiotv.com/m2/media.m3u8",
+    "img": "https://picserve.netplus.ch/channels/alsace20.png"
+  },
+  {
+    "name": "alpe d'huez tv HD",
+    "type": "regional",
+    "url": "https://adhtv.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8",
+    "img": "https://static.wixstatic.com/media/dd5ade_19f789617d654077a0f66846c2e75056~mv2.png"
+  },
+  {
+    "name": "Vosges TV",
+    "type": "regional",
+    "url": "https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8",
+    "img": "https://i.postimg.cc/6qSJsv8k/vosgestv.png"
+  },
+  {
+    "name": "MATELE HD",
+    "type": "regional",
+    "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/chunklist.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
+    "name": "Reggio TV HD",
+    "type": "regional",
+    "url": "https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
+    "name": "TRENTINO TV HD",
+    "type": "regional",
+    "url": "https://tntv.fluid.stream/TrentinoTV/livestream/playlist.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
+    "name": "TELENORD",
+    "type": "regional",
+    "url": "https://64b16f23efbee.streamlock.net/telenord/telenord/playlist.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
+    "name": "RADIO FRECCIA TV HD",
+    "type": "regional",
+    "url": "https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/chunklist.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
+    "name": "TVD TV Découverte",
+    "type": "regional",
+    "url": "https://tvdecouverte.vedge.infomaniak.com/livecast/ik:tvdecouverte/manifest.m3u8",
+    "img": "https://tvdecouverte.ch/wp-content/uploads/2022/11/Couleur_2_TVDecouverte-1536x277.png"
+  },
+  {
+    "name": "lilo.TV HD",
+    "type": "regional",
+    "url": "https://muc2.iptv-playoutcenter.de/volksmusik/volksmusik-sat1/playlist.m3u8",
+    "img": "https://www.lilotv.de/wp-content/uploads/2024/01/logo.png"
+  },
+  {
+    "name": "TV RT Rheintal",
+    "type": "regional",
+    "url": "https://rtmp-vl.fidion.de/live/tvrt.m3u8",
+    "img": "https://www.tvrt.ch/design2020/logos/logo-tvrt-head.svg"
+  },
+  {
+    "name": "MATELE",
+    "type": "regional",
+    "url": "https://live.matele.be/hls/live.m3u8",
+    "img": "https://i.imgur.com/.png"
+  },
+  {
+    "name": "PARIS PREMIERE HD",
+    "type": "regional",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8",
+    "img": "https://i.imgur.com/ily4bEm.png"
+  },
+  {
+    "name": "France4 HD",
+    "type": "kids",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/france4hd.png"
+  },
+  {
+    "name": "gulli HD",
+    "type": "kids",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/gulli/browser-HLS8/gulli.m3u8",
+    "img": "https://picserve.netplus.ch/channels/gulli.png"
+  },
+  {
+    "name": "RTL SUPER HD",
+    "type": "kids",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/superrtl/browser-HLS8/superrtl.m3u8",
+    "img": "https://picserve.netplus.ch/channels/superrtl.png"
+  },
+  {
+    "name": "KIKA HD",
+    "type": "kids",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/kikahd/browser-HLS8/kikahd.m3u8",
+    "img": "https://picserve.netplus.ch/channels/kika.png"
+  },
+  {
+    "name": "Nickelodeon",
+    "type": "kids",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/nickelodeon.png"
   },
   {
     "name": "AB1",
-    "type": "Series",
+    "type": "movie",
     "url": "https://viamotionhsi.netplus.ch/live/eds/ab1/browser-HLS8/ab1.m3u8",
     "img": "https://picserve.netplus.ch/channels/ab1.png"
   },
   {
-    "name": "TF1 Series Films HD",
-    "type": "series movies",
+    "name": "TF1 Séries Films HD",
+    "type": "movie",
     "url": "https://viamotionhsi.netplus.ch/live/eds/hd1/browser-HLS8/hd1.m3u8",
     "img": "https://picserve.netplus.ch/channels/hd1.png"
+  },
+  {
+    "name": "AB3",
+    "type": "movie",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/ab3/browser-HLS8/ab3.m3u8",
+    "img": "https://picserve.netplus.ch/channels/ab3.png"
+  },
+  {
+    "name": "TCM CINEMA HD",
+    "type": "movie",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/tcm/browser-HLS8/tcm.m3u8",
+    "img": "https://picserve.netplus.ch/channels/tcm.png"
+  },
+  {
+    "name": "ANIXE SERIE HD",
+    "type": "movie",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/anixe/browser-HLS8/anixe.m3u8",
+    "img": "https://picserve.netplus.ch/channels/anixe.png"
+  },
+  {
+    "name": "LA7 CINEMA HD 720p",
+    "type": "movie",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/la7d/browser-HLS8/la7d.m3u8",
+    "img": "https://picserve.netplus.ch/channels/la7d.png"
+  },
+  {
+    "name": "FILM4",
+    "type": "movie",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/film4/browser-HLS8/film4.m3u8",
+    "img": "https://picserve.netplus.ch/channels/film4.png"
+  },
+  {
+    "name": "star ES HD",
+    "type": "movie",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/starhd/browser-HLS8/starhd.m3u8",
+    "img": "https://picserve.netplus.ch/channels/starhd.png"
+  },
+  {
+    "name": "Frequence Novelas F HD",
+    "type": "movie",
+    "url": "https://amg00711-zylo-amg00711c4-rakuten-us-769.playouts.now.amagi.tv/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/fast_frequencenovelas.png"
+  },
+  {
+    "name": "SCREAM IN F HD",
+    "type": "movie",
+    "url": "https://zylo-screamin-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-screamin-rakuten/CDN/master.m3u8",
+    "img": "https://picserve.netplus.ch/channels/fast_screamin.png"
+  },
+  {
+    "name": "SONY ONE HITS ACTION",
+    "type": "movie",
+    "url": "https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
+    "name": "SONY ONE HITS COMEDIE",
+    "type": "movie",
+    "url": "https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
+    "name": "SONY ONE FAVORIS",
+    "type": "movie",
+    "url": "https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
+    "name": "SONY ONE THE BLACKLIST",
+    "type": "movie",
+    "url": "https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
+    "name": "CINE NANAR",
+    "type": "movie",
+    "url": "https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/fast_cinenanar.png"
+  },
+  {
+    "name": "Alerte à Malibu",
+    "type": "movie",
+    "url": "https://jmp2.uk/stvp-FRBC4700002RF",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC4700002RF_20251028T011415SQUARE.png"
+  },
+  {
+    "name": "Passion Bollywood",
+    "type": "movie",
+    "url": "https://jmp2.uk/stvp-FR1100001V1",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1100001V1_20250513T005820SQUARE.png"
+  },
+  {
+    "name": "GONG HD",
+    "type": "movie",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01596-gongnetworks-gong-samsungfr/playlist.m3u8",
+    "img": "https://i.ibb.co/MMpFXQL/gong.jpg"
+  },
+  {
+    "name": "EMOTION'L HD",
+    "type": "movie",
+    "url": "https://amg00711-zylo-france-zylo-emotional-rakuten-frukp.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-emotional-rakuten/CDN/master.m3u8",
+    "img": "https://picserve.netplus.ch/channels/fast_emotionl.png"
+  },
+  {
+    "name": "NEXT TV",
+    "type": "movie",
+    "url": "https://video1.getstreamhosting.com:1936/NextTV/live/main_stream.m3u8",
+    "img": "https://gamako.net/iptv/logos/blacklogos/nexttv_logobbg.png"
+  },
+  {
+    "name": "Star Novelas",
+    "type": "movie",
+    "url": "https://video1.getstreamhosting.com:1936/StarPlusNovelas/live/main_stream.m3u8",
+    "img": "https://gamako.net/iptv/logos/blacklogos/starplus_logobbg.png"
+  },
+  {
+    "name": "SciFi HD",
+    "type": "movie",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/syfyhd.png"
+  },
+  {
+    "name": "13EME RUE HD",
+    "type": "movie",
+    "url": "http://192.99.186.30/stream/251/index.m3u8",
+    "img": "https://thumb.wikimedia.org/wikipedia/fr/thumb/2/29/Logo_13e_Rue_%282017%29.svg/250px-Logo_13e_Rue_%282017%29.svg.png"
+  },
+  {
+    "name": "ACTION",
+    "type": "movie",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/crimedistric.png"
+  },
+  {
+    "name": "Serie Club HD",
+    "type": "movie",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8",
+    "img": "https://thumb.wikimedia.org/wikipedia/fr/thumb/4/4c/Serieclub_%282012%29.svg/120px-Serieclub_%282012%29.svg.png"
   },
   {
     "name": "RMC STORY HD",
@@ -1308,10 +1548,22 @@
     "img": "https://picserve.netplus.ch/channels/planeteplus.png"
   },
   {
+    "name": "ANIMAUX HD",
+    "type": "documentary",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/animaux/browser-HLS8/animaux.m3u8",
+    "img": "https://picserve.netplus.ch/channels/animaux.png"
+  },
+  {
     "name": "Rai Storia FHD",
     "type": "documentary",
     "url": "https://viamotionhsi.netplus.ch/live/eds/raistoria/browser-HLS8/raistoria.m3u8",
     "img": "https://picserve.netplus.ch/channels/raistoria.png"
+  },
+  {
+    "name": "ENQUÊTES DE CHOC",
+    "type": "documentary",
+    "url": "https://fastmedia-enquetesdechoc-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-fastmedia-enquetesdechoc-rakuten/CDN/playlist.m3u8",
+    "img": "https://freebox.cdn.scw.iliad.fr/medium_E02656638_HHSEUK_007310_Flag_A_Overlay_Home_Screen_1_1_Sq_1000x1000px_Template_v02_copie_8aaa923ce1.jpg"
   },
   {
     "name": "Dokusat HD",
@@ -1326,16 +1578,40 @@
     "img": "https://static.epg.best/uk/bbcearth.uk.png"
   },
   {
-    "name": "CGTN DOCUMENTARY FHD",
+    "name": "N24 Doku HD",
+    "type": "documentary",
+    "url": "https://w-n24doku2weltcms.akamaized.net/hls/live/2106400/N24Doku-SES/master.m3u8",
+    "img": "https://static.epg.best/de/N24Doku.de.png"
+  },
+  {
+    "name": "CGTN documentary FHD",
     "type": "documentary",
     "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
     "img": "https://news.cgtn.com/public/editor/2022-06-20/547/img/16ca798ce864481bae5c4ee8a0a0c6bf/16ca798ce864481bae5c4ee8a0a0c6bf.jpeg"
+  },
+  {
+    "name": "Brut.",
+    "type": "documentary",
+    "url": "https://jmp2.uk/stvp-CH700006GD",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH700006GD_20260622T063136SQUARE.png"
+  },
+  {
+    "name": "Discovery Channel HD",
+    "type": "documentary",
+    "url": "http://192.99.186.30/stream/68/index.m3u8",
+    "img": "https://picserve.netplus.ch/channels/discoverychannel.png"
   },
   {
     "name": "HISTOIRE TV HD",
     "type": "documentary",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8",
     "img": "https://picserve.netplus.ch/channels/histoire.png"
+  },
+  {
+    "name": "Investigation Discovery",
+    "type": "documentary",
+    "url": "http://192.99.186.30/stream/81/index.m3u8",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/langfr-330px-InvestigationDiscoveryLogo2020.svg.png"
   },
   {
     "name": "Science&Vie HD",
@@ -1400,7 +1676,7 @@
   {
     "name": "Nautical Channel HD",
     "type": "sport",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nautical/live.livx/playlist.m3u8",
+    "url": "https://streams2.sofast.tv/vglive-sk-231198/index.m3u8",
     "img": "https://picserve.netplus.ch/channels/fast_nauticalchannel.png"
   },
   {
@@ -1428,10 +1704,58 @@
     "img": "https://i.imgur.com/FabFP5A.png"
   },
   {
+    "name": "More Than Sports TV HD",
+    "type": "sport",
+    "url": "https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8",
+    "img": "https://i.postimg.cc/L5DYvxw9/morethansportstv.png"
+  },
+  {
+    "name": "SPORTDIGITAL FREE HD german",
+    "type": "sport",
+    "url": "https://jmp2.uk/stvp-DEAJ0500429A",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
     "name": "MotorVision+ HD",
     "type": "sport",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8",
     "img": "https://picserve.netplus.ch/channels/motorvision.png"
+  },
+  {
+    "name": "Rugby Zone",
+    "type": "sport",
+    "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/3d98c73d-ddae-4260-a640-e2e443a0b6ce/27173802-f7ef-4e18-ab7e-f4c2e3da9326/2.m3u8",
+    "img": "https://picserve.netplus.ch/channels/fast_rugbyzone.png"
+  },
+  {
+    "name": "Wired2fish",
+    "type": "sport",
+    "url": "https://b0530716d58747539cefbb49fbcf833c.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-80-WIRED2FISH-SPORTSTRIBALTV/16dd0c46-4f8b-457b-b84c-7e3ecc8a9059/0.m3u8",
+    "img": "https://picserve.netplus.ch/channels/fast_wired2fish.png"
+  },
+  {
+    "name": "FAST & FUNBOX HD",
+    "type": "sport",
+    "url": "https://dash4.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8",
+    "img": "https://static.epg.best/de/funbox.uk.png"
+  },
+  {
+    "name": "Sportitalia HD",
+    "type": "sport",
+    "url": "https://d2jkw86a67nj1h.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-dbb29xswlo1zn/9bbb3446-b6a8-411b-aca3-89273004b2c4/3.m3u8",
+    "img": "https://static.epg.best/it/sportitalia.it.png"
+  },
+  {
+    "name": "AUTOMOTO IT",
+    "type": "sport",
+    "url": "https://d2d70kuzq4qhmm.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-nwqkjgrx3umyk/726c5407-75a8-4485-909e-c1d4d05c6754/1.m3u8",
+    "img": "https://static.epg.best/it/automoto.it.png"
+  },
+  {
+    "name": "AUTOMOTO HD",
+    "type": "sport",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/automoto.png"
   },
   {
     "name": "Chasse&Pêche HD",
@@ -1488,52 +1812,16 @@
     "img": "https://freebox.cdn.scw.iliad.fr/small_MGGTV_LOGO_Vertical_81d21eee36.png"
   },
   {
+    "name": "Red Bull TV",
+    "type": "sport",
+    "url": "https://freqsyndlin.redbull.com/1723/rbtv/hls/master/playlist.m3u8",
+    "img": "https://res.cloudinary.com/hhhkasdw4/image/upload/f_svg/streaming-platform/smarttv/rbtv/logos/logo.svg"
+  },
+  {
     "name": "La chaine L'EQUIPE",
     "type": "sport",
     "url": "https://viamotionhsi.netplus.ch/live/eds/lequipe21/browser-HLS8/lequipe21.m3u8",
     "img": "https://picserve.netplus.ch/channels/lequipe21.png"
-  },
-  {
-    "name": "AB3",
-    "type": "series",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/ab3/browser-HLS8/ab3.m3u8",
-    "img": "https://picserve.netplus.ch/channels/ab3.png"
-  },
-  {
-    "name": "ANIXE SERIE HD",
-    "type": "series",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/anixe/browser-HLS8/anixe.m3u8",
-    "img": "https://picserve.netplus.ch/channels/anixe.png"
-  },
-  {
-    "name": "star ES HD",
-    "type": "series",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/starhd/browser-HLS8/starhd.m3u8",
-    "img": "https://picserve.netplus.ch/channels/starhd.png"
-  },
-  {
-    "name": "Serie Club HD",
-    "type": "series",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8",
-    "img": "https://thumb.wikimedia.org/wikipedia/fr/thumb/4/4c/Serieclub_%282012%29.svg/120px-Serieclub_%282012%29.svg.png"
-  },
-  {
-    "name": "TCM CINEMA HD",
-    "type": "movies",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/tcm/browser-HLS8/tcm.m3u8",
-    "img": "https://picserve.netplus.ch/channels/tcm.png"
-  },
-  {
-    "name": "SciFi HD",
-    "type": "movies",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/syfyhd.png"
-  },
-  {
-    "name": "13EME RUE HD",
-    "type": "movies",
-    "url": "http://192.99.186.30/stream/251/index.m3u8",
-    "img": "https://thumb.wikimedia.org/wikipedia/fr/thumb/2/29/Logo_13e_Rue_%282017%29.svg/250px-Logo_13e_Rue_%282017%29.svg.png"
   },
   {
     "name": "CARTOON NETWORK HD",
@@ -1558,6 +1846,18 @@
     "type": "cartoons",
     "url": "https://viamotionhsi.netplus.ch/live/eds/ric/browser-HLS8/ric.m3u8",
     "img": "https://picserve.netplus.ch/channels/ric.png"
+  },
+  {
+    "name": "Rai Gulp HD",
+    "type": "cartoons",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/raigulp/browser-HLS8/raigulp.m3u8",
+    "img": "https://picserve.netplus.ch/channels/raigulp.png"
+  },
+  {
+    "name": "ADN Animation Digital Network HD",
+    "type": "cartoons",
+    "url": "https://mtd-adn-netgem.otteravision.com/mtd/adn/adn_720p_high.m3u8",
+    "img": "https://picserve.netplus.ch/channels/fast_adn.png"
   },
   {
     "name": "Boomerang HD",
@@ -1603,15 +1903,207 @@
   },
   {
     "name": "TREK HD",
-    "type": "travel",
+    "type": "lifestyle",
     "url": "https://viamotionhsi.netplus.ch/live/eds/escales/browser-HLS8/escales.m3u8",
     "img": "https://picserve.netplus.ch/channels/escales.png"
   },
   {
-    "name": "ANIMAUX HD",
-    "type": "animals",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/animaux/browser-HLS8/animaux.m3u8",
-    "img": "https://picserve.netplus.ch/channels/animaux.png"
+    "name": "MTV France HD",
+    "type": "lifestyle",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/mtvfrance/browser-HLS8/mtvfrance.m3u8",
+    "img": "https://picserve.netplus.ch/channels/mtvfrance.png"
+  },
+  {
+    "name": "COMEDY CENTRAL HD",
+    "type": "lifestyle",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/comedycentral/browser-HLS8/comedycentral.m3u8",
+    "img": "https://picserve.netplus.ch/channels/comedycentral.png"
+  },
+  {
+    "name": "nickelodeon D",
+    "type": "lifestyle",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/comedycentralnick/browser-HLS8/comedycentralnick.m3u8",
+    "img": "https://picserve.netplus.ch/channels/comedycentralnick.png"
+  },
+  {
+    "name": "FashionTV HD",
+    "type": "lifestyle",
+    "url": "https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8",
+    "img": "https://picserve.netplus.ch/channels/fashiontv.png"
+  },
+  {
+    "name": "food network E HD",
+    "type": "lifestyle",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/foodnetwork/browser-HLS8/foodnetwork.m3u8",
+    "img": "https://picserve.netplus.ch/channels/foodnetwork.png"
+  },
+  {
+    "name": "The Explorers HD",
+    "type": "lifestyle",
+    "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/d7b8d2d2-30c5-4362-8735-ac91f9e17134/458be94d-45ec-44e7-a92b-eca318c910c6/2.m3u8",
+    "img": "https://assets.theexplorers.com/img/layout/logo_the_explorer_bleu.svg"
+  },
+  {
+    "name": "Voyages+ FHD",
+    "type": "lifestyle",
+    "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/07e41745-4900-4d3e-ba9e-526a6e821bdf/1ea1f2e1-1299-4db2-be2f-3c76a446f085/2.m3u8",
+    "img": "https://picserve.netplus.ch/channels/fast_voyagesplus.png"
+  },
+  {
+    "name": "travelxp HD",
+    "type": "lifestyle",
+    "url": "https://fe20728b6ed6465bbedc63d22e4d3198.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Netgem-eu_TravelXPFR/playlist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/fast_travelxpfr.png"
+  },
+  {
+    "name": "Just for laughs HD",
+    "type": "lifestyle",
+    "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/dda633df-ff1a-4127-9533-086f91bb67ff/cb6e197e-fdf9-4dcd-860d-b8c519ef288f/1.m3u8",
+    "img": "https://picserve.netplus.ch/channels/fast_justforlaughs.png"
+  },
+  {
+    "name": "AUTOMOTION FHD",
+    "type": "lifestyle",
+    "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e00855a9-5ea6-44da-a1d2-ec86f3cc29bb/5895133d-1e54-4165-9a38-20aa207ff391/1.m3u8",
+    "img": "https://picserve.netplus.ch/channels/automotion.png"
+  },
+  {
+    "name": "wetter.tv HD",
+    "type": "lifestyle",
+    "url": "https://streaming.meteonews.net/hls/stream.m3u8",
+    "img": "https://wetter.tv/images/wetter-tv-logo.svg"
+  },
+  {
+    "name": "ADTV HD",
+    "type": "lifestyle",
+    "url": "http://bblackclassik.vedge.infomaniak.com/livecast/ik:bblackclassik/manifest.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
+    "name": "MDL Monde Du Loisir TV HD",
+    "type": "lifestyle",
+    "url": "http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/mondeduloisir.png"
+  },
+  {
+    "name": "750g TV",
+    "type": "lifestyle",
+    "url": "https://dyc8bdiow0oz1.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-qique82ecf5q8/pcorn.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/c/c8/750g_logo.png"
+  },
+  {
+    "name": "Y'a que la vérité qui compte",
+    "type": "lifestyle",
+    "url": "https://jmp2.uk/stvp-FRBC900003KP",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC900003KP_20250923T010349SQUARE.png"
+  },
+  {
+    "name": "100% Comedy",
+    "type": "lifestyle",
+    "url": "https://jmp2.uk/stvp-FR3600003DS",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3600003DS_20251209T004448SQUARE.png"
+  },
+  {
+    "name": "Epicurieux avec Jamy",
+    "type": "lifestyle",
+    "url": "https://jmp2.uk/stvp-FRBD5100003TP",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD5100003TP_20251202T002632SQUARE.png"
+  },
+  {
+    "name": "J'irai dormir chez vous",
+    "type": "lifestyle",
+    "url": "https://jmp2.uk/stvp-FRBD4800001P4",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4800001P4_20241106T142647SQUARE.png"
+  },
+  {
+    "name": "Destination Nature",
+    "type": "lifestyle",
+    "url": "https://jmp2.uk/stvp-FRBC4000001IO",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC4000001IO_20250722T005817SQUARE.png"
+  },
+  {
+    "name": "TV5 Monde Voyage",
+    "type": "lifestyle",
+    "url": "https://jmp2.uk/stvp-FR1800004EP",
+    "img": "https://ivoirechannel.ci/atvapp/res/tvlogos/tv5mondevoyage_logobbg.png"
+  },
+  {
+    "name": "HANDICAP TV HD",
+    "type": "lifestyle",
+    "url": "https://srv.webtvmanager.fr:3697/stream/play.m3u8",
+    "img": "https://i.imgur.com/vXbAeD0.png"
+  },
+  {
+    "name": "Les secrets de nos régions France",
+    "type": "lifestyle",
+    "url": "https://amg02393-awpg-amg02393c6-rakuten-uk-2460.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg02393-awpg-lessecretsdenosregions-rakutenuk/playlist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/fast_lessecretsdenosregions.png"
+  },
+  {
+    "name": "LE MEILLEUR D'ARTHUR HD",
+    "type": "lifestyle",
+    "url": "https://amg02393-awpg-amg02393c2-rakuten-uk-2464.playouts.now.amagi.tv/playlist/amg02393-awpg-lemeilleurdarthur-rakutenuk/playlist.m3u8",
+    "img": "https://freebox.cdn.scw.iliad.fr/large_Logo_Le_Meilleurd_Arthur_colored_3f4b333562.png"
+  },
+  {
+    "name": "english Club TV",
+    "type": "lifestyle",
+    "url": "https://dash4.antik.sk/live/test_ectv_hd_1200/playlist.m3u8",
+    "img": "https://english-club.tv/wp-content/uploads/2015/09/logo-round.png"
+  },
+  {
+    "name": "Food Network IT HD",
+    "type": "lifestyle",
+    "url": "https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8",
+    "img": "https://static.epg.best/it/foodnetwork.it.png"
+  },
+  {
+    "name": "ClassTV MODA IT HD",
+    "type": "lifestyle",
+    "url": "https://de7w7o1fgdvs4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-98ub43liqixi4/0e8e584b-60e7-4c2b-ab88-9db01211bf55/0.m3u8",
+    "img": "https://static.epg.best/it/classtvmoda.it.png"
+  },
+  {
+    "name": "HGTV HD",
+    "type": "lifestyle",
+    "url": "https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8",
+    "img": "https://static.epg.best/it/hgtv.it.png"
+  },
+  {
+    "name": "QS24.TV HD",
+    "type": "lifestyle",
+    "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/126101/126101_264_live.m3u8",
+    "img": "https://www.qs24.tv/images/Logo-Gesundheitskompas-weiss-9000.png"
+  },
+  {
+    "name": "time2Rlx HD",
+    "type": "lifestyle",
+    "url": "https://amg00735-amg00735c51-wedotv-eu-7283.playouts.now.amagi.tv/playlist.m3u8",
+    "img": "https://.png"
+  },
+  {
+    "name": "TV5MONDE Chefs HD",
+    "type": "lifestyle",
+    "url": "https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
+    "name": "Comedy Central HD",
+    "type": "lifestyle",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/comedycentral.png"
+  },
+  {
+    "name": "my zen TV",
+    "type": "lifestyle",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8",
+    "img": "https://i.imgur.com/fIi8o0C.png"
+  },
+  {
+    "name": "Ushuaïa TV",
+    "type": "lifestyle",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8",
+    "img": "https://thumb.wikimedia.org/wikipedia/fr/thumb/d/d0/Ushua%C3%AFa_TV_logo_2019.svg/250px-Ushua%C3%AFa_TV_logo_2019.svg.png"
   },
   {
     "name": "mezzo HD",
@@ -1638,6 +2130,66 @@
     "img": "https://picserve.netplus.ch/channels/videoitalia.png"
   },
   {
+    "name": "DBMTV HD Digital Black music HD",
+    "type": "music",
+    "url": "http://dbmtv.vedge.infomaniak.com/livecast/ik:dbmtv/playlist.m3u8",
+    "img": "https://gamako.net/iptv/logos/blacklogos/dbm_logobbg.png"
+  },
+  {
+    "name": "Generations TV HD",
+    "type": "music",
+    "url": "https://generation-tv.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8",
+    "img": "https://generations.fr/media/option/thumb/161x68_logo-generations-50770.webp"
+  },
+  {
+    "name": "TRACE URBAN HD",
+    "type": "music",
+    "url": "https://lightning-traceurban-samsungau.amagi.tv/playlist720p.m3u8",
+    "img": "https://picserve.netplus.ch/channels/traceurban.png"
+  },
+  {
+    "name": "TRACE LATINA HD",
+    "type": "music",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatinach-samsungch/playlist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/tracelatina.png"
+  },
+  {
+    "name": "BB BLACK! Africa HD",
+    "type": "music",
+    "url": "https://bblackafrica.vedge.infomaniak.com/livecast/ik:bblackafrica/manifest.m3u8",
+    "img": "https://picserve.netplus.ch/channels/bblackafrica.png"
+  },
+  {
+    "name": "BB BLACK! Caribbean HD",
+    "type": "music",
+    "url": "https://bblackcaribbean.vedge.infomaniak.com/livecast/ik:bblackcaribbean/manifest.m3u8",
+    "img": "https://picserve.netplus.ch/channels/bblackcaribbean.png"
+  },
+  {
+    "name": "Vevo '70s & '80s",
+    "type": "music",
+    "url": "https://jmp2.uk/stvp-GBBD1900009UD",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD1900009UD_20250107T030827SQUARE.png"
+  },
+  {
+    "name": "Vevo '90s & '00s",
+    "type": "music",
+    "url": "https://jmp2.uk/stvp-GBBC2100002HP",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC2100002HP_20250107T025831SQUARE.png"
+  },
+  {
+    "name": "Vevo Hip Hop & RnB",
+    "type": "music",
+    "url": "https://jmp2.uk/stvp-GBBD2300001C0",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD2300001C0_20250107T030829SQUARE.png"
+  },
+  {
+    "name": "Vevo Pop",
+    "type": "music",
+    "url": "https://amg00056-amg00056c7-rakuten-ch-6786.playouts.now.amagi.tv/playlist.m3u8",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC19000017V_20250107T025833SQUARE.png"
+  },
+  {
     "name": "PTV PUISSANCE TV",
     "type": "music",
     "url": "https://puissancetelevision.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8",
@@ -1660,6 +2212,30 @@
     "type": "music",
     "url": "https://33dm06.vedge.infomaniak.com/livecast/ik:33dm06/manifest.m3u8",
     "img": "https://i.ibb.co/SwvbkW2V/peyi.jpg"
+  },
+  {
+    "name": "FUN RADIO TV HD",
+    "type": "music",
+    "url": "https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8",
+    "img": "https://i.ibb.co/ByN83p3/funradtv.png"
+  },
+  {
+    "name": "Radio Italia tv",
+    "type": "music",
+    "url": "https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/stream03/streamPlaylist.m3u8",
+    "img": "https://picserve.netplus.ch/channels/radioitalia.png"
+  },
+  {
+    "name": "Deejay TV HD",
+    "type": "music",
+    "url": "https://streamcdng19-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/index.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
+    "name": "KISS KISS HD",
+    "type": "music",
+    "url": "https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8?FLID=1",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
   },
   {
     "name": "Musig24 Schweizer musik schlager",
@@ -1710,7 +2286,7 @@
     "img": "https://static.elektamedia.com/ch/tmc_00s.png"
   },
   {
-    "name": "Movie Music by STINGRAY HD",
+    "name": "Movie music by STINGRAY HD",
     "type": "music",
     "url": "https://799d3689.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/V2Vkb1RWLWV1X01vdmllTXVzaWNieVN0aW5ncmF5X0hMUw/f03a879d-41f6-4bf1-9e9d-c0985374a99a/3.m3u8",
     "img": "https://www.stingray.com/wp-content/uploads/2024/12/movie-music_logo.svg"
@@ -1740,16 +2316,22 @@
     "img": "https://assets.radioplayer.org/276/276377/11/4215-mst05n26.png"
   },
   {
+    "name": "Radio Italia live",
+    "type": "music",
+    "url": "https://radioitalialive.akamaized.net/hls/live/2124228/radioitalialive/stream03/streamPlaylist.m3u8",
+    "img": "https://www.radioitalia.it/images/logo-radioitalia-200.png"
+  },
+  {
     "name": "RTL102.5 HD",
     "type": "music",
     "url": "https://pb-xr8iccrw35yso.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-xr8iccrw35yso/4baf5509-b693-48bc-8e22-12496209477d/1.m3u8",
     "img": "https://static.epg.best/it/rtl1025.it.png"
   },
   {
-    "name": "M6Music",
+    "name": "M6music",
     "type": "music",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8",
-    "img": "https://thumb.wikimedia.org/wikipedia/fr/thumb/1/1d/M6_Music_2012.png/250px-M6_Music_2012.png"
+    "img": "https://thumb.wikimedia.org/wikipedia/fr/thumb/1/1d/M6_music_2012.png/250px-M6_music_2012.png"
   },
   {
     "name": "Melody",
@@ -1758,16 +2340,28 @@
     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Melody_logo_2013.png/500px-Melody_logo_2013.png"
   },
   {
-    "name": "MTV France HD",
-    "type": "people",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/mtvfrance/browser-HLS8/mtvfrance.m3u8",
-    "img": "https://picserve.netplus.ch/channels/mtvfrance.png"
-  },
-  {
     "name": "kto HD",
     "type": "religion",
     "url": "https://livekto.akamaized.net/hls/live/20000018/ktotv/master.m3u8",
     "img": "https://picserve.netplus.ch/channels/kto.png"
+  },
+  {
+    "name": "DieuTV HD",
+    "type": "religion",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/maxtv/browser-HLS8/maxtv.m3u8",
+    "img": "https://picserve.netplus.ch/channels/maxtv.png"
+  },
+  {
+    "name": "Global Buddhist Network HD",
+    "type": "religion",
+    "url": "https://us.gbnus.com/live/dhamma_high/playlist.m3u8",
+    "img": "https://i.imgur.com/fU0ZhKD.png"
+  },
+  {
+    "name": "Die Neue Zeit TV",
+    "type": "religion",
+    "url": "https://bild-und-ton.stream/die-neue-zeit-tv-live/smil:dnz-de.smil/manifest.m3u8",
+    "img": "https://www.die-neue-zeit.tv/wp-content/uploads/dnz-logo-2.png"
   },
   {
     "name": "bibel tv HD",
@@ -1782,6 +2376,12 @@
     "img": "https://static.epg.best/de/k-tv.de.png"
   },
   {
+    "name": "Vatican media Europa",
+    "type": "religion",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/playlist.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
     "name": "Daystar TV HD",
     "type": "religion",
     "url": "https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8",
@@ -1794,640 +2394,58 @@
     "img": "https://picserve.netplus.ch/channels/kto.png"
   },
   {
-    "name": "DieuTV HD",
-    "type": "Religion",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/maxtv/browser-HLS8/maxtv.m3u8",
-    "img": "https://picserve.netplus.ch/channels/maxtv.png"
+    "name": "TF1 CH HD",
+    "type": "Generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/tf1hd/browser-HLS8/tf1hd.m3u8",
+    "img": "https://picserve.netplus.ch/channels/tf1hd.png"
   },
   {
-    "name": "COMEDY CENTRAL HD",
-    "type": "comedy",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/comedycentral/browser-HLS8/comedycentral.m3u8",
-    "img": "https://picserve.netplus.ch/channels/comedycentral.png"
+    "name": "France2 HD",
+    "type": "Generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/france2hd/browser-HLS8/france2hd.m3u8",
+    "img": "https://picserve.netplus.ch/channels/france2hd.png"
   },
   {
-    "name": "nickelodeon D",
-    "type": "comedy",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/comedycentralnick/browser-HLS8/comedycentralnick.m3u8",
-    "img": "https://picserve.netplus.ch/channels/comedycentralnick.png"
+    "name": "France3 HD",
+    "type": "Generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/france3hd/browser-HLS8/france3hd.m3u8",
+    "img": "https://picserve.netplus.ch/channels/france3hd.png"
   },
   {
-    "name": "LA7 CINEMA HD 720p",
-    "type": "movie",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/la7d/browser-HLS8/la7d.m3u8",
-    "img": "https://picserve.netplus.ch/channels/la7d.png"
+    "name": "M6 CH HD",
+    "type": "Generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/m6hd/browser-HLS8/m6hd.m3u8",
+    "img": "https://picserve.netplus.ch/channels/m6hd.png"
   },
   {
-    "name": "FILM4",
-    "type": "movie",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/film4/browser-HLS8/film4.m3u8",
-    "img": "https://picserve.netplus.ch/channels/film4.png"
+    "name": "TMC HD",
+    "type": "Generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/tmc/browser-HLS8/tmc.m3u8",
+    "img": "https://picserve.netplus.ch/channels/tmc.png"
   },
   {
-    "name": "ACTION",
-    "type": "movie",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/crimedistric.png"
+    "name": "W9 HD",
+    "type": "Generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/w9/browser-HLS8/w9.m3u8",
+    "img": "https://picserve.netplus.ch/channels/w9.png"
   },
   {
-    "name": "FashionTV HD",
-    "type": "lifestyle",
-    "url": "https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8",
-    "img": "https://picserve.netplus.ch/channels/fashiontv.png"
+    "name": "TFX HD",
+    "type": "Generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/nt1/browser-HLS8/nt1.m3u8",
+    "img": "https://picserve.netplus.ch/channels/nt1.png"
   },
   {
-    "name": "HANDICAP TV HD",
-    "type": "lifestyle",
-    "url": "https://srv.webtvmanager.fr:3697/stream/play.m3u8",
-    "img": "https://i.imgur.com/vXbAeD0.png"
+    "name": "T18 HD",
+    "type": "Generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/t18/browser-HLS8/t18.m3u8",
+    "img": "https://picserve.netplus.ch/channels/t18.png"
   },
   {
-    "name": "my zen TV",
-    "type": "lifestyle",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8",
-    "img": "https://i.imgur.com/fIi8o0C.png"
-  },
-  {
-    "name": "food network E HD",
-    "type": "cooking",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/foodnetwork/browser-HLS8/foodnetwork.m3u8",
-    "img": "https://picserve.netplus.ch/channels/foodnetwork.png"
-  },
-  {
-    "name": "750g TV",
-    "type": "cooking",
-    "url": "https://dyc8bdiow0oz1.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-qique82ecf5q8/pcorn.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/c/c8/750g_logo.png"
-  },
-  {
-    "name": "TV5MONDE Chefs HD",
-    "type": "cooking",
-    "url": "https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8",
-    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
-  },
-  {
-    "name": "TV5MONDE Info (1080p) [Geo-blocked]",
-    "type": "Uncategorized",
-    "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8",
-    "img": "https://picserve.netplus.ch/channels/fast_tv5mondeinfofr.png"
-  },
-  {
-    "name": "The Explorers HD",
-    "type": "Uncategorized",
-    "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/d7b8d2d2-30c5-4362-8735-ac91f9e17134/458be94d-45ec-44e7-a92b-eca318c910c6/2.m3u8",
-    "img": "https://assets.theexplorers.com/img/layout/logo_the_explorer_bleu.svg"
-  },
-  {
-    "name": "Voyages+ FHD",
-    "type": "Uncategorized",
-    "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/07e41745-4900-4d3e-ba9e-526a6e821bdf/1ea1f2e1-1299-4db2-be2f-3c76a446f085/2.m3u8",
-    "img": "https://picserve.netplus.ch/channels/fast_voyagesplus.png"
-  },
-  {
-    "name": "travelxp HD",
-    "type": "Uncategorized",
-    "url": "https://fe20728b6ed6465bbedc63d22e4d3198.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Netgem-eu_TravelXPFR/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/fast_travelxpfr.png"
-  },
-  {
-    "name": "Just for laughs HD",
-    "type": "Uncategorized",
-    "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/dda633df-ff1a-4127-9533-086f91bb67ff/cb6e197e-fdf9-4dcd-860d-b8c519ef288f/1.m3u8",
-    "img": "https://picserve.netplus.ch/channels/fast_justforlaughs.png"
-  },
-  {
-    "name": "AUTOMOTION FHD",
-    "type": "Uncategorized",
-    "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e00855a9-5ea6-44da-a1d2-ec86f3cc29bb/5895133d-1e54-4165-9a38-20aa207ff391/1.m3u8",
-    "img": "https://picserve.netplus.ch/channels/automotion.png"
-  },
-  {
-    "name": "ADN Animation Digital Network HD",
-    "type": "Uncategorized",
-    "url": "https://mtd-adn-netgem.otteravision.com/mtd/adn/adn_720p_high.m3u8",
-    "img": "https://picserve.netplus.ch/channels/fast_adn.png"
-  },
-  {
-    "name": "Al24news HD",
-    "type": "Uncategorized",
-    "url": "https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_1080p/chunks.m3u8",
-    "img": "https://picserve.netplus.ch/channels/al24news.png"
-  },
-  {
-    "name": "DBMTV HD Digital Black Music HD",
-    "type": "Uncategorized",
-    "url": "http://dbmtv.vedge.infomaniak.com/livecast/ik:dbmtv/playlist.m3u8",
-    "img": "https://gamako.net/iptv/logos/blacklogos/dbm_logobbg.png"
-  },
-  {
-    "name": "Generations TV HD",
-    "type": "Uncategorized",
-    "url": "https://generation-tv.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8",
-    "img": "https://generations.fr/media/option/thumb/161x68_logo-generations-50770.webp"
-  },
-  {
-    "name": "ivoire channel",
-    "type": "Uncategorized",
-    "url": "https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8",
-    "img": "https://gamako.net/iptv/logos/blacklogos/ivoirechannel_logobbg.png"
-  },
-  {
-    "name": "TRACE URBAN HD",
-    "type": "Uncategorized",
-    "url": "https://lightning-traceurban-samsungau.amagi.tv/playlist720p.m3u8",
-    "img": "https://picserve.netplus.ch/channels/traceurban.png"
-  },
-  {
-    "name": "TRACE LATINA HD",
-    "type": "Uncategorized",
-    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatinach-samsungch/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/tracelatina.png"
-  },
-  {
-    "name": "BB BLACK! Africa HD",
-    "type": "Uncategorized",
-    "url": "https://bblackafrica.vedge.infomaniak.com/livecast/ik:bblackafrica/manifest.m3u8",
-    "img": "https://picserve.netplus.ch/channels/bblackafrica.png"
-  },
-  {
-    "name": "BB BLACK! Caribbean HD",
-    "type": "Uncategorized",
-    "url": "https://bblackcaribbean.vedge.infomaniak.com/livecast/ik:bblackcaribbean/manifest.m3u8",
-    "img": "https://picserve.netplus.ch/channels/bblackcaribbean.png"
-  },
-  {
-    "name": "ADTV HD",
-    "type": "Uncategorized",
-    "url": "http://bblackclassik.vedge.infomaniak.com/livecast/ik:bblackclassik/manifest.m3u8",
-    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
-  },
-  {
-    "name": "MDL Monde Du Loisir TV HD",
-    "type": "Uncategorized",
-    "url": "http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/mondeduloisir.png"
-  },
-  {
-    "name": "Frequence Novelas F HD",
-    "type": "Uncategorized",
-    "url": "https://amg00711-zylo-amg00711c4-rakuten-us-769.playouts.now.amagi.tv/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/fast_frequencenovelas.png"
-  },
-  {
-    "name": "SCREAM IN F HD",
-    "type": "Uncategorized",
-    "url": "https://zylo-screamin-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-screamin-rakuten/CDN/master.m3u8",
-    "img": "https://picserve.netplus.ch/channels/fast_screamin.png"
-  },
-  {
-    "name": "BFM2. HD",
-    "type": "Uncategorized",
-    "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM2/index.m3u8",
-    "img": "https://www.bfmtv.com/assets/v29/images/bfm2_direct_logo.bfd86ff55d6f8abea0d6bf696cc89388.svg"
-  },
-  {
-    "name": "Les secrets de nos régions France",
-    "type": "Uncategorized",
-    "url": "https://amg02393-awpg-amg02393c6-rakuten-uk-2460.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg02393-awpg-lessecretsdenosregions-rakutenuk/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/fast_lessecretsdenosregions.png"
-  },
-  {
-    "name": "Die Neue Zeit TV",
-    "type": "Uncategorized",
-    "url": "https://bild-und-ton.stream/die-neue-zeit-tv-live/smil:dnz-de.smil/manifest.m3u8",
-    "img": "https://www.die-neue-zeit.tv/wp-content/uploads/dnz-logo-2.png"
-  },
-  {
-    "name": "MATELE (1080i)",
-    "type": "Uncategorized",
-    "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/chunklist.m3u8",
-    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
-  },
-  {
-    "name": "Radio Italia tv",
-    "type": "Uncategorized",
-    "url": "https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/stream03/streamPlaylist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/radioitalia.png"
-  },
-  {
-    "name": "Deejay TV HD",
-    "type": "Uncategorized",
-    "url": "https://streamcdng19-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/index.m3u8",
-    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
-  },
-  {
-    "name": "Reggio TV HD",
-    "type": "Uncategorized",
-    "url": "https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8",
-    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
-  },
-  {
-    "name": "TRENTINO TV HD",
-    "type": "Uncategorized",
-    "url": "https://tntv.fluid.stream/TrentinoTV/livestream/playlist.m3u8",
-    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
-  },
-  {
-    "name": "TELENORD",
-    "type": "Uncategorized",
-    "url": "https://64b16f23efbee.streamlock.net/telenord/telenord/playlist.m3u8",
-    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
-  },
-  {
-    "name": "RADIO FRECCIA TV HD",
-    "type": "Uncategorized",
-    "url": "https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/chunklist.m3u8",
-    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
-  },
-  {
-    "name": "KISS KISS HD",
-    "type": "Uncategorized",
-    "url": "https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8?FLID=1",
-    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
-  },
-  {
-    "name": "SPORTDIGITAL FREE HD deutsch",
-    "type": "Uncategorized",
-    "url": "https://jmp2.uk/stvp-DEAJ0500429A",
-    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
-  },
-  {
-    "name": "wetter.tv HD",
-    "type": "wetter",
-    "url": "https://streaming.meteonews.net/hls/stream.m3u8",
-    "img": "https://wetter.tv/images/wetter-tv-logo.svg"
-  },
-  {
-    "name": "Vevo '70s & '80s",
-    "type": "Musique",
-    "url": "https://jmp2.uk/stvp-GBBD1900009UD",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD1900009UD_20250107T030827SQUARE.png"
-  },
-  {
-    "name": "Vevo '90s & '00s",
-    "type": "Musique",
-    "url": "https://jmp2.uk/stvp-GBBC2100002HP",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC2100002HP_20250107T025831SQUARE.png"
-  },
-  {
-    "name": "Vevo Hip Hop & RnB",
-    "type": "Musique",
-    "url": "https://jmp2.uk/stvp-GBBD2300001C0",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD2300001C0_20250107T030829SQUARE.png"
-  },
-  {
-    "name": "Vevo Pop",
-    "type": "Musique",
-    "url": "https://amg00056-amg00056c7-rakuten-ch-6786.playouts.now.amagi.tv/playlist.m3u8",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC19000017V_20250107T025833SQUARE.png"
-  },
-  {
-    "name": "SONY ONE HITS ACTION",
-    "type": "Cinéma",
-    "url": "https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8",
-    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
-  },
-  {
-    "name": "SONY ONE HITS COMEDIE",
-    "type": "Cinéma",
-    "url": "https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8",
-    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
-  },
-  {
-    "name": "SONY ONE FAVORIS",
-    "type": "Cinéma",
-    "url": "https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8",
-    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
-  },
-  {
-    "name": "CINE NANAR",
-    "type": "Cinéma",
-    "url": "https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/fast_cinenanar.png"
-  },
-  {
-    "name": "EMOTION'L HD",
-    "type": "Cinéma",
-    "url": "https://amg00711-zylo-france-zylo-emotional-rakuten-frukp.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-emotional-rakuten/CDN/master.m3u8",
-    "img": "https://picserve.netplus.ch/channels/fast_emotionl.png"
-  },
-  {
-    "name": "SONY ONE THE BLACKLIST",
-    "type": "Séries et Divertissements",
-    "url": "https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8",
-    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
-  },
-  {
-    "name": "ENQUÊTES DE CHOC",
-    "type": "Séries et Divertissements",
-    "url": "https://fastmedia-enquetesdechoc-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-fastmedia-enquetesdechoc-rakuten/CDN/playlist.m3u8",
-    "img": "https://freebox.cdn.scw.iliad.fr/medium_E02656638_HHSEUK_007310_Flag_A_Overlay_Home_Screen_1_1_Sq_1000x1000px_Template_v02_copie_8aaa923ce1.jpg"
-  },
-  {
-    "name": "LE MEILLEUR D'ARTHUR HD",
-    "type": "Séries et Divertissements",
-    "url": "https://amg02393-awpg-amg02393c2-rakuten-uk-2464.playouts.now.amagi.tv/playlist/amg02393-awpg-lemeilleurdarthur-rakutenuk/playlist.m3u8",
-    "img": "https://freebox.cdn.scw.iliad.fr/large_Logo_Le_Meilleurd_Arthur_colored_3f4b333562.png"
-  },
-  {
-    "name": "GONG HD",
-    "type": "Séries et Divertissements",
-    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01596-gongnetworks-gong-samsungfr/playlist.m3u8",
-    "img": "https://i.ibb.co/MMpFXQL/gong.jpg"
-  },
-  {
-    "name": "Vosges TV",
-    "type": "",
-    "url": "https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8",
-    "img": "https://i.postimg.cc/6qSJsv8k/vosgestv.png"
-  },
-  {
-    "name": "TECH&CO",
-    "type": "informations",
-    "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?start=LIVE&end=END",
-    "img": "https://freebox.cdn.scw.iliad.fr/medium_logo_TECH_and_Co_fondblanc_freebox_1000x1000_dbcd77195a.png"
-  },
-  {
-    "name": "Y'a que la vérité qui compte",
-    "type": "Divertissement",
-    "url": "https://jmp2.uk/stvp-FRBC900003KP",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC900003KP_20250923T010349SQUARE.png"
-  },
-  {
-    "name": "100% Comedy",
-    "type": "Divertissement",
-    "url": "https://jmp2.uk/stvp-FR3600003DS",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3600003DS_20251209T004448SQUARE.png"
-  },
-  {
-    "name": "Epicurieux avec Jamy",
-    "type": "Divertissement",
-    "url": "https://jmp2.uk/stvp-FRBD5100003TP",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD5100003TP_20251202T002632SQUARE.png"
-  },
-  {
-    "name": "Alerte à Malibu",
-    "type": "Séries TV",
-    "url": "https://jmp2.uk/stvp-FRBC4700002RF",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC4700002RF_20251028T011415SQUARE.png"
-  },
-  {
-    "name": "Passion Bollywood",
-    "type": "Séries",
-    "url": "https://jmp2.uk/stvp-FR1100001V1",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1100001V1_20250513T005820SQUARE.png"
-  },
-  {
-    "name": "J'irai dormir chez vous",
-    "type": "Documentaires",
-    "url": "https://jmp2.uk/stvp-FRBD4800001P4",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4800001P4_20241106T142647SQUARE.png"
-  },
-  {
-    "name": "Destination Nature",
-    "type": "Documentaires",
-    "url": "https://jmp2.uk/stvp-FRBC4000001IO",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC4000001IO_20250722T005817SQUARE.png"
-  },
-  {
-    "name": "TV5 Monde Voyage",
-    "type": "Voyages et Gastronomie",
-    "url": "https://jmp2.uk/stvp-FR1800004EP",
-    "img": "https://ivoirechannel.ci/atvapp/res/tvlogos/tv5mondevoyage_logobbg.png"
-  },
-  {
-    "name": "Global Buddhist Network HD",
-    "type": "Religious",
-    "url": "https://us.gbnus.com/live/dhamma_high/playlist.m3u8",
-    "img": "https://i.imgur.com/fU0ZhKD.png"
-  },
-  {
-    "name": "Fox LiveNOW",
-    "type": "US news",
-    "url": "https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8",
-    "img": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2023/01/1184/666/LiveNOW-logo-1280x720.jpg"
-  },
-  {
-    "name": "FUN RADIO TV BE HD",
-    "type": "MUSIQUE",
-    "url": "https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8",
-    "img": "https://i.ibb.co/ByN83p3/funradtv.png"
-  },
-  {
-    "name": "RIK SAT HD",
-    "type": "CY generalist",
-    "url": "https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8",
-    "img": "https://cybc-live-c0d88c0c0329463880899f538858-629d3a6.aldryn-media.com/images/new_rik-sat-logo.original.png"
-  },
-  {
-    "name": "More Than Sports TV HD",
-    "type": "sports",
-    "url": "https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8",
-    "img": "https://i.postimg.cc/L5DYvxw9/morethansportstv.png"
-  },
-  {
-    "name": "English Club TV",
-    "type": "Learning",
-    "url": "https://dash4.antik.sk/live/test_ectv_hd_1200/playlist.m3u8",
-    "img": "https://english-club.tv/wp-content/uploads/2015/09/logo-round.png"
-  },
-  {
-    "name": "GB News HD",
-    "type": "News",
-    "url": "https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8",
-    "img": "https://static.epg.best/gb/gbnews.gb.png"
-  },
-  {
-    "name": "N24 Doku HD",
-    "type": "documentaries",
-    "url": "https://w-n24doku2weltcms.akamaized.net/hls/live/2106400/N24Doku-SES/master.m3u8",
-    "img": "https://static.epg.best/de/N24Doku.de.png"
-  },
-  {
-    "name": "Rugby Zone",
-    "type": "UK SPORTS",
-    "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/3d98c73d-ddae-4260-a640-e2e443a0b6ce/27173802-f7ef-4e18-ab7e-f4c2e3da9326/2.m3u8",
-    "img": "https://picserve.netplus.ch/channels/fast_rugbyzone.png"
-  },
-  {
-    "name": "Wired2fish",
-    "type": "UK SPORTS",
-    "url": "https://b0530716d58747539cefbb49fbcf833c.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-80-WIRED2FISH-SPORTSTRIBALTV/16dd0c46-4f8b-457b-b84c-7e3ecc8a9059/0.m3u8",
-    "img": "https://picserve.netplus.ch/channels/fast_wired2fish.png"
-  },
-  {
-    "name": "TVR INFO Romania INFO HD",
-    "type": "RO news",
-    "url": "https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/index.m3u8",
-    "img": "https://tvrinfo.ro/wp-content/themes/tvr/images/white-logo.svg"
-  },
-  {
-    "name": "RTL Luxembourg HD",
-    "type": "LU generalist",
-    "url": "https://stream.rtl.lu/data/live/tele/channel1/720p.m3u8",
-    "img": "https://static.epg.best/lu/RTL.bj.png"
-  },
-  {
-    "name": "TRT WORLD HD",
-    "type": "TR news",
-    "url": "https://tv-trtworld.medya.trt.com.tr/master_720.m3u8",
-    "img": "https://static.epg.best/tr/trtworld.tr.png"
-  },
-  {
-    "name": "1+1 NEWS Ukrain",
-    "type": "UA news",
-    "url": "https://1936287162.rsc.cdn77.org/hls/54jCArWE/stream.m3u8",
-    "img": "https://static.epg.best/ua/1plus1.ua.png"
-  },
-  {
-    "name": "FAST & FUNBOX HD",
-    "type": "UK sport",
-    "url": "https://dash4.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8",
-    "img": "https://static.epg.best/de/funbox.uk.png"
-  },
-  {
-    "name": "euronews. de HD",
-    "type": "DE news",
-    "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8",
-    "img": "https://static.epg.best/de/euronews.de.png"
-  },
-  {
-    "name": "Brut.",
-    "type": "Documentary",
-    "url": "https://jmp2.uk/stvp-CH700006GD",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH700006GD_20260622T063136SQUARE.png"
-  },
-  {
-    "name": "Discovery Channel HD",
-    "type": "Documentary",
-    "url": "http://192.99.186.30/stream/68/index.m3u8",
-    "img": "https://picserve.netplus.ch/channels/discoverychannel.png"
-  },
-  {
-    "name": "Investigation Discovery",
-    "type": "Documentary",
-    "url": "http://192.99.186.30/stream/81/index.m3u8",
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/langfr-330px-InvestigationDiscoveryLogo2020.svg.png"
-  },
-  {
-    "name": "Radio Italia live",
-    "type": "IT local",
-    "url": "https://radioitalialive.akamaized.net/hls/live/2124228/radioitalialive/stream03/streamPlaylist.m3u8",
-    "img": "https://www.radioitalia.it/images/logo-radioitalia-200.png"
-  },
-  {
-    "name": "Food Network IT HD",
-    "type": "IT cooking",
-    "url": "https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8",
-    "img": "https://static.epg.best/it/foodnetwork.it.png"
-  },
-  {
-    "name": "ClassTV MODA IT HD",
-    "type": "IT fashion",
-    "url": "https://de7w7o1fgdvs4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-98ub43liqixi4/0e8e584b-60e7-4c2b-ab88-9db01211bf55/0.m3u8",
-    "img": "https://static.epg.best/it/classtvmoda.it.png"
-  },
-  {
-    "name": "Sportitalia HD",
-    "type": "IT sport",
-    "url": "https://d2jkw86a67nj1h.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-dbb29xswlo1zn/9bbb3446-b6a8-411b-aca3-89273004b2c4/3.m3u8",
-    "img": "https://static.epg.best/it/sportitalia.it.png"
-  },
-  {
-    "name": "AUTOMOTO IT",
-    "type": "IT sport",
-    "url": "https://d2d70kuzq4qhmm.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-nwqkjgrx3umyk/726c5407-75a8-4485-909e-c1d4d05c6754/1.m3u8",
-    "img": "https://static.epg.best/it/automoto.it.png"
-  },
-  {
-    "name": "DISCOVERY IT",
-    "type": "IT generalist",
-    "url": "https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8",
-    "img": "https://static.epg.best/it/discovery.it.png"
-  },
-  {
-    "name": "Giallo IT",
-    "type": "IT generalist",
-    "url": "https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8",
-    "img": "https://static.epg.best/it/giallo.it.png"
-  },
-  {
-    "name": "Real Time IT HD",
-    "type": "IT generalist",
-    "url": "https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8",
-    "img": "https://static.epg.best/it/realtime.it.png"
-  },
-  {
-    "name": "HGTV HD",
-    "type": "Lifestyle",
-    "url": "https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8",
-    "img": "https://static.epg.best/it/hgtv.it.png"
-  },
-  {
-    "name": "QS24.TV HD",
-    "type": "health",
-    "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/126101/126101_264_live.m3u8",
-    "img": "https://www.qs24.tv/images/Logo-Gesundheitskompas-weiss-9000.png"
-  },
-  {
-    "name": "time2Rlx HD",
-    "type": "leisure",
-    "url": "https://amg00735-amg00735c51-wedotv-eu-7283.playouts.now.amagi.tv/playlist.m3u8",
-    "img": "https://.png"
-  },
-  {
-    "name": "TV RT Rheintal",
-    "type": "CH region",
-    "url": "https://rtmp-vl.fidion.de/live/tvrt.m3u8",
-    "img": "https://www.tvrt.ch/design2020/logos/logo-tvrt-head.svg"
-  },
-  {
-    "name": "NEXT TV",
-    "type": "FR series",
-    "url": "https://video1.getstreamhosting.com:1936/NextTV/live/main_stream.m3u8",
-    "img": "https://gamako.net/iptv/logos/blacklogos/nexttv_logobbg.png"
-  },
-  {
-    "name": "Star Novelas",
-    "type": "FR series",
-    "url": "https://video1.getstreamhosting.com:1936/StarPlusNovelas/live/main_stream.m3u8",
-    "img": "https://gamako.net/iptv/logos/blacklogos/starplus_logobbg.png"
-  },
-  {
-    "name": "TV5Monde Europe HD",
-    "type": "FR generalist",
-    "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8",
-    "img": "https://w7.pngwing.com/pngs/92/18/png-transparent-logo-europe-tv5monde-brand-trademark-ultra-europe-logo-television-blue-text.png"
-  },
-  {
-    "name": "AUTOMOTO HD",
-    "type": "auto moto",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/automoto.png"
-  },
-  {
-    "name": "Comedy Central HD",
-    "type": "entertainement",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/comedycentral.png"
-  },
-  {
-    "name": "rtbf La une",
-    "type": "entertainement",
-    "url": "http://41.205.93.154/LA-UNE/index.m3u8",
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/RTBF_la_une_logo_2025.svg/langfr-960px-RTBF_la_une_logo_2025.svg.png"
-  },
-  {
-    "name": "Ushuaïa TV",
-    "type": "discover",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8",
-    "img": "https://thumb.wikimedia.org/wikipedia/fr/thumb/d/d0/Ushua%C3%AFa_TV_logo_2019.svg/250px-Ushua%C3%AFa_TV_logo_2019.svg.png"
-  },
-  {
-    "name": "Vatican media Europa",
-    "type": "religious",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/playlist.m3u8",
-    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+    "name": "CSTAR HD",
+    "type": "Generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/d17/browser-HLS8/d17.m3u8",
+    "img": "https://picserve.netplus.ch/channels/d17.png"
   },
   {
     "name": "France4 HD",
