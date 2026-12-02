@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30 11:01:43",
+  "date": "2026-12-03 01:01:19",
   "channels": {
     "Movies": [
       {
@@ -2034,6 +2034,13 @@
         "url": "https://dt9mwqwe98q7o.cloudfront.net/master.m3u8"
       },
       {
+        "name": "RAV Espanol (720p)",
+        "logo": "https://i.imgur.com/Kout3kA.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://stream.weathernationtv.com/RAVESPFreeCast_kejgeuue3876UZE/RAVESPFreeCast.m3u8"
+      },
+      {
         "name": "RCTV (United States) (720p)",
         "logo": "https://i.imgur.com/DWwequ0.png",
         "group": "Undefined",
@@ -2624,13 +2631,6 @@
         "url": "https://d1e354daam8g5r.cloudfront.net/playlist.m3u8"
       },
       {
-        "name": "Outdoor Channel (1080p)",
-        "logo": "https://i.imgur.com/Kh4MWaY.png",
-        "group": "Outdoor",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg00718-outdoorchannela-outdoortv-samsungau-uc7mp.amagi.tv/playlist/amg00718-outdoorchannela-outdoortv-samsungau/playlist.m3u8"
-      },
-      {
         "name": "Outdoor Channel HD (720p)",
         "logo": "https://i.imgur.com/Kh4MWaY.png",
         "group": "Outdoor",
@@ -2789,7 +2789,7 @@
         "url": "https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8"
       },
       {
-        "name": "ESPN 2 (United States) HD (720p)",
+        "name": "ESPN 2 HD (720p)",
         "logo": "https://i.imgur.com/00tsvjE.png",
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
@@ -3095,13 +3095,6 @@
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8"
-      },
-      {
-        "name": "TNT Sports 4",
-        "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-4-uk.png?raw=true",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "http://37.49.224.5/stream/4/index.m3u8"
       },
       {
         "name": "TVS Bowling Network (720p)",
@@ -4105,6 +4098,13 @@
         "url": "http://206.212.244.63/132/index.m3u8"
       },
       {
+        "name": "Outdoor TV",
+        "logo": "https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg",
+        "group": "Sports",
+        "source": "https://raw.githubusercontent.com/aceray50/iptv/refs/heads/main/tv.m3u",
+        "url": "https://amg00718-outdoorchannela-outdoortv-samsungau-uc7mp.amagi.tv/playlist/amg00718-outdoorchannela-outdoortv-samsungau/playlist.m3u8"
+      },
+      {
         "name": "Outdoor America",
         "logo": "https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg",
         "group": "Sports",
@@ -4571,25 +4571,25 @@
         "url": "https://abcnews-streams.akamaized.net/hls/live/2023561/abcnewshudson2/master.m3u8"
       },
       {
-        "name": "ABC News Live 3 (720p)",
+        "name": "ABC News Live 3 (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://abcnews-streams.akamaized.net/hls/live/2023562/abcnewshudson3/master.m3u8"
+        "url": "https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8"
       },
       {
-        "name": "ABC News Live 4 (720p)",
+        "name": "ABC News Live 4 (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://abcnews-streams.akamaized.net/hls/live/2023563/abcnewshudson4/master.m3u8"
+        "url": "https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8"
       },
       {
-        "name": "ABC News Live 5 (720p)",
+        "name": "ABC News Live 5 (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://abcnews-streams.akamaized.net/hls/live/2023564/abcnewshudson5/master.m3u8"
+        "url": "https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8"
       },
       {
         "name": "ABC News Live 6 (1080p)",
@@ -5428,7 +5428,7 @@
         "logo": "https://i.imgur.com/u2irADf.png",
         "group": "Music",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8"
+        "url": "http://45.167.1.138:8000/play/a04i"
       },
       {
         "name": "Dega TV (720p) [Not 24/7]",
@@ -5568,35 +5568,35 @@
         "logo": "https://images.pluto.tv/channels/5fd7bca3e0a4ee0007a38e8c/featuredImage.jpg",
         "group": "Music",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://d1s6jz7jeei17.cloudfront.net/playlist/amg00056-vevotv-vevo2kau-samsungau/playlist.m3u8"
+        "url": "https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8"
       },
       {
         "name": "Vevo '70s (1080p)",
         "logo": "https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/featuredImage.jpg",
         "group": "Music",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg00056-vevotv-vevo70saunz-samsungau-xzszd.amagi.tv/playlist/amg00056-vevotv-vevo70saunz-samsungau/playlist.m3u8"
+        "url": "https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8"
       },
       {
         "name": "Vevo '80s (1080p)",
         "logo": "https://images.pluto.tv/channels/5fd7b8bf927e090007685853/featuredImage.jpg",
         "group": "Music",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg00056-vevotv-vevo80saunz-samsungau-rp5e3.amagi.tv/playlist/amg00056-vevotv-vevo80saunz-samsungau/playlist.m3u8"
+        "url": "https://d3svsvgc81yfe1.cloudfront.net/Vevo_80s.m3u8"
       },
       {
         "name": "Vevo '90s (1080p)",
         "logo": "https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/featuredImage.jpg",
         "group": "Music",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg00056-vevotv-vevo90saunz-samsungau-n6a0d.amagi.tv/playlist/amg00056-vevotv-vevo90saunz-samsungau/playlist.m3u8"
+        "url": "https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8"
       },
       {
-        "name": "Vevo Country (1080p)",
+        "name": "Vevo Country",
         "logo": "https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg",
         "group": "Music",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg00056-vevotv-vevocountryau-samsungau-ktmqm.amagi.tv/playlist/amg00056-vevotv-vevocountryau-samsungau/playlist.m3u8"
+        "url": "https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8"
       },
       {
         "name": "Vevo Hip Hop (1080p)",
@@ -5617,7 +5617,7 @@
         "logo": "https://i.imgur.com/dZHktKR.png",
         "group": "Music",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://d128y56w6v2kax.cloudfront.net/playlist/amg00056-vevotv-vevopopau-samsungau/playlist.m3u8"
+        "url": "https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8"
       },
       {
         "name": "Vevo R&B (1080p)",
@@ -5631,7 +5631,7 @@
         "logo": "https://i.imgur.com/H1Aap4E.png",
         "group": "Music",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://d2lyea6if8kkz9.cloudfront.net/playlist/amg00056-vevotv-vevoretrorockau-samsungau/playlist.m3u8"
+        "url": "https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8"
       },
       {
         "name": "Vevo True School Hip-Hop",
@@ -7855,11 +7855,11 @@
         "url": "https://streams2.sofast.tv/ptnr-yupptv/title-JUST_FOR_LAUGHS_GAGS_YUPPTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2790d143-5874-4146-bf91-9063c52b2f15/manifest.m3u8"
       },
       {
-        "name": "Kevin Hart's LOL! Network (720p)",
+        "name": "Kevin Hart's LOL! Network (1080p) [Geo-blocked]",
         "logo": "https://i.imgur.com/Tiy3Ur2.png",
         "group": "Comedy",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://d1kt53vrikzr5o.cloudfront.net/v1/lol_lolnetwork_5/samsungheadend_us/latest/main/hls/playlist.m3u8"
+        "url": "https://amg00375-amg00375c14-vizio-us-9816.playouts.now.amagi.tv/playlist.m3u8"
       },
       {
         "name": "Laff (576p)",
@@ -8347,7 +8347,7 @@
         "url": "https://fast-channels.sinclairstoryline.com/COMET/index.m3u8"
       },
       {
-        "name": "Crime + Investigation (720p)",
+        "name": "Crime + Investigation (United States) (720p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg",
         "group": "Entertainment",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
@@ -8760,20 +8760,6 @@
         "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-kokibreaking-ono/playlist.m3u8"
       },
       {
-        "name": "Roar WKEF (1080p)",
-        "logo": "https://iili.io/FxYNwOB.md.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://linear-690.frequency.stream/dist/stirr/690/hls/master/playlist.m3u8"
-      },
-      {
-        "name": "Roar WSBT-TV (1080p)",
-        "logo": "https://iili.io/FxYNwOB.md.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://linear-693.frequency.stream/dist/stirr/693/hls/master/playlist.m3u8"
-      },
-      {
         "name": "Roar WTVF (1080p)",
         "logo": "https://iili.io/FxYNwOB.md.png",
         "group": "Entertainment",
@@ -9158,11 +9144,11 @@
         "url": "https://jmp2.uk/plu-60a3d889a5b3690008dc7fe8.m3u8"
       },
       {
-        "name": "Baywatch (1080p)",
+        "name": "Baywatch",
         "logo": "https://i.imgur.com/c2esKHg.png",
         "group": "Series",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg00145-fremantlemedian-baywatch-samsungau-gtsd6.amagi.tv/playlist/amg00145-fremantlemedian-baywatch-samsungau/playlist.m3u8"
+        "url": "https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8"
       },
       {
         "name": "BBC Drama US (1080p)",
@@ -9207,11 +9193,11 @@
         "url": "https://aegis-cloudfront-1.tubi.video/1e764712-0649-4946-bd7e-f1bbba3be6fa/playlist.m3u8"
       },
       {
-        "name": "Cops (720p)",
+        "name": "Cops",
         "logo": "https://i.imgur.com/J3XO6V2.png",
         "group": "Series",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://langleyproductions-cops-2-eu.rakuten.wurl.tv/playlist.m3u8"
+        "url": "https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8"
       },
       {
         "name": "CSI",
@@ -9249,11 +9235,11 @@
         "url": "https://amg00627-banijaygroup-dealornodeal-samsungau-si7xg.amagi.tv/playlist/amg00627-banijaygroup-dealornodeal-samsungau/playlist.m3u8"
       },
       {
-        "name": "Degrassi (720p)",
+        "name": "Degrassi",
         "logo": "https://i.imgur.com/vhSzfDC.png",
         "group": "Series",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://d3537vnymvfque.cloudfront.net/playlist.m3u8"
+        "url": "https://jmp2.uk/plu-62bdaf3470f09a000714a2f6.m3u8"
       },
       {
         "name": "Designated Survivor (1080p) [Geo-blocked]",
@@ -9379,7 +9365,7 @@
         "logo": "https://i.imgur.com/rk7fMNe.png",
         "group": "Series",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://jmp2.uk/plu-6582f8dadfed030008e5a93d.m3u8"
+        "url": "https://jmp2.uk/plu-682b385876963fba9abf0f26.m3u8"
       },
       {
         "name": "Jersey Shore",
@@ -9960,13 +9946,6 @@
         "url": "http://38.44.109.41:8003/play/a0eh"
       },
       {
-        "name": "BBC Kids (720p)",
-        "logo": "https://i.imgur.com/vKUD64a.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://dmr1h4skdal9h.cloudfront.net/playlist.m3u8"
-      },
-      {
         "name": "Boomerang (United States) (720p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
         "group": "Kids",
@@ -10000,13 +9979,6 @@
         "group": "Kids",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "http://tvsen5.aynascope.net/disney/index.m3u8"
-      },
-      {
-        "name": "Disney XD (United States) (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "http://89.187.179.148:826/1368/gXwiagaXda/1672"
       },
       {
         "name": "FMH Kids (720p)",
@@ -10055,7 +10027,7 @@
         "logo": "https://i.imgur.com/XRGioQX.png",
         "group": "Kids",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://d24p9tv2w5yorn.cloudfront.net/vod.m3u8"
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171"
       },
       {
         "name": "Lego Channel (1080p)",
@@ -10217,13 +10189,6 @@
         "group": "Kids",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8"
-      },
-      {
-        "name": "Transformers TV (720p)",
-        "logo": "https://images.pluto.tv/channels/63da36dea995710008727d4d/colorLogoPNG.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://jmp2.uk/plu-60fb053712f22a0007ff14d2.m3u8"
       },
       {
         "name": "TVS Hi Tops (720p)",
@@ -13234,13 +13199,6 @@
         "url": "https://jmp2.uk/plu-6127e12ed140e900077e7b6f.m3u8"
       },
       {
-        "name": "Terra Mater WILD English (1080p)",
-        "logo": "https://i.imgur.com/EbMK3Ph.png",
-        "group": "Documentary",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg01775-amg01775c1-amgplt0343.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0343/playlist.m3u8"
-      },
-      {
         "name": "Unidentified (1080p)",
         "logo": "https://i.imgur.com/naYszow.jpg",
         "group": "Documentary",
@@ -14005,6 +13963,13 @@
         "url": "https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8"
       },
       {
+        "name": "Lost Cartoon Treasures (480p)",
+        "logo": "https://i.pinimg.com/736x/41/f3/c6/41f3c632996b12777ba949ca96837d21.jpg",
+        "group": "Animation",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8"
+      },
+      {
         "name": "Naruto (1080p)",
         "logo": "https://i.imgur.com/M8X3Kvc.png",
         "group": "Animation",
@@ -14052,6 +14017,13 @@
         "group": "Animation",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260"
+      },
+      {
+        "name": "Toon Time (576p)",
+        "logo": "https://static.wikia.nocookie.net/logofanon2/images/8/8c/ToonTime_%28Europe%29_%282004-2007%29.png/revision/latest?cb=20240424122956",
+        "group": "Animation",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8"
       },
       {
         "name": "Toonami Aftermath (480p)",
@@ -35283,6 +35255,13 @@
         "group": "UK Channels",
         "source": "https://raw.githubusercontent.com/aceray50/iptv/refs/heads/main/tv.m3u",
         "url": "http://kstv.us:8080/N427DpynGE/7049166651/47805"
+      },
+      {
+        "name": "BBC Kids (UK)",
+        "logo": "https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg",
+        "group": "UK Channels",
+        "source": "https://raw.githubusercontent.com/aceray50/iptv/refs/heads/main/tv.m3u",
+        "url": "https://dmr1h4skdal9h.cloudfront.net/playlist.m3u8"
       },
       {
         "name": "RTE Jr. (UK)",
