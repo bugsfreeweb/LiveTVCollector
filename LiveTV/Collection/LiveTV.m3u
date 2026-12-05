@@ -103,8 +103,6 @@ https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8
 https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
 #EXTINF:-1 tvg-logo="https://classcnbc.it/" group-title="news",Class CNBC IT HD
 https://d1t2v0gs1xcf0l.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-y3ddf6plueqkw/d1f46cc7-20fb-49fa-8357-925d31c9eeeb/0.m3u8
-#EXTINF:-1 tvg-logo="https://programme-tv.20minutes.fr/assets/channel-logos/20-minutes-tv.png" group-title="news",20 Minutes TV HD
-https://live-20minutestv.digiteka.com/1961167769/tracks-v2a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://static.epg.best/cn/CGTNfrench.cn.png" group-title="news",CGTN français HD
 https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/330px-LOGO_i24NEWS.png" group-title="news",i24NEWS
@@ -119,6 +117,8 @@ https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
 https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DIIRPNN.png" group-title="news",European Broadcasting Service+
 https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Q0qL60o.png" group-title="news",Antik info tv
+https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/bfmtv.png" group-title="news",BFM TV HD
 https://viamotionhsi.netplus.ch/live/eds/bfmtv/browser-HLS8/bfmtv.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/skynews.png" group-title="news",sky news
@@ -373,6 +373,24 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8
 https://stream.beninwebtv.bj/2/live/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/i9P2qjs.png" group-title="generalist",sene web HD
 https://vdo2.pro-fhi.net:3297/stream/play.m3u8
+#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/tf1hd.png" group-title="generalist",TF1 CH HD
+https://viamotionhsi.netplus.ch/live/eds/tf1hd/browser-HLS8/tf1hd.m3u8
+#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/france2hd.png" group-title="generalist",France2 HD
+https://viamotionhsi.netplus.ch/live/eds/france2hd/browser-HLS8/france2hd.m3u8
+#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/france3hd.png" group-title="generalist",France3 HD
+https://viamotionhsi.netplus.ch/live/eds/france3hd/browser-HLS8/france3hd.m3u8
+#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/m6hd.png" group-title="generalist",M6 CH HD
+https://viamotionhsi.netplus.ch/live/eds/m6hd/browser-HLS8/m6hd.m3u8
+#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/tmc.png" group-title="generalist",TMC HD
+https://viamotionhsi.netplus.ch/live/eds/tmc/browser-HLS8/tmc.m3u8
+#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/w9.png" group-title="generalist",W9 HD
+https://viamotionhsi.netplus.ch/live/eds/w9/browser-HLS8/w9.m3u8
+#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/nt1.png" group-title="generalist",TFX HD
+https://viamotionhsi.netplus.ch/live/eds/nt1/browser-HLS8/nt1.m3u8
+#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/t18.png" group-title="generalist",T18 HD
+https://viamotionhsi.netplus.ch/live/eds/t18/browser-HLS8/t18.m3u8
+#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/d17.png" group-title="generalist",CSTAR HD
+https://viamotionhsi.netplus.ch/live/eds/d17/browser-HLS8/d17.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/artehd.png" group-title="generalist",arte F HD
 https://viamotionhsi.netplus.ch/live/eds/artehd/browser-HLS8/artehd.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/canaleit.png" group-title="generalist",CANALE Italia
@@ -587,20 +605,8 @@ https://d2d70kuzq4qhmm.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/chasseetpeche.png" group-title="sport",Chasse&Pêche HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/eurosportde.png" group-title="sport",Eurosport1 fr HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/eurosport2.png" group-title="sport",Eurosport2 fr HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://freebox.cdn.scw.iliad.fr/large_Fight_Box_2013_8cd4fe8cf0.png" group-title="sport",FIGHTBOX HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/fightbox/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/eurosportde.png" group-title="sport",eurosport1 it HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/eurosport2.png" group-title="sport",eurosport2 it HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/eurosportde.png" group-title="sport",eurosport1 en HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/eurosport2.png" group-title="sport",eurosport2 en HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://freebox.cdn.scw.iliad.fr/small_MGGTV_LOGO_Vertical_81d21eee36.png" group-title="sport",MGGTV HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://res.cloudinary.com/hhhkasdw4/image/upload/f_svg/streaming-platform/smarttv/rbtv/logos/logo.svg" group-title="sport",Red Bull TV
@@ -797,24 +803,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/
 https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/kto.png" group-title="religion",kto HD
 https://viamotionhsi.netplus.ch/live/eds/kto/browser-HLS8/kto.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/tf1hd.png" group-title="Generalist",TF1 CH HD
-https://viamotionhsi.netplus.ch/live/eds/tf1hd/browser-HLS8/tf1hd.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/france2hd.png" group-title="Generalist",France2 HD
-https://viamotionhsi.netplus.ch/live/eds/france2hd/browser-HLS8/france2hd.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/france3hd.png" group-title="Generalist",France3 HD
-https://viamotionhsi.netplus.ch/live/eds/france3hd/browser-HLS8/france3hd.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/m6hd.png" group-title="Generalist",M6 CH HD
-https://viamotionhsi.netplus.ch/live/eds/m6hd/browser-HLS8/m6hd.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/tmc.png" group-title="Generalist",TMC HD
-https://viamotionhsi.netplus.ch/live/eds/tmc/browser-HLS8/tmc.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/w9.png" group-title="Generalist",W9 HD
-https://viamotionhsi.netplus.ch/live/eds/w9/browser-HLS8/w9.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/nt1.png" group-title="Generalist",TFX HD
-https://viamotionhsi.netplus.ch/live/eds/nt1/browser-HLS8/nt1.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/t18.png" group-title="Generalist",T18 HD
-https://viamotionhsi.netplus.ch/live/eds/t18/browser-HLS8/t18.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/d17.png" group-title="Generalist",CSTAR HD
-https://viamotionhsi.netplus.ch/live/eds/d17/browser-HLS8/d17.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/france4hd.png" group-title="Child/music",France4 HD
 https://viamotionhsi.netplus.ch/live/eds/france4hd/browser-HLS8/france4hd.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/france5hd.png" group-title="travel documentary",France5 HD

@@ -312,12 +312,6 @@
     "img": "https://classcnbc.it/"
   },
   {
-    "name": "20 Minutes TV HD",
-    "type": "news",
-    "url": "https://live-20minutestv.digiteka.com/1961167769/tracks-v2a1/mono.ts.m3u8",
-    "img": "https://programme-tv.20minutes.fr/assets/channel-logos/20-minutes-tv.png"
-  },
-  {
     "name": "CGTN français HD",
     "type": "news",
     "url": "https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8",
@@ -358,6 +352,12 @@
     "type": "news",
     "url": "https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8",
     "img": "https://i.imgur.com/DIIRPNN.png"
+  },
+  {
+    "name": "Antik info tv",
+    "type": "news",
+    "url": "https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8",
+    "img": "https://i.imgur.com/Q0qL60o.png"
   },
   {
     "name": "BFM TV HD",
@@ -1122,6 +1122,60 @@
     "img": "https://i.imgur.com/i9P2qjs.png"
   },
   {
+    "name": "TF1 CH HD",
+    "type": "generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/tf1hd/browser-HLS8/tf1hd.m3u8",
+    "img": "https://picserve.netplus.ch/channels/tf1hd.png"
+  },
+  {
+    "name": "France2 HD",
+    "type": "generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/france2hd/browser-HLS8/france2hd.m3u8",
+    "img": "https://picserve.netplus.ch/channels/france2hd.png"
+  },
+  {
+    "name": "France3 HD",
+    "type": "generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/france3hd/browser-HLS8/france3hd.m3u8",
+    "img": "https://picserve.netplus.ch/channels/france3hd.png"
+  },
+  {
+    "name": "M6 CH HD",
+    "type": "generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/m6hd/browser-HLS8/m6hd.m3u8",
+    "img": "https://picserve.netplus.ch/channels/m6hd.png"
+  },
+  {
+    "name": "TMC HD",
+    "type": "generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/tmc/browser-HLS8/tmc.m3u8",
+    "img": "https://picserve.netplus.ch/channels/tmc.png"
+  },
+  {
+    "name": "W9 HD",
+    "type": "generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/w9/browser-HLS8/w9.m3u8",
+    "img": "https://picserve.netplus.ch/channels/w9.png"
+  },
+  {
+    "name": "TFX HD",
+    "type": "generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/nt1/browser-HLS8/nt1.m3u8",
+    "img": "https://picserve.netplus.ch/channels/nt1.png"
+  },
+  {
+    "name": "T18 HD",
+    "type": "generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/t18/browser-HLS8/t18.m3u8",
+    "img": "https://picserve.netplus.ch/channels/t18.png"
+  },
+  {
+    "name": "CSTAR HD",
+    "type": "generalist",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/d17/browser-HLS8/d17.m3u8",
+    "img": "https://picserve.netplus.ch/channels/d17.png"
+  },
+  {
     "name": "arte F HD",
     "type": "generalist",
     "url": "https://viamotionhsi.netplus.ch/live/eds/artehd/browser-HLS8/artehd.m3u8",
@@ -1764,46 +1818,10 @@
     "img": "https://picserve.netplus.ch/channels/chasseetpeche.png"
   },
   {
-    "name": "Eurosport1 fr HD",
-    "type": "sport",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/eurosportde.png"
-  },
-  {
-    "name": "Eurosport2 fr HD",
-    "type": "sport",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/eurosport2.png"
-  },
-  {
     "name": "FIGHTBOX HD",
     "type": "sport",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/fightbox/live.livx/playlist.m3u8",
     "img": "https://freebox.cdn.scw.iliad.fr/large_Fight_Box_2013_8cd4fe8cf0.png"
-  },
-  {
-    "name": "eurosport1 it HD",
-    "type": "sport",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/eurosportde.png"
-  },
-  {
-    "name": "eurosport2 it HD",
-    "type": "sport",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/eurosport2.png"
-  },
-  {
-    "name": "eurosport1 en HD",
-    "type": "sport",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/eurosportde.png"
-  },
-  {
-    "name": "eurosport2 en HD",
-    "type": "sport",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8",
-    "img": "https://picserve.netplus.ch/channels/eurosport2.png"
   },
   {
     "name": "MGGTV HD",
@@ -2392,60 +2410,6 @@
     "type": "religion",
     "url": "https://viamotionhsi.netplus.ch/live/eds/kto/browser-HLS8/kto.m3u8",
     "img": "https://picserve.netplus.ch/channels/kto.png"
-  },
-  {
-    "name": "TF1 CH HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/tf1hd/browser-HLS8/tf1hd.m3u8",
-    "img": "https://picserve.netplus.ch/channels/tf1hd.png"
-  },
-  {
-    "name": "France2 HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/france2hd/browser-HLS8/france2hd.m3u8",
-    "img": "https://picserve.netplus.ch/channels/france2hd.png"
-  },
-  {
-    "name": "France3 HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/france3hd/browser-HLS8/france3hd.m3u8",
-    "img": "https://picserve.netplus.ch/channels/france3hd.png"
-  },
-  {
-    "name": "M6 CH HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/m6hd/browser-HLS8/m6hd.m3u8",
-    "img": "https://picserve.netplus.ch/channels/m6hd.png"
-  },
-  {
-    "name": "TMC HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/tmc/browser-HLS8/tmc.m3u8",
-    "img": "https://picserve.netplus.ch/channels/tmc.png"
-  },
-  {
-    "name": "W9 HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/w9/browser-HLS8/w9.m3u8",
-    "img": "https://picserve.netplus.ch/channels/w9.png"
-  },
-  {
-    "name": "TFX HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/nt1/browser-HLS8/nt1.m3u8",
-    "img": "https://picserve.netplus.ch/channels/nt1.png"
-  },
-  {
-    "name": "T18 HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/t18/browser-HLS8/t18.m3u8",
-    "img": "https://picserve.netplus.ch/channels/t18.png"
-  },
-  {
-    "name": "CSTAR HD",
-    "type": "Generalist",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/d17/browser-HLS8/d17.m3u8",
-    "img": "https://picserve.netplus.ch/channels/d17.png"
   },
   {
     "name": "France4 HD",
