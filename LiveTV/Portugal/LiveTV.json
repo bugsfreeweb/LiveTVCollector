@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04 18:13:08",
+  "date": "2026-12-05 11:18:37",
   "channels": {
     "TV": [
       {
@@ -199,6 +199,13 @@
         "url": "https://video04.logicahost.com.br/assimeportugal/assimeportugal/playlist.m3u8"
       },
       {
+        "name": "TV Brasil",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVBrasilInternacional.br.png",
+        "group": "TV",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8"
+      },
+      {
         "name": "TV Brasil Internacional",
         "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVBrasilInternacional.br.png",
         "group": "TV",
@@ -210,7 +217,7 @@
         "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/BraziTV.us.png",
         "group": "TV",
         "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
-        "url": "https://cbtvnow.com:5866/hls/livest2024.m3u8"
+        "url": "https://live.cbtvnow.com/hls/stream.m3u8"
       },
       {
         "name": "Rede Brasil",
@@ -238,7 +245,7 @@
         "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/AgroBrasilTV.br.png",
         "group": "TV",
         "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
-        "url": "https://live.agrobrasiltv.com.br/memfs/0f1f8f3d-96cb-4792-babe-c2169f30a577_output_0.m3u8"
+        "url": "https://live.agrobrasiltv.com.br/memfs/0f1f8f3d-96cb-4792-babe-c2169f30a577.m3u8"
       },
       {
         "name": "Fora Tedio TV",
@@ -3074,6 +3081,13 @@
       }
     ],
     "Eixo do Mal": [
+      {
+        "name": "Eixo do Mal - 3/12/2026",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",
+        "group": "Eixo do Mal",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://videos.impresa.pt/videos/hls/sicnot/2026/12/03/c654935c-a23f-432d-9400-3ff7cb561ee9/video.m3u8"
+      },
       {
         "name": "Eixo do Mal - 26/11/2026",
         "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",
@@ -6819,13 +6833,6 @@
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/pt.m3u",
         "url": "http://50.7.120.34:8080/DAZN1/index.m3u8"
-      },
-      {
-        "name": "DAZN 3 Portugal (720p)",
-        "logo": "https://i.imgur.com/2rXsq2m.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/pt.m3u",
-        "url": "http://23.237.104.106:8080/DAZN_3/index.m3u8"
       },
       {
         "name": "Eurosport 1 Portugal",
