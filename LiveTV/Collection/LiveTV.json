@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06 11:44:26",
+  "date": "2026-12-07 12:13:28",
   "channels": {
     "news": [
       {
@@ -332,13 +332,6 @@
         "url": "https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/index.m3u8"
       },
       {
-        "name": "TRT WORLD HD",
-        "logo": "https://static.epg.best/tr/trtworld.tr.png",
-        "group": "news",
-        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://tv-trtworld.medya.trt.com.tr/master_720.m3u8"
-      },
-      {
         "name": "1+1 NEWS Ukrain",
         "logo": "https://static.epg.best/ua/1plus1.ua.png",
         "group": "news",
@@ -442,6 +435,27 @@
         "group": "news",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://i24newsarabic-cdn.encoders.immergo.tv/master.m3u8"
+      },
+      {
+        "name": "CBS NEWS",
+        "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/CBS_News_2020_%28Stacked_II%29.svg/250px-CBS_News_2020_%28Stacked_II%29.svg.png",
+        "group": "news",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "https://news20e7hhcb.airspace-cdn.cbsivideo.com/index.m3u8"
+      },
+      {
+        "name": "TRT HABER",
+        "logo": "https://cdn-i.pr.trt.com.tr/trtportal/17776801_0-0-296-174.png",
+        "group": "news",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8"
+      },
+      {
+        "name": "TRT WORLD",
+        "logo": "https://cdn-i.pr.trt.com.tr/trtportal/17776804_0-0-310-173.png",
+        "group": "news",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8"
       },
       {
         "name": "BFM TV HD",
@@ -1333,6 +1347,20 @@
         "group": "generalist",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://vdo2.pro-fhi.net:3297/stream/play.m3u8"
+      },
+      {
+        "name": "TRT KURDÎ",
+        "logo": "https://cdn-i.pr.trt.com.tr/trtportal/17776820_0-0-288-174.png",
+        "group": "generalist",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8"
+      },
+      {
+        "name": "TRT TURK",
+        "logo": "https://cdn-i.pr.trt.com.tr/trtportal/17776814_0-0-267-174.png",
+        "group": "generalist",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8"
       },
       {
         "name": "TF1 CH HD",
@@ -2502,6 +2530,20 @@
         "group": "lifestyle",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8"
+      },
+      {
+        "name": "TRT Genç",
+        "logo": "https://cdn-i.pr.trt.com.tr/trtportal/trtgenc-logo-yeni-21660543-0-0-720-405.png",
+        "group": "lifestyle",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8"
+      },
+      {
+        "name": "TRT AVAZ",
+        "logo": "https://cdn-i.pr.trt.com.tr/trtportal/avaz-logo-live-cms-21241277-0-0-290-173.png",
+        "group": "lifestyle",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8"
       }
     ],
     "music": [
@@ -2777,6 +2819,13 @@
         "group": "music",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8"
+      },
+      {
+        "name": "TRT MÜZIK",
+        "logo": "https://cdn-i.pr.trt.com.tr/trtportal/17776810_0-0-287-174.png",
+        "group": "music",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
       }
     ],
     "religion": [
