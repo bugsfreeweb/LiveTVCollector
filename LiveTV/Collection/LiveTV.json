@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07 12:13:28",
+  "date": "2026-12-08 15:36:17",
   "channels": {
     "news": [
       {
@@ -2215,13 +2215,6 @@
         "url": "https://viamotionhsi.netplus.ch/live/eds/canalj/browser-HLS8/canalj.m3u8"
       },
       {
-        "name": "Disney Channel D",
-        "logo": "https://picserve.netplus.ch/channels/disneychannelde.png",
-        "group": "cartoons",
-        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/disneychannelde/browser-HLS8/disneychannelde.m3u8"
-      },
-      {
         "name": "RiC D",
         "logo": "https://picserve.netplus.ch/channels/ric.png",
         "group": "cartoons",
@@ -2891,6 +2884,15 @@
         "group": "religion",
         "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
         "url": "https://viamotionhsi.netplus.ch/live/eds/kto/browser-HLS8/kto.m3u8"
+      }
+    ],
+    "cartoon": [
+      {
+        "name": "Disney tv",
+        "logo": "https://lumiere-a.akamaihd.net/v1/images/disneytv_logo_5979bda9.png",
+        "group": "cartoon",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/disneychannelde/browser-HLS8/disneychannelde.m3u8"
       }
     ],
     "Child/music": [
