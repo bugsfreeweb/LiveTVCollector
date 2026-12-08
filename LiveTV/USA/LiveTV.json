@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07 11:04:09",
+  "date": "2026-12-08 14:45:44",
   "channels": {
     "Movies": [
       {
@@ -4655,6 +4655,13 @@
         "url": "https://jmp2.uk/plu-5e46fba0c43b0d00096e5ac1.m3u8"
       },
       {
+        "name": "Botflix News Network (1080p)",
+        "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://hls.botflix.tv/bnn/index.m3u8"
+      },
+      {
         "name": "CBS News 24/7 (720p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png",
         "group": "News",
@@ -5639,6 +5646,13 @@
         "group": "Music",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "http://23.237.104.106:8080/USA_VH1/index.m3u8"
+      },
+      {
+        "name": "VH010 (1080p)",
+        "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+        "group": "Music",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://hls.botflix.tv/vh010/index.m3u8"
       },
       {
         "name": "Video Mix TV (1080p)",
@@ -7839,13 +7853,6 @@
         "group": "Comedy",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://jmp2.uk/plu-580e87ff497c73ba2f321dd3.m3u8"
-      },
-      {
-        "name": "Gagsnetwork (576p)",
-        "logo": "https://i.imgur.com/ENj5GIp.png",
-        "group": "Comedy",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "http://s7.merlive.am/gagsnetwork/index.m3u8"
       },
       {
         "name": "Humor Mill (1080p)",
@@ -14812,48 +14819,14 @@
         "url": "https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8"
       }
     ],
-    "Animation;Entertainment": [
-      {
-        "name": "Botflix TV (1080p)",
-        "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
-        "group": "Animation;Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://hls.botflix.tv/tv/index.m3u8"
-      }
-    ],
-    "General;News": [
-      {
-        "name": "BX Inform (1080p)",
-        "logo": "https://i.imgur.com/PF71rdZ.png",
-        "group": "General;News",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8"
-      },
-      {
-        "name": "NTD TV English (1080p)",
-        "logo": "https://i.imgur.com/26uv1ww.png",
-        "group": "General;News",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg17596-ntdtv-amg17596c1-rakuten-gb-6741.playouts.now.amagi.tv/playlist/amg17596-newtangdynastytelevision-ntdtv-rakutengb/playlist.m3u8"
-      }
-    ],
-    "General;Religious": [
-      {
-        "name": "BX Inspire (720p)",
-        "logo": "https://i.imgur.com/PF71rdZ.png",
-        "group": "General;Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8"
-      },
-      {
-        "name": "KBSV 23.1 (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/6lklsyN.png",
-        "group": "General;Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "http://66.242.170.53/hls/live/temp/index.m3u8"
-      }
-    ],
     "Animation;Kids": [
+      {
+        "name": "Botflix Kids (1080p)",
+        "logo": "https://botflixkids.com/assets/img/bk-badge-160.webp",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://hls.botflix.tv/kids/index.m3u8"
+      },
       {
         "name": "Cartoon Network (United States) [Not 24/7;Geo-blocked]",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
@@ -14916,6 +14889,47 @@
         "group": "Animation;Kids",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8"
+      }
+    ],
+    "Animation;Entertainment": [
+      {
+        "name": "Botflix TV (1080p)",
+        "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+        "group": "Animation;Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://hls.botflix.tv/tv/index.m3u8"
+      }
+    ],
+    "General;News": [
+      {
+        "name": "BX Inform (1080p)",
+        "logo": "https://i.imgur.com/PF71rdZ.png",
+        "group": "General;News",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8"
+      },
+      {
+        "name": "NTD TV English (1080p)",
+        "logo": "https://i.imgur.com/26uv1ww.png",
+        "group": "General;News",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://amg17596-ntdtv-amg17596c1-rakuten-gb-6741.playouts.now.amagi.tv/playlist/amg17596-newtangdynastytelevision-ntdtv-rakutengb/playlist.m3u8"
+      }
+    ],
+    "General;Religious": [
+      {
+        "name": "BX Inspire (720p)",
+        "logo": "https://i.imgur.com/PF71rdZ.png",
+        "group": "General;Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8"
+      },
+      {
+        "name": "KBSV 23.1 (720p) [Not 24/7]",
+        "logo": "https://i.imgur.com/6lklsyN.png",
+        "group": "General;Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://66.242.170.53/hls/live/temp/index.m3u8"
       }
     ],
     "Culture;News": [
@@ -15143,6 +15157,15 @@
         "group": "Classic;Kids",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8"
+      }
+    ],
+    "Music;Relax": [
+      {
+        "name": "Pleasant Programming (1080p)",
+        "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+        "group": "Music;Relax",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://hls.botflix.tv/pleasant-programming/index.m3u8"
       }
     ],
     "Entertainment;Outdoor;Series": [

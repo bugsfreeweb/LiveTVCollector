@@ -3972,6 +3972,12 @@
     "img": "https://i.imgur.com/GwxneSQ.png"
   },
   {
+    "name": "Botflix News Network (1080p)",
+    "type": "News",
+    "url": "https://hls.botflix.tv/bnn/index.m3u8",
+    "img": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp"
+  },
+  {
     "name": "CBS News 24/7 (720p)",
     "type": "News",
     "url": "https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8",
@@ -4810,6 +4816,12 @@
     "type": "Music",
     "url": "http://23.237.104.106:8080/USA_VH1/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/VH1_logonew.svg/960px-VH1_logonew.svg.png"
+  },
+  {
+    "name": "VH010 (1080p)",
+    "type": "Music",
+    "url": "https://hls.botflix.tv/vh010/index.m3u8",
+    "img": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp"
   },
   {
     "name": "Video Mix TV (1080p)",
@@ -6694,12 +6706,6 @@
     "type": "Comedy",
     "url": "https://jmp2.uk/plu-580e87ff497c73ba2f321dd3.m3u8",
     "img": "https://i.imgur.com/UCwjdtQ.png"
-  },
-  {
-    "name": "Gagsnetwork (576p)",
-    "type": "Comedy",
-    "url": "http://s7.merlive.am/gagsnetwork/index.m3u8",
-    "img": "https://i.imgur.com/ENj5GIp.png"
   },
   {
     "name": "Humor Mill (1080p)",
@@ -12630,34 +12636,10 @@
     "img": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png"
   },
   {
-    "name": "Botflix TV (1080p)",
-    "type": "Animation;Entertainment",
-    "url": "https://hls.botflix.tv/tv/index.m3u8",
-    "img": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp"
-  },
-  {
-    "name": "BX Inform (1080p)",
-    "type": "General;News",
-    "url": "https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8",
-    "img": "https://i.imgur.com/PF71rdZ.png"
-  },
-  {
-    "name": "NTD TV English (1080p)",
-    "type": "General;News",
-    "url": "https://amg17596-ntdtv-amg17596c1-rakuten-gb-6741.playouts.now.amagi.tv/playlist/amg17596-newtangdynastytelevision-ntdtv-rakutengb/playlist.m3u8",
-    "img": "https://i.imgur.com/26uv1ww.png"
-  },
-  {
-    "name": "BX Inspire (720p)",
-    "type": "General;Religious",
-    "url": "https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8",
-    "img": "https://i.imgur.com/PF71rdZ.png"
-  },
-  {
-    "name": "KBSV 23.1 (720p) [Not 24/7]",
-    "type": "General;Religious",
-    "url": "http://66.242.170.53/hls/live/temp/index.m3u8",
-    "img": "https://i.imgur.com/6lklsyN.png"
+    "name": "Botflix Kids (1080p)",
+    "type": "Animation;Kids",
+    "url": "https://hls.botflix.tv/kids/index.m3u8",
+    "img": "https://botflixkids.com/assets/img/bk-badge-160.webp"
   },
   {
     "name": "Cartoon Network (United States) [Not 24/7;Geo-blocked]",
@@ -12712,6 +12694,36 @@
     "type": "Animation;Kids",
     "url": "https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8",
     "img": "https://image.tmdb.org/t/p/original/fIYWvHIeqc1A9D4PyayFkgjRxCh.png"
+  },
+  {
+    "name": "Botflix TV (1080p)",
+    "type": "Animation;Entertainment",
+    "url": "https://hls.botflix.tv/tv/index.m3u8",
+    "img": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp"
+  },
+  {
+    "name": "BX Inform (1080p)",
+    "type": "General;News",
+    "url": "https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8",
+    "img": "https://i.imgur.com/PF71rdZ.png"
+  },
+  {
+    "name": "NTD TV English (1080p)",
+    "type": "General;News",
+    "url": "https://amg17596-ntdtv-amg17596c1-rakuten-gb-6741.playouts.now.amagi.tv/playlist/amg17596-newtangdynastytelevision-ntdtv-rakutengb/playlist.m3u8",
+    "img": "https://i.imgur.com/26uv1ww.png"
+  },
+  {
+    "name": "BX Inspire (720p)",
+    "type": "General;Religious",
+    "url": "https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8",
+    "img": "https://i.imgur.com/PF71rdZ.png"
+  },
+  {
+    "name": "KBSV 23.1 (720p) [Not 24/7]",
+    "type": "General;Religious",
+    "url": "http://66.242.170.53/hls/live/temp/index.m3u8",
+    "img": "https://i.imgur.com/6lklsyN.png"
   },
   {
     "name": "Channel One (United States)",
@@ -12874,6 +12886,12 @@
     "type": "Classic;Kids",
     "url": "https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8",
     "img": "https://i.imgur.com/3iWzQqw.png"
+  },
+  {
+    "name": "Pleasant Programming (1080p)",
+    "type": "Music;Relax",
+    "url": "https://hls.botflix.tv/pleasant-programming/index.m3u8",
+    "img": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp"
   },
   {
     "name": "Pluto TV Adventure",
