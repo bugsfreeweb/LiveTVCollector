@@ -43,10 +43,12 @@ https://live-evg10.tv360.bitel.com.pe/bitel/canal25ayacucho/playlist.m3u8
 https://live-evg10.tv360.bitel.com.pe/bitel/anqaratv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rdHygJ1.png" group-title="General",Canal Mas TV (720p)
 https://live-evg11.tv360.bitel.com.pe/bitel/mastvSRT/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/42aE0nm.jpeg" group-title="General",Casma TV (720p)
-https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/42aE0nm.jpeg" group-title="General",Casma TV (1080p)
+https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tFRmMkf.png" group-title="General",Charapa TV (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/charapatvSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/l9OJjoT.png" group-title="General",CNC Cajamarca (1080p)
+https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oxycMeA.png" group-title="General",CR Television (720p) [Not 24/7]
 https://live.obslivestream.com/crtvmux/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QF5VUcy.png" group-title="General",CVN TV
@@ -491,8 +493,6 @@ https://live.obslivestream.com/uraniotv/tracks-v1a1/mono.m3u8
 https://video2.lhdserver.es/uraniotv/live.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jesaro15/iptv/main/images/TelevisionTarapoto.jpg" group-title="TV PERU",23 | TELEVISION TARAPOTO |
 https://ott1.hdlatam.tv/live_abr/webtvTarapotoPe/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jesaro15/iptv/main/images/CNC.jpg" group-title="TV PERU",24 | CNC CAJAMARCA |
-https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5rja2ea.jpeg" group-title="TV PERU",24.1 | CNC IQUITOS |
 https://srt.grupolimalive.com:8081/cnc/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jesaro15/iptv/main/images/BellaAbanquina.jpg" group-title="TV PERU",25 | BELLA ABANQUINA TV |
@@ -569,6 +569,8 @@ https://live.obslivestream.com/viaaltomayomux/tracks-v1a1/mono.m3u8
 https://live.obslivestream.com/norselvatv/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jesaro15/iptv/main/images/NuestroCanal.jpg" group-title="TV PERU",75 | NUESTRO CANAL |
 https://play.agenciastreaming.com:8081/nuestrocanal/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jesaro15/iptv/main/images/ChinchaTv.jpg" group-title="TV PERU",77 | TV PLUS CHINCHA |
+https://v4.tustreaming.cl:2020/hls/tvplus/tvplus.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jesaro15/iptv/main/images/master.jpg" group-title="TV PERU",79 | MASTER TV |
 https://live.obslivestream.com/mastertv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jesaro15/iptv/main/images/soltv.jpg" group-title="TV PERU",80 | SOL TV |
@@ -675,8 +677,6 @@ https://live-evg8.tv360.bitel.com.pe/bitel/Ayacanal/chunks.m3u8
 https://sc1.wasidata.com/Covatel/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MsLPNr3.jpeg" group-title="TV PERU",149 | KBO TV ᴴᴰ |
 https://7.innovatestream.pe:19360/kbo/kbo.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/8mwoYpu.jpeg" group-title="TV PERU",150 | RIKU TV ᴴᴰ |
-https://live-evg7.tv360.bitel.com.pe/bitel/riku/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lbgpXyV.jpeg" group-title="TV PERU",151 | NEXXOR TV |
 https://cablered.iptvperu.tv:1936/cablered/unicentro.stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nK95qyt.jpeg" group-title="TV PERU",152 | ECO TV |
@@ -691,16 +691,18 @@ https://live.obslivestream.com/rtvxplorer/tracks-v1a1/mono.m3u8
 https://live-evg11.tv360.bitel.com.pe/bitel/telelimaSRT/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="TV PERU",162 | RTV ESTACION SOLAR |
 https://7.innovatestream.pe:19360/tvcliente0026/tvcliente0026.m3u8
+#EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="TV PERU",165 | CASMA TV |
+https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="TV PERU",167 | ANDES TV SICUANI |
 https://stmv2.srvif.com/tvsicuani/tvsicuani/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bnPjl4K.jpeg" group-title="TV ESPANA",1 | TVE TV ᴴᴰ |
-http://190.11.225.124:5000/live/tve_hd/playlist.m3u8
+https://cdnbarinas.tvzamora.com/tve/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fMZeVvR.jpeg" group-title="TV ESPANA",2 | 24HORAS ᴴᴰ |
 https://ztnr.rtve.es/ztnr/1694255.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/uQOSpSe.jpeg" group-title="TV ESPANA",3 | LA 1 TELEVISIÓN |
 https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main_720.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/K4niYEM.jpeg" group-title="TV ESPANA",4 | La 2 TELEVISIÓN. |
-https://d4g9wh8d4wiaw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-crbrakk0yedqb/La2ES.m3u8
+https://ztnr.rtve.es/ztnr/5468585.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4mVe6Ke.jpeg" group-title="TV ESPANA",5 | ANTENA 3 ST |
 http://harmistvdigital.online:80/1159865713/7825368139/964116
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bTYbXA4.jpeg" group-title="TV ESPANA",5.1 | ANTENA 3 ᴴᴰ |
@@ -708,23 +710,17 @@ http://harmistvdigital.online:80/1159865713/7825368139/964115
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AB3T3ZF.jpeg" group-title="TV ESPANA",5.2 | ANTENA 3 ᴴᴰ |
 https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/a3.mpd
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4mVe6Ke.jpeg" group-title="TV ESPANA",5.3 | ANTENA 3 ᴴᴰ INT |
-http://harmistvdigital.online:80/1159865713/7825368139/1205240
+http://138.59.177.78:9999/play/a08q/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AB3T3ZF.jpeg" group-title="TV ESPANA",5.4 | ANTENA 3 INT |
-http://177.10.184.193:8000/play/a06a/index.m3u8
+http://200.115.96.61:9090/play/a0ie/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/P5UMZuq.jpeg" group-title="TV NOTICIAS",1 | AMX NOTICIAS ᴴᴰ
 https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5ingyWI.jpeg" group-title="TV NOTICIAS",2 | CANAL ONCE ᴴᴰ
 https://vivo.canaloncelive.tv/oncedos/ngrp:pruebachunks_all/chunklist_b1398304.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/miHQF71.jpeg" group-title="TV NOTICIAS",3 | VENEZOLANA DE TELEVISIÓN
-https://dailymotion.com/video/x930kre
-#EXTINF:-1 tvg-logo="https://i.imgur.com/vSmhFja.jpeg" group-title="TV NOTICIAS",4 | TV FANB
-https://vcp2.myplaytv.com/tvfanb/tvfanb/chunklist_w1175399475.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/noR4NUo.jpeg" group-title="TV NOTICIAS",5 | TELESUR ᴴᴰ
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/480p/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/noR4NUo.jpeg" group-title="TV NOTICIAS",6 | TELESUR ENG ᴴᴰ
 https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GDgftXo.jpeg" group-title="TV NOTICIAS",7 | VENEZUELA NEWS TV
-https://vcp15.myplaytv.com/venenews/venenews/chunklist_w1384263562.m3u8
 #EXTINF:-1 tvg-logo="http://imgfz.com/i/t8r9Fn3.jpeg" group-title="TV NOTICIAS",7.1 | LA HOJILLA TV ᴴᴰ
 https://cloud.odysee.live/content/7fd9b0b5a9434fed05fa3f358934e8e9fe427d63/live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HOUFdo8.jpeg" group-title="TV NOTICIAS",8 | PRENSA LATINA TV ᴴᴰ
@@ -734,7 +730,7 @@ https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/in
 #EXTINF:-1 tvg-logo="https://i.imgur.com/eWobnW1.jpeg" group-title="TV NOTICIAS",10 | TELEMUNDO FLORIDA
 https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/0fd5c964-718e-4b06-8ec8-5a88fce40fc0/4.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/h0Evou6.jpeg" group-title="TV NOTICIAS",11 | CANAL 22 WEB
-https://5f700d5b2c46f.streamlock.net/canal22/canal22/chunklist_w1527944810.m3u8
+https://media.cdnvid.com/public/7c3g8h159tip.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UN1mEGL.jpeg" group-title="TV NOTICIAS",12 | TV PUBLICA ARGENTINA ᴴᴰ
 https://cntlnk-main-edge-access.dlt.qwilted-cds.cqloud.com/entrypoint/c7_vivo01_dai_source-20001_all_720p.m3u8
 #EXTINF:-1 tvg-logo="http://imgfz.com/i/hYbrc6g.jpeg" group-title="TV NOTICIAS",13 | A24 ᴴᴰ
@@ -861,6 +857,8 @@ https://amg01024-olympusat-sabermas-ono-ad-d1.amagi.tv/playlist/amg01024-olympus
 https://movil.ejeserver.com/live/canalatv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NRGI8HF.jpeg" group-title="TV DOCUMENTALES",| ECOVISION |
 https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/K4niYEM.jpeg" group-title="TV DOCUMENTALES",| La 2 TELEVISIÓN. |
+https://d4g9wh8d4wiaw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-crbrakk0yedqb/La2ES.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sf3GT8N.jpeg" group-title="INFANTILES",| RETRO PALMARES TV |
 https://live20.bozztv.com/akamaissh101/ssh101/tvretropalm2020/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NvdxH5Y.jpeg" group-title="INFANTILES",| RETRO TV ᴴᴰ |
