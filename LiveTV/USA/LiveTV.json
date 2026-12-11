@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10 17:52:17",
+  "date": "2026-12-11 18:32:28",
   "channels": {
     "Movies": [
       {
@@ -234,6 +234,13 @@
         "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2229"
       },
       {
+        "name": "FXM (1080p)",
+        "logo": "https://cdn1.edgedatg.com/aws/v2/fxnow/Config/video/9416865/8be9fa5d44c8ad685559379159e28ae9/284x160-Q75_8be9fa5d44c8ad685559379159e28ae9.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODEiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M182Xzc1XzEzMzkiLCJ0cyI6MTc5NjkzMjYyODYzM30"
+      },
+      {
         "name": "Girlfriends Films",
         "logo": "https://i.imgur.com/hCcdrOv.png",
         "group": "Movies",
@@ -267,6 +274,13 @@
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "http://23.237.104.106:8080/USA_IFC/index.m3u8"
+      },
+      {
+        "name": "Lifetime Movies (1080p)",
+        "logo": "https://i.imgur.com/BWmqYTO.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0"
       },
       {
         "name": "Made In Hollywood (720p)",
@@ -2957,13 +2971,6 @@
         "url": "https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8"
       },
       {
-        "name": "NFL Network (576p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://tvsen6.aynaott.com/nfl/index.m3u8"
-      },
-      {
         "name": "NHL Network (1080p)",
         "logo": "https://i.imgur.com/UNZ8bef.png",
         "group": "Sports",
@@ -5259,6 +5266,13 @@
         "group": "Lifestyle",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2223"
+      },
+      {
+        "name": "FYI (1080p)",
+        "logo": "https://i.imgur.com/PggQk7F.png",
+        "group": "Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0"
       },
       {
         "name": "Global Fashion Channel (1080p)",
@@ -8501,6 +8515,13 @@
         "url": "https://tvsen7.aynascope.net/fx/index.m3u8"
       },
       {
+        "name": "FXX (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FXX_Logo.svg/960px-FXX_Logo.svg.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0"
+      },
+      {
         "name": "Galxy TV (720p)",
         "logo": "https://i.imgur.com/7gZlQDn.png",
         "group": "Entertainment",
@@ -10051,6 +10072,13 @@
         "url": "http://tvsen5.aynascope.net/disney/index.m3u8"
       },
       {
+        "name": "Disney XD (United States) (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9"
+      },
+      {
         "name": "FMH Kids (720p)",
         "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2024/12/31/22/1735657792230/b870c45f862d_480_270.png",
         "group": "Kids",
@@ -10590,6 +10618,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://reflect-aurora.cablecast.tv/live-8/live/live.m3u8"
+      },
+      {
+        "name": "AVI (1080p)",
+        "logo": "https://zplay.cl/LogosV2/AVI_NEW.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://190.60.41.52:25000/play/a05j/index.m3u8"
       },
       {
         "name": "AWE (720p)",
@@ -13327,6 +13362,13 @@
         "group": "Documentary",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "Horizons Wild (1080p)",
+        "logo": "https://neotch.com/wp-content/uploads/2019/11/story1-e1756948119273-720x720.png",
+        "group": "Documentary",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://190.60.41.52:25000/play/a05m/index.m3u8"
       },
       {
         "name": "Ink Master",
