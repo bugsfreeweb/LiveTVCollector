@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11 19:29:09",
+  "date": "2026-12-12 19:26:35",
   "channels": {
     "news": [
       {
@@ -214,7 +214,7 @@
       },
       {
         "name": "Al24news HD",
-        "logo": "https://picserve.netplus.ch/channels/al24news.png",
+        "logo": "https://pbs.twimg.com/profile_images/2120514597882884096/qk2Hxy7X_400x400.jpg",
         "group": "news",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_1080p/chunks.m3u8"
@@ -256,7 +256,7 @@
       },
       {
         "name": "tagesschau24 HD",
-        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "logo": "https://admin.senderinfo.de/images/OaVb3t.png",
         "group": "news",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8"
@@ -1632,28 +1632,28 @@
       },
       {
         "name": "Reggio TV HD",
-        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "logo": "https://is4-ssl.mzstatic.com/image/thumb/Purple116/v4/ba/6a/6b/ba6a6be6-927e-f691-104a-20373b9d52c0/AppIcon-0-0-1x_U007emarketing-0-0-0-5-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/460x0w.webp",
         "group": "regional",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8"
+        "url": "https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/chunklist.m3u8"
       },
       {
         "name": "TRENTINO TV HD",
-        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "logo": "https://pbs.twimg.com/profile_images/465835183187316738/mxB2Q7Ff_400x400.jpeg",
         "group": "regional",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://tntv.fluid.stream/TrentinoTV/livestream/playlist.m3u8"
       },
       {
         "name": "TELENORD",
-        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "logo": "https://pbs.twimg.com/profile_images/1554127952492855298/McV2Y5th_400x400.jpg",
         "group": "regional",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://64b16f23efbee.streamlock.net/telenord/telenord/playlist.m3u8"
       },
       {
         "name": "RADIO FRECCIA TV HD",
-        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "logo": "https://cloud.rtl.it/assets/play.rtl.it/2.1.7/img/broadcaster/TV/17.svg",
         "group": "regional",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/chunklist.m3u8"
@@ -1718,7 +1718,7 @@
       },
       {
         "name": "KIKA HD",
-        "logo": "https://picserve.netplus.ch/channels/kika.png",
+        "logo": "https://picserve.netplus.ch/channels/kikahd.png",
         "group": "kids",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://viamotionhsi.netplus.ch/live/eds/kikahd/browser-HLS8/kikahd.m3u8"
@@ -1906,6 +1906,13 @@
         "group": "movie",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8"
+      },
+      {
+        "name": "13EME RUE HD",
+        "logo": "https://admin.senderinfo.de/images/hfBG4P.png",
+        "group": "movie",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "http://92.5.166.217:3000/direct/1295685361"
       }
     ],
     "documentary": [
@@ -1950,13 +1957,6 @@
         "group": "documentary",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://fastmedia-enquetesdechoc-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-fastmedia-enquetesdechoc-rakuten/CDN/playlist.m3u8"
-      },
-      {
-        "name": "Dokusat HD",
-        "logo": "https://i.postimg.cc/SQzVnq0S/dokusat.png",
-        "group": "documentary",
-        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8"
       },
       {
         "name": "BBC Earth HD",
@@ -2109,7 +2109,7 @@
       },
       {
         "name": "SPORTDIGITAL FREE HD german",
-        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "logo": "https://pbs.twimg.com/profile_images/1815351370658062336/_a5bXQT1_400x400.jpg",
         "group": "sport",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://jmp2.uk/stvp-DEAJ0500429A"
@@ -2144,7 +2144,7 @@
       },
       {
         "name": "Sportitalia HD",
-        "logo": "https://static.epg.best/it/sportitalia.it.png",
+        "logo": "https://admin.senderinfo.de/images/O6OAb2.png",
         "group": "sport",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://d2jkw86a67nj1h.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-dbb29xswlo1zn/9bbb3446-b6a8-411b-aca3-89273004b2c4/3.m3u8"
@@ -2392,13 +2392,6 @@
         "url": "http://bblackclassik.vedge.infomaniak.com/livecast/ik:bblackclassik/manifest.m3u8"
       },
       {
-        "name": "MDL Monde Du Loisir TV HD",
-        "logo": "https://www.mondeduloisir.fr/wp-content/uploads/2016/07/Logo3_URL_Slogan_Noir_MICRO.png",
-        "group": "lifestyle",
-        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8"
-      },
-      {
         "name": "750g TV",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c8/750g_logo.png",
         "group": "lifestyle",
@@ -2477,14 +2470,14 @@
       },
       {
         "name": "Food Network IT HD",
-        "logo": "https://static.epg.best/it/foodnetwork.it.png",
+        "logo": "https://admin.senderinfo.de/images/JKA5NO.png",
         "group": "lifestyle",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8"
       },
       {
         "name": "ClassTV MODA IT HD",
-        "logo": "https://static.epg.best/it/classtvmoda.it.png",
+        "logo": "https://admin.senderinfo.de/images/MAO0VS.png",
         "group": "lifestyle",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://de7w7o1fgdvs4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-98ub43liqixi4/0e8e584b-60e7-4c2b-ab88-9db01211bf55/0.m3u8"
@@ -2689,21 +2682,21 @@
       },
       {
         "name": "Radio Italia tv",
-        "logo": "https://picserve.netplus.ch/channels/radioitalia.png",
+        "logo": "https://pbs.twimg.com/profile_images/1848648446502215680/-RR46Knd_400x400.jpg",
         "group": "music",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/stream03/streamPlaylist.m3u8"
       },
       {
         "name": "Deejay TV HD",
-        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "logo": "https://pbs.twimg.com/profile_images/875725697561620481/HfuW2-rZ_400x400.jpg",
         "group": "music",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://streamcdng19-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/index.m3u8"
       },
       {
         "name": "KISS KISS HD",
-        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "logo": "https://kisskiss.it/wp-content/uploads/2026/01/logo_radio.png.webp",
         "group": "music",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8?FLID=1"
@@ -2877,13 +2870,6 @@
         "group": "religion",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://streamcdnm1-a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/chunklist_b3392000.m3u8"
-      },
-      {
-        "name": "Vatican media Europa",
-        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
-        "group": "religion",
-        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/playlist.m3u8"
       },
       {
         "name": "Daystar TV HD",
