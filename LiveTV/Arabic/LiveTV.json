@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12 19:34:07",
+  "date": "2026-12-13 17:49:24",
   "channels": {
     "General": [
       {
@@ -169,6 +169,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8"
+      },
+      {
+        "name": "Bahia TV (1080p)",
+        "logo": "https://i.imgur.com/RvfNxIw.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8"
       },
       {
         "name": "Bahrain International (720p) [Not 24/7]",
@@ -577,6 +584,71 @@
         "url": "https://fl1002.bozztv.com/gf-zarintv/index.m3u8"
       }
     ],
+    "Kids": [
+      {
+        "name": "4Kids TV (1080p)",
+        "logo": "https://i.imgur.com/507piHp.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8"
+      },
+      {
+        "name": "Amou Yazid TV (576p)",
+        "logo": "https://i.imgur.com/L8UPGPC.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8"
+      },
+      {
+        "name": "Atfal & Mawaheb TV (1080p)",
+        "logo": "https://i.imgur.com/Y2BqP9m.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8"
+      },
+      {
+        "name": "BabyFirst (720p)",
+        "logo": "https://i.imgur.com/WxLHBwu.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8"
+      },
+      {
+        "name": "Disney Channel EMEA (576p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://5.57.74.130/Disney/index.m3u8"
+      },
+      {
+        "name": "MBC 3 (1080p)",
+        "logo": "https://i.imgur.com/PVt8OPN.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8"
+      },
+      {
+        "name": "MBC 3 USA (1080p) [Geo-blocked]",
+        "logo": "https://i.imgur.com/PVt8OPN.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8"
+      },
+      {
+        "name": "Nickelodeon Arabia (1080i)",
+        "logo": "https://i.imgur.com/E84jnP8.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8"
+      },
+      {
+        "name": "Taha TV (576p)",
+        "logo": "https://i.imgur.com/hdsrxvX.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8"
+      }
+    ],
     "Music": [
       {
         "name": "Abdulmajeed Abdullah (1080p)",
@@ -705,7 +777,7 @@
         "url": "https://nogoumtv.nrpstream.com/hls/stream.m3u8"
       },
       {
-        "name": "One TV (720p) [Not 24/7]",
+        "name": "One TV (Lebanon) (720p) [Not 24/7]",
         "logo": "https://i.imgur.com/O4DuR9G.png",
         "group": "Music",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
@@ -894,6 +966,13 @@
         "group": "Religious",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8"
+      },
+      {
+        "name": "Alkalema TV (1080p)",
+        "logo": "https://i.imgur.com/dtXLXiI.jpg",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "https://ca1.buximedia.com/coa/alkalema/index.m3u8"
       },
       {
         "name": "Alkarma TV Australia (1080p)",
@@ -1810,6 +1889,13 @@
         "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8"
       },
       {
+        "name": "MBC Max (1080p)",
+        "logo": "https://i.imgur.com/A02CptP.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8"
+      },
+      {
         "name": "MBC+ Drama (1080p)",
         "logo": "https://i.imgur.com/lxWdjXG.png",
         "group": "Movies",
@@ -1935,6 +2021,13 @@
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8"
+      },
+      {
+        "name": "beIN Sports (720p)",
+        "logo": "https://i.imgur.com/RLrMBlm.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8"
       },
       {
         "name": "El-Heddaf TV (1080p)",
@@ -2251,57 +2344,6 @@
         "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8"
       }
     ],
-    "Kids": [
-      {
-        "name": "Amou Yazid TV (576p)",
-        "logo": "https://i.imgur.com/L8UPGPC.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8"
-      },
-      {
-        "name": "Atfal & Mawaheb TV (1080p)",
-        "logo": "https://i.imgur.com/Y2BqP9m.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8"
-      },
-      {
-        "name": "BabyFirst (720p)",
-        "logo": "https://i.imgur.com/WxLHBwu.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8"
-      },
-      {
-        "name": "Disney Channel EMEA (576p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "http://5.57.74.130/Disney/index.m3u8"
-      },
-      {
-        "name": "MBC 3 USA (1080p) [Geo-blocked]",
-        "logo": "https://i.imgur.com/PVt8OPN.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8"
-      },
-      {
-        "name": "Nickelodeon Arabia (1080i)",
-        "logo": "https://i.imgur.com/E84jnP8.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8"
-      },
-      {
-        "name": "Taha TV (576p)",
-        "logo": "https://i.imgur.com/hdsrxvX.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8"
-      }
-    ],
     "Documentary;Education": [
       {
         "name": "Asharq Discovery (1080p)",
@@ -2405,6 +2447,22 @@
         "url": "https://hls.dabangasudan.org/hls/stream.m3u8"
       }
     ],
+    "Cooking": [
+      {
+        "name": "Fatafeat (720p)",
+        "logo": "https://i.imgur.com/jCsUXTk.png",
+        "group": "Cooking",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8"
+      },
+      {
+        "name": "Jordan Kitchen (1080p)",
+        "logo": "https://i.imgur.com/B45qcQX.png",
+        "group": "Cooking",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8"
+      }
+    ],
     "Entertainment": [
       {
         "name": "Fujairah TV (720p)",
@@ -2440,6 +2498,13 @@
         "group": "Entertainment",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8"
+      },
+      {
+        "name": "One TV (Algeria) (1080p)",
+        "logo": "https://i.imgur.com/wluVKm3.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8"
       },
       {
         "name": "Ritmu TV",
@@ -2504,15 +2569,6 @@
         "group": "Comedy",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8"
-      }
-    ],
-    "Cooking": [
-      {
-        "name": "Jordan Kitchen (1080p)",
-        "logo": "https://i.imgur.com/B45qcQX.png",
-        "group": "Cooking",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8"
       }
     ],
     "Documentary;Religious": [
