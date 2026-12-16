@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16 00:24:42",
+  "date": "2026-12-16 16:50:58",
   "channels": {
     "General": [
       {
@@ -199,6 +199,13 @@
         "url": "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8"
       },
       {
+        "name": "DMC (720p)",
+        "logo": "https://i.imgur.com/iy70Xxr.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8"
+      },
+      {
         "name": "Dr Pal TV (720p)",
         "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Dr%20Pal%20TV.jpeg",
         "group": "General",
@@ -225,6 +232,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8"
+      },
+      {
+        "name": "El Hayat TV (1080p)",
+        "logo": "https://i.imgur.com/C0s1I8w.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8"
       },
       {
         "name": "El Watania 1 (1080i)",
@@ -514,11 +528,25 @@
         "url": "https://svs.itworkscdn.net/smcradiolive/smcradiolive/playlist.m3u8"
       },
       {
+        "name": "SSBC TV (1080p)",
+        "logo": "https://i.imgur.com/QpWjbMq.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8"
+      },
+      {
         "name": "Tanasuh TV (1080p)",
         "logo": "https://i.imgur.com/iBAhM2v.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.m3u8"
+      },
+      {
+        "name": "Tayba TV (576p)",
+        "logo": "https://user-images.githubusercontent.com/41021857/75287296-67145080-581a-11ea-8978-5e31cdd84243.jpg",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8"
       },
       {
         "name": "Tele Liban (720p) [Not 24/7]",
@@ -612,6 +640,13 @@
         "group": "Kids",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8"
+      },
+      {
+        "name": "BabyTV MENA (720p)",
+        "logo": "https://i.imgur.com/4BDJ5FT.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8"
       },
       {
         "name": "Baraem (1080p)",
@@ -2440,6 +2475,13 @@
         "url": "https://vmi747311.contaboserver.net/hls/livetv.m3u8"
       },
       {
+        "name": "OSN Yahala Bil Arabi (1080p)",
+        "logo": "https://i.imgur.com/963jtZb.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8"
+      },
+      {
         "name": "Pulse95 Radio (1080p)",
         "logo": "https://maraya.faulio.com/storage/mediagallery/60/26/fullhd_d5c3c81b0562a76bc63f073a5e0947f309b0215b.png",
         "group": "Undefined",
@@ -2538,11 +2580,11 @@
         "url": "https://streaming.zaytonatube.com:8081/ShababFM/shabab/index.m3u8"
       },
       {
-        "name": "Sudan TV (360p)",
+        "name": "Sudan TV (576p)",
         "logo": "https://i.imgur.com/XUPAYAA.png",
         "group": "Undefined",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8"
       },
       {
         "name": "Takbeer TV (720p)",
@@ -2601,6 +2643,13 @@
         "group": "Family",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8"
+      },
+      {
+        "name": "OSN Family (1080p)",
+        "logo": "https://i.imgur.com/UHKrdBL.png",
+        "group": "Family",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8"
       }
     ],
     "Documentary;Education": [
@@ -2663,6 +2712,13 @@
         "group": "Series",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8"
+      },
+      {
+        "name": "DMC Drama (720p)",
+        "logo": "https://i.imgur.com/OOXylJI.png",
+        "group": "Series",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8"
       },
       {
         "name": "Maraya (1080p)",
@@ -2820,6 +2876,13 @@
         "group": "Entertainment",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8"
+      },
+      {
+        "name": "OSN Yahala (1080p)",
+        "logo": "https://i.imgur.com/FHyYEDC.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8"
       },
       {
         "name": "Ritmu TV",
