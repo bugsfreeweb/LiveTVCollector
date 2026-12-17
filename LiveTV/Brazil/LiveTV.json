@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16 15:58:41",
+  "date": "2026-12-17 09:16:45",
   "channels": {
     "Uncategorized": [
       {
@@ -1390,6 +1390,13 @@
         "url": "http://170.84.165.204/BAND_HD/index.m3u8"
       },
       {
+        "name": "Band RS (720p)",
+        "logo": "https://i.imgur.com/qgYBM8k.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8"
+      },
+      {
         "name": "Canal Libras (720p)",
         "logo": "https://i.imgur.com/LnWWKzP.png",
         "group": "General",
@@ -1556,6 +1563,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "http://200.77.176.130:8000/udp/224.0.0.4:49152"
+      },
+      {
+        "name": "RecordTV Sao Paulo (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8"
       },
       {
         "name": "Rede Brasil (1080p)",
@@ -3109,6 +3123,13 @@
         "url": "https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8"
       },
       {
+        "name": "Tooncast Brasil",
+        "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8"
+      },
+      {
         "name": "Turma da Monica (720p)",
         "logo": "https://i.imgur.com/nrvPPrW.png",
         "group": "Kids",
@@ -3725,6 +3746,13 @@
     ],
     "Animation": [
       {
+        "name": "DreamWorks Channel Latin America Brazil (720p)",
+        "logo": "https://i.imgur.com/mZnH8ep.png",
+        "group": "Animation",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8"
+      },
+      {
         "name": "Geekdot (720p)",
         "logo": "https://i.imgur.com/jML1u4O.png",
         "group": "Animation",
@@ -3767,6 +3795,43 @@
         "url": "https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8"
       }
     ],
+    "Lifestyle": [
+      {
+        "name": "FashionTV (Brazil) (720p)",
+        "logo": "https://i.imgur.com/cZWKyuM.png",
+        "group": "Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8"
+      },
+      {
+        "name": "HGTV Latin America Brazil (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png",
+        "group": "Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8"
+      },
+      {
+        "name": "Pluto TV Cozinha",
+        "logo": "https://images.pluto.tv/channels/5f1ef23020a5ac0007e5e8ea/colorLogoPNG.png",
+        "group": "Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8"
+      },
+      {
+        "name": "Pluto TV Viagens",
+        "logo": "https://images.pluto.tv/channels/5f32d432d612e50007e56133/colorLogoPNG_1769016717502.png",
+        "group": "Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8"
+      },
+      {
+        "name": "TLC Latin America Brazil (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
+        "group": "Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://79.127.238.228:14433"
+      }
+    ],
     "Movies;Series": [
       {
         "name": "HBO 2 (Brazil) (720p)",
@@ -3797,36 +3862,6 @@
         "group": "Family",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8"
-      }
-    ],
-    "Lifestyle": [
-      {
-        "name": "HGTV Latin America Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png",
-        "group": "Lifestyle",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8"
-      },
-      {
-        "name": "Pluto TV Cozinha",
-        "logo": "https://images.pluto.tv/channels/5f1ef23020a5ac0007e5e8ea/colorLogoPNG.png",
-        "group": "Lifestyle",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8"
-      },
-      {
-        "name": "Pluto TV Viagens",
-        "logo": "https://images.pluto.tv/channels/5f32d432d612e50007e56133/colorLogoPNG_1769016717502.png",
-        "group": "Lifestyle",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8"
-      },
-      {
-        "name": "TLC Latin America Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
-        "group": "Lifestyle",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://79.127.238.228:14433"
       }
     ],
     "Music": [
