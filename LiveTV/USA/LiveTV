@@ -480,6 +480,18 @@
     "img": "https://i.imgur.com/XD1Tpet.png"
   },
   {
+    "name": "Starz West (720p)",
+    "type": "Movies",
+    "url": "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8",
+    "img": "https://i.imgur.com/N7oSm4d.png"
+  },
+  {
+    "name": "Starz Encore Spanish (720p)",
+    "type": "Movies",
+    "url": "http://168.228.44.241:9998/play/a0e1/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Starz_Encore_Espa%C3%B1ol_Logo_2022.svg/960px-Starz_Encore_Espa%C3%B1ol_Logo_2022.svg.png"
+  },
+  {
     "name": "TV Land Drama",
     "type": "Movies",
     "url": "https://jmp2.uk/plu-5d40bebc5e3d2750a2239d7e.m3u8",
@@ -1170,6 +1182,24 @@
     "img": "https://i.imgur.com/XLGIz2O.png"
   },
   {
+    "name": "Scientology Network (1080p)",
+    "type": "Religious",
+    "url": "https://stream6.scientology.org/master.m3u8",
+    "img": "https://i.imgur.com/HOYF8NA.png"
+  },
+  {
+    "name": "Scientology Network KSCN-TV (1080p)",
+    "type": "Religious",
+    "url": "https://stream-losangeles.scientology.org/master.m3u8",
+    "img": "https://i.imgur.com/HOYF8NA.png"
+  },
+  {
+    "name": "Scientology Network WFTT-TV (1080p)",
+    "type": "Religious",
+    "url": "https://stream-tampa.scientology.org/master.m3u8",
+    "img": "https://i.imgur.com/HOYF8NA.png"
+  },
+  {
     "name": "Shalom America (720p) [Not 24/7]",
     "type": "Religious",
     "url": "https://livestreamcdn.net:444/ShalomTV/ShalomTV/playlist.m3u8",
@@ -1318,12 +1348,6 @@
     "type": "Undefined",
     "url": "https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/beverlyhills/G0072_007/playlist.m3u8",
     "img": "https://i.imgur.com/3Gqc5f2.png"
-  },
-  {
-    "name": "Big Ten Network (720p)",
-    "type": "Undefined",
-    "url": "http://23.237.104.106:8080/USA_BTN/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png"
   },
   {
     "name": "Bounce (720p)",
@@ -1578,24 +1602,6 @@
     "img": "https://i.imgur.com/x06npU2.png"
   },
   {
-    "name": "Scientology Network (1080p)",
-    "type": "Undefined",
-    "url": "https://stream6.scientology.org/master.m3u8",
-    "img": "https://i.imgur.com/HOYF8NA.png"
-  },
-  {
-    "name": "Scientology Network KSCN-TV (1080p)",
-    "type": "Undefined",
-    "url": "https://stream-losangeles.scientology.org/master.m3u8",
-    "img": "https://i.imgur.com/HOYF8NA.png"
-  },
-  {
-    "name": "Scientology Network WFTT-TV (1080p)",
-    "type": "Undefined",
-    "url": "https://stream-tampa.scientology.org/master.m3u8",
-    "img": "https://i.imgur.com/HOYF8NA.png"
-  },
-  {
     "name": "SEC Network (1080p)",
     "type": "Undefined",
     "url": "http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8",
@@ -1636,18 +1642,6 @@
     "type": "Undefined",
     "url": "https://wurlcandlelight.global.transmit.live/hls/68714af3296cf9171b9d7de5/playlist.m3u8",
     "img": "https://i.imgur.com/gDwP0b8.png"
-  },
-  {
-    "name": "Starz West (720p)",
-    "type": "Undefined",
-    "url": "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8",
-    "img": "https://i.imgur.com/N7oSm4d.png"
-  },
-  {
-    "name": "Starz Encore Spanish (720p)",
-    "type": "Undefined",
-    "url": "http://168.228.44.241:9998/play/a0e1/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Starz_Encore_Espa%C3%B1ol_Logo_2022.svg/960px-Starz_Encore_Espa%C3%B1ol_Logo_2022.svg.png"
   },
   {
     "name": "Story Television KPVM-LD (480p)",
@@ -2098,6 +2092,12 @@
     "type": "Sports",
     "url": "https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8",
     "img": "https://i.imgur.com/VBKoLHk.png"
+  },
+  {
+    "name": "Big Ten Network (720p)",
+    "type": "Sports",
+    "url": "http://23.237.104.106:8080/USA_BTN/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png"
   },
   {
     "name": "Billiard TV (1080p) [Geo-blocked]",
@@ -5410,12 +5410,6 @@
     "type": "Kids",
     "url": "https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8",
     "img": "https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png"
-  },
-  {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Kids\",Nickelodeon (United States)",
-    "type": "Kids",
-    "url": "https://cache0.wonvt.st/live/1ewxgzu023dos60vlh62k/master.m3u8",
-    "img": "https://i.imgur.com/E84jnP8.png"
   },
   {
     "name": "Nickelodeon en espanol",
