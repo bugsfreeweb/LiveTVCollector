@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17 10:34:35",
+  "date": "2026-12-18 10:01:06",
   "channels": {
     "General": [
       {
@@ -157,18 +157,18 @@
         "url": "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8"
       },
       {
+        "name": "Al-Bawadi TV (720p)",
+        "logo": "https://i.imgur.com/i3FRml2.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8"
+      },
+      {
         "name": "Alawla TV (1080p)",
         "logo": "https://i.imgur.com/3Kv0t3X.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "https://live.alawla.tv/hls/stream.m3u8"
-      },
-      {
-        "name": "Althania (1080p)",
-        "logo": "https://www.althania.tv/themes/custom/althania/assets/images/stv-logo.svg",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8"
       },
       {
         "name": "Amman TV (720p)",
@@ -197,6 +197,20 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8"
+      },
+      {
+        "name": "beIN 4K (2160p)",
+        "logo": "https://i.imgur.com/TTxh9tZ.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8"
+      },
+      {
+        "name": "CBC (Egypt) (1080p)",
+        "logo": "https://i.imgur.com/8apNaLP.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8"
       },
       {
         "name": "Chada TV (720p)",
@@ -1551,6 +1565,13 @@
         "url": "https://streaming.najah.edu:8443/hls/AlNajah.m3u8"
       },
       {
+        "name": "Al Qahera News (1080p)",
+        "logo": "https://i.imgur.com/37t7yfO.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8"
+      },
+      {
         "name": "Al Sharqiya News (1080p)",
         "logo": "https://i.imgur.com/PeAcXB9.png",
         "group": "News",
@@ -1696,6 +1717,20 @@
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8"
+      },
+      {
+        "name": "Extra Live (1080p)",
+        "logo": "https://i.imgur.com/Cv2O0Cj.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8"
+      },
+      {
+        "name": "Extra News (1080p)",
+        "logo": "https://i.imgur.com/9HREF7o.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8"
       },
       {
         "name": "France 24 Arabic (1080p)",
@@ -2184,6 +2219,13 @@
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8"
       },
       {
+        "name": "Alkass SHOOF 3 (1080p)",
+        "logo": "https://shoof.alkass.net/assets/images/shoof3.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8"
+      },
+      {
         "name": "Alkass SHOOF (1080p)",
         "logo": "https://shoof.alkass.net/assets/images/shoof.png",
         "group": "Sports",
@@ -2322,6 +2364,55 @@
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8"
+      },
+      {
+        "name": "beIN Sports Xtra 3 (1080p)",
+        "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8"
+      },
+      {
+        "name": "beIN Sports Xtra 4 (720p)",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclZPKBJ19uLwHVtsdzc0a_SMaxHne7MiyG8KRmB-FlkPwiEMF6YXpp5pG&s=10",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8"
+      },
+      {
+        "name": "beIN Sports Xtra 5 (720p)",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkp6IxRtgjtowTSi2Kc4dwr7IQTWeksc74Dhwczn7xmHUdLtK78r_lVA&s=10",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8"
+      },
+      {
+        "name": "beIN Sports Xtra 6 (720p)",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTgsn6DAZ83OYm60D1GTM45z_7Gwg3Mj7hz-SXQ7kCF2bZOx2ZrOo4LnE&s=10",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8"
+      },
+      {
+        "name": "beIN Sports Xtra 7 (720p)",
+        "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_07_bein.com_.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8"
+      },
+      {
+        "name": "beIN Sports Xtra 8 (720p)",
+        "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_08_Bein.com_.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8"
+      },
+      {
+        "name": "beIN Sports Xtra 9 (720p)",
+        "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8"
       },
       {
         "name": "El-Heddaf TV (1080p)",
@@ -2473,6 +2564,13 @@
         "group": "Undefined",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "https://live.kwikmotion.com/sbrksakhuzamaradiolive/srpkhuzama/playlist.m3u8"
+      },
+      {
+        "name": "Alshahed TV (1080p)",
+        "logo": "https://i.imgur.com/aiK384O.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8"
       },
       {
         "name": "Alwesam TV (1080p)",
@@ -2671,6 +2769,15 @@
         "url": "https://video.yementdy.tv/hls/yementoday.m3u8"
       }
     ],
+    "Culture;News": [
+      {
+        "name": "Al Safwa (540p)",
+        "logo": "https://i.imgur.com/bMk4O5E.png",
+        "group": "Culture;News",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8"
+      }
+    ],
     "Family": [
       {
         "name": "Al-Souriya TV (1080p)",
@@ -2692,6 +2799,85 @@
         "group": "Family",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8"
+      }
+    ],
+    "Entertainment": [
+      {
+        "name": "Alrai TV (1080p)",
+        "logo": "https://i.imgur.com/ZohZFuq.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8"
+      },
+      {
+        "name": "Fann (1080p)",
+        "logo": "https://i.imgur.com/bQWhS0W.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8"
+      },
+      {
+        "name": "Fujairah TV (720p)",
+        "logo": "https://i.imgur.com/D2tOhbE.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8"
+      },
+      {
+        "name": "Hya TV (576p)",
+        "logo": "https://i.imgur.com/XjBIi0e.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8"
+      },
+      {
+        "name": "Kurdsat (1080p)",
+        "logo": "https://i.imgur.com/UAbSwYA.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8"
+      },
+      {
+        "name": "MBC 4 (1080p)",
+        "logo": "https://i.imgur.com/BcXASJp.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8"
+      },
+      {
+        "name": "MBC Drama (United Arab Emirates) (1080p)",
+        "logo": "https://i.imgur.com/g5PWnqp.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8"
+      },
+      {
+        "name": "MBC+ Variety (1080p)",
+        "logo": "https://i.imgur.com/SfA0YaR.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8"
+      },
+      {
+        "name": "One TV (Algeria) (1080p)",
+        "logo": "https://i.imgur.com/wluVKm3.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8"
+      },
+      {
+        "name": "OSN Yahala (1080p)",
+        "logo": "https://i.imgur.com/FHyYEDC.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8"
+      },
+      {
+        "name": "Ritmu TV",
+        "logo": "https://play-lh.googleusercontent.com/aO-2614npPjbJny21ljgGDRqfixPUG39uLfXwG-xX6fd2y5sxjp_SR6ty92d9l08yt10",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8"
       }
     ],
     "Documentary;Education": [
@@ -2754,6 +2940,13 @@
         "group": "Series",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8"
+      },
+      {
+        "name": "CBC Drama (720p)",
+        "logo": "https://i.imgur.com/I8YdakH.png",
+        "group": "Series",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8"
       },
       {
         "name": "DMC Drama (720p)",
@@ -2844,6 +3037,15 @@
         "url": "https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8"
       }
     ],
+    "Lifestyle": [
+      {
+        "name": "CBC Sofra (720p)",
+        "logo": "https://i.imgur.com/YAdk2WR.png",
+        "group": "Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8"
+      }
+    ],
     "Culture;Documentary": [
       {
         "name": "Close-Up China (1080p)",
@@ -2860,78 +3062,6 @@
         "group": "Education;News",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "https://hls.dabangasudan.org/hls/stream.m3u8"
-      }
-    ],
-    "Entertainment": [
-      {
-        "name": "Fann (1080p)",
-        "logo": "https://i.imgur.com/bQWhS0W.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8"
-      },
-      {
-        "name": "Fujairah TV (720p)",
-        "logo": "https://i.imgur.com/D2tOhbE.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8"
-      },
-      {
-        "name": "Hya TV (1080p)",
-        "logo": "https://i.imgur.com/XjBIi0e.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=187"
-      },
-      {
-        "name": "Kurdsat (1080p)",
-        "logo": "https://i.imgur.com/UAbSwYA.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8"
-      },
-      {
-        "name": "MBC 4 (1080p)",
-        "logo": "https://i.imgur.com/BcXASJp.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8"
-      },
-      {
-        "name": "MBC Drama (United Arab Emirates) (1080p)",
-        "logo": "https://i.imgur.com/g5PWnqp.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8"
-      },
-      {
-        "name": "MBC+ Variety (1080p)",
-        "logo": "https://i.imgur.com/SfA0YaR.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8"
-      },
-      {
-        "name": "One TV (Algeria) (1080p)",
-        "logo": "https://i.imgur.com/wluVKm3.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8"
-      },
-      {
-        "name": "OSN Yahala (1080p)",
-        "logo": "https://i.imgur.com/FHyYEDC.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8"
-      },
-      {
-        "name": "Ritmu TV",
-        "logo": "https://play-lh.googleusercontent.com/aO-2614npPjbJny21ljgGDRqfixPUG39uLfXwG-xX6fd2y5sxjp_SR6ty92d9l08yt10",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8"
       }
     ],
     "Kids;Religious": [
