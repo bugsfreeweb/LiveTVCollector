@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18 09:15:09",
+  "date": "2026-12-19 09:11:34",
   "channels": {
     "TV": [
       {
@@ -995,6 +995,13 @@
         "group": "TV",
         "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
         "url": "https://d9ssxzmclhfo4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t7en7ol3kq3sp/f881b29a-280a-4416-be20-40db0fcc0f07/3.m3u8"
+      },
+      {
+        "name": "ORF Sport+",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/ORF_Sport%2B.svg/960px-ORF_Sport%2B.svg.png",
+        "group": "TV",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://test02.mdn.ors.at/orf/orfs/qxa/manifest.mpd"
       },
       {
         "name": "FIFA+",
@@ -3110,6 +3117,13 @@
     ],
     "Eixo do Mal": [
       {
+        "name": "Eixo do Mal S06E272 - 17/12/2026",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",
+        "group": "Eixo do Mal",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_tks8xsu1/v/1/ev/7/flavorId/1_,yjm5v9g1,pknc2zow,jjxzzmen,zspkc3te,ihjgxq8g,uuc5jvei,/forceproxy/true/name/a.mp4.urlset/manifest.mpd"
+      },
+      {
         "name": "Eixo do Mal S06E271 - 10/12/2026",
         "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",
         "group": "Eixo do Mal",
@@ -3847,15 +3861,6 @@
         "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8"
       }
     ],
-    "Animation;Kids": [
-      {
-        "name": "Cartoon Network Western Europe Portugal (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/pt.m3u",
-        "url": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2672740913728a31b548ec"
-      }
-    ],
     "News": [
       {
         "name": "CNN Portugal (720p)",
@@ -3972,13 +3977,6 @@
         "group": "Kids",
         "source": "https://iptv-org.github.io/iptv/countries/pt.m3u",
         "url": "http://151.80.18.177:86/Disney_Channel_HD/index.m3u8"
-      },
-      {
-        "name": "Nickelodeon (Portugal) (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/pt.m3u",
-        "url": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/398241518529a84217dd1f"
       }
     ],
     "Animation;Kids;Religious": [
