@@ -4,7 +4,7 @@ URL: https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8
 Logo: https://i.imgur.com/cvnniFH.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
-Name: Adult Swim Primal (1080p) [Not 24/7]
+Name: Adult Swim Primal (1080p) [Not 24/7;Geo-blocked]
 URL: https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8
 Logo: https://i.imgur.com/fRysIrL.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
@@ -135,12 +135,7 @@ URL: https://hls.botflix.tv/kids/index.m3u8
 Logo: https://botflixkids.com/assets/img/bk-badge-160.webp
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
-Name: Cartoon Network (United States) [Not 24/7;Geo-blocked]
-URL: https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png
-Source: https://iptv-org.github.io/iptv/countries/us.m3u
---------------------------------------------------
-Name: Cartoon Network (United States) HD East (1080p) [Not 24/7;Geo-blocked]
+Name: Cartoon Network (United States) (720p) [Not 24/7;Geo-blocked]
 URL: https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
@@ -474,12 +469,12 @@ URL: https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
 Logo: https://i.imgur.com/5pOZQB4.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
-Name: TCM (720p) [Geo-blocked]
+Name: TCM (United States) (720p) [Geo-blocked]
 URL: https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
-Name: TCM West (720p) [Geo-blocked]
+Name: TCM (United States) West (720p) [Geo-blocked]
 URL: https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
@@ -1069,6 +1064,11 @@ URL: http://212.5.144.156:8080/natgeo/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
+Name: National Geographic Wild (United States) (1080p)
+URL: http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
 Name: Pluto TV History
 URL: https://jmp2.uk/plu-5a4d35dfa5c02e717a234f86.m3u8
 Logo: https://i.imgur.com/XkQD5kM.png
@@ -1102,6 +1102,11 @@ Source: https://iptv-org.github.io/iptv/countries/us.m3u
 Name: Unidentified (1080p)
 URL: https://d3ify425qsio2d.cloudfront.net/playlist.m3u8
 Logo: https://i.imgur.com/naYszow.jpg
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
+Name: VICE TV (1080p)
+URL: http://23.237.104.106:8080/USA_VICETV/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
 
@@ -1264,6 +1269,11 @@ URL: https://pbs.lls.cdn.pbs.org/est/index.m3u8
 Logo: https://i.imgur.com/8c8isLj.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
+Name: PBS KCET
+URL: https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8
+Logo: https://i.imgur.com/8c8isLj.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
 Name: PBS KETS [Geo-blocked]
 URL: https://ketsdt.lls.pbs.org/out/v1/03c094dbd7874a4a8c3fe9fb10081bdb/index.m3u8
 Logo: https://i.imgur.com/8c8isLj.png
@@ -1341,6 +1351,11 @@ Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
 Name: World Channel (1080p)
 URL: https://world.lls.pbs.org/index.m3u8
+Logo: https://worldchannel.org/static/images/logo-world-channel.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
+Name: World Channel KOCE-TV
+URL: https://world.lls.pbs.org/index_720p.m3u8
 Logo: https://worldchannel.org/static/images/logo-world-channel.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
@@ -1430,12 +1445,12 @@ URL: https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8
 Logo: https://i.imgur.com/KtXQeeZ.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
-Name: Adult Swim (1080p) [Not 24/7;Geo-blocked]
+Name: Adult Swim (720p) [Not 24/7;Geo-blocked]
 URL: https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
-Name: Adult Swim West [Not 24/7;Geo-blocked]
+Name: Adult Swim West (720p) [Not 24/7;Geo-blocked]
 URL: https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
@@ -3344,6 +3359,31 @@ Source: https://iptv-org.github.io/iptv/countries/us.m3u
 Name: TVSA Public Channel (720p)
 URL: https://edge-f.swagit.com/live/sanantoniotx/live-2-a/playlist.m3u8
 Logo: https://i.imgur.com/3Om5TUc.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
+Name: Univision (1080p) [Geo-blocked]
+URL: https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
+Name: Univision KMEX-DT (1080p) [Geo-blocked]
+URL: https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
+Name: Univision West (1080p) [Geo-blocked]
+URL: https://streaming-live-fcdn.api.prd.univisionnow.com/uniwest/uniwest.isml/hls/uniwest.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
+Name: Univision WGBO-DT (2160p)
+URL: https://unidfp-nlds154.global.ssl.fastly.net/nlds/univisionnow/univision_chi2/as/live/univision_chi2_hd_pc.m3u8?t1=null
+Logo: https://i.imgur.com/5RIEi99.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
+Name: Univision WLTV-DT (720p)
+URL: http://168.228.44.241:9997/play/a09d/index.m3u8
+Logo: https://i.imgur.com/Sr3EoK5.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
 Name: VBS TV (480p) [Not 24/7]
@@ -5312,11 +5352,6 @@ URL: https://tvsen6.aynaott.com/foxnews/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
-Name: like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="News",Fox News International
-URL: http://103.253.74.210:7070/stream/124/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png
-Source: https://iptv-org.github.io/iptv/countries/us.m3u
---------------------------------------------------
 Name: Fox News Radio (720p)
 URL: https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
 Logo: https://radio.foxnews.com/wp-content/uploads/2017/10/default_logo-150x150.png
@@ -5870,8 +5905,8 @@ URL: https://content.uplynk.com/channel/1992858a34c3423dbdad491d07ae6f75.m3u8
 Logo: https://i.imgur.com/uVdKHMG.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
-Name: Daystar TV Espanol (1080p)
-URL: http://167.249.23.102:8000/play/a0ev/index.m3u8
+Name: Daystar TV Espanol (720p)
+URL: https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Daystar_(2008%E2%80%93present)_unmodified_logo.svg/960px-Daystar_(2008%E2%80%93present)_unmodified_logo.svg.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
@@ -6983,8 +7018,8 @@ URL: http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 Logo: https://i.imgur.com/HiBrysh.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
-Name: F1 Channel
-URL: https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts
+Name: F1 Channel (1080p) [Geo-blocked]
+URL: https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
 Logo: https://i.imgur.com/cjXzWsI.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
@@ -7675,36 +7710,6 @@ Source: https://iptv-org.github.io/iptv/countries/us.m3u
 Name: UniMas WXTV-DT (1080p)
 URL: https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png
-Source: https://iptv-org.github.io/iptv/countries/us.m3u
---------------------------------------------------
-Name: Univision (1080p) [Geo-blocked]
-URL: https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/us.m3u
---------------------------------------------------
-Name: Univision KMEX-DT (1080p) [Geo-blocked]
-URL: https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/us.m3u
---------------------------------------------------
-Name: Univision West (1080p) [Geo-blocked]
-URL: https://streaming-live-fcdn.api.prd.univisionnow.com/uniwest/uniwest.isml/hls/uniwest.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/us.m3u
---------------------------------------------------
-Name: Univision WGBO-DT (2160p)
-URL: https://unidfp-nlds154.global.ssl.fastly.net/nlds/univisionnow/univision_chi2/as/live/univision_chi2_hd_pc.m3u8?t1=null
-Logo: https://i.imgur.com/5RIEi99.png
-Source: https://iptv-org.github.io/iptv/countries/us.m3u
---------------------------------------------------
-Name: Univision WLTV-DT (720p)
-URL: http://168.228.44.241:9997/play/a09d/index.m3u8
-Logo: https://i.imgur.com/Sr3EoK5.png
-Source: https://iptv-org.github.io/iptv/countries/us.m3u
---------------------------------------------------
-Name: VICE TV (1080p)
-URL: http://23.237.104.106:8080/USA_VICETV/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
 Name: VSiN (720p)
