@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18 08:46:21",
+  "date": "2026-12-19 08:39:31",
   "channels": {
     "Religious": [
       {
@@ -143,6 +143,13 @@
         "group": "Entertainment",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
         "url": "https://d3c1w351ahk83d.cloudfront.net/scheduler/scheduleMaster/416.m3u8"
+      },
+      {
+        "name": "Game Show Network (720p) [Not 24/7]",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Game_Show_Network_2018.svg/960px-Game_Show_Network_2018.svg.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8"
       },
       {
         "name": "M6 International",
@@ -350,13 +357,6 @@
         "url": "https://jmp2.uk/plu-693adae77f21340ef9746f56.m3u8"
       },
       {
-        "name": "T+E (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/en/4/4e/T%2BE_Television.png",
-        "group": "Series",
-        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "http://185.246.209.113/T+E/index.m3u8"
-      },
-      {
         "name": "The Challenge CA",
         "logo": "https://images.pluto.tv/channels/64f8a22a3efb510008245df0/colorLogoPNG.png",
         "group": "Series",
@@ -392,6 +392,13 @@
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
         "url": "https://live.relentlessinnovations.net:1936/afghannobel/afghannobel/playlist.m3u8"
+      },
+      {
+        "name": "IFC (1080p)",
+        "logo": "https://i.imgur.com/bQdkyF9.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "http://23.237.104.106:8080/USA_IFC/index.m3u8"
       },
       {
         "name": "MovieSphere CA",
@@ -543,30 +550,14 @@
         "url": "https://iptv.sohailtv.com/sohail/playlist/index.m3u8"
       }
     ],
-    "Animation": [
-      {
-        "name": "Animation+ (1080p) [Geo-blocked]",
-        "logo": "https://i.imgur.com/OIFK6JB.png",
-        "group": "Animation",
-        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "https://pb-ioe9d0fpkd6pp.akamaized.net/playlist.m3u8"
-      },
-      {
-        "name": "One Piece CA",
-        "logo": "https://i.imgur.com/XsvbAWR.png",
-        "group": "Animation",
-        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "https://jmp2.uk/plu-62e94ec74823db0007277a8f.m3u8"
-      },
-      {
-        "name": "Pluto TV Anime CA",
-        "logo": "https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png",
-        "group": "Animation",
-        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "https://jmp2.uk/plu-68d25b620a0f3829b116bb6f.m3u8"
-      }
-    ],
     "Documentary": [
+      {
+        "name": "American Heroes Channel (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png",
+        "group": "Documentary",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8"
+      },
       {
         "name": "Autentic History (1080p)",
         "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png",
@@ -596,6 +587,29 @@
         "url": "https://jmp2.uk/plu-62e92a58f3e4290007290c96.m3u8"
       }
     ],
+    "Animation": [
+      {
+        "name": "Animation+ (1080p) [Geo-blocked]",
+        "logo": "https://i.imgur.com/OIFK6JB.png",
+        "group": "Animation",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://pb-ioe9d0fpkd6pp.akamaized.net/playlist.m3u8"
+      },
+      {
+        "name": "One Piece CA",
+        "logo": "https://i.imgur.com/XsvbAWR.png",
+        "group": "Animation",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://jmp2.uk/plu-62e94ec74823db0007277a8f.m3u8"
+      },
+      {
+        "name": "Pluto TV Anime CA",
+        "logo": "https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png",
+        "group": "Animation",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://jmp2.uk/plu-68d25b620a0f3829b116bb6f.m3u8"
+      }
+    ],
     "Lifestyle": [
       {
         "name": "Autentic Travel (1080p)",
@@ -605,18 +619,76 @@
         "url": "https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8"
       },
       {
-        "name": "CTV Life Channel (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/CTV_Life_Channel_2019.svg/500px-CTV_Life_Channel_2019.svg.png",
-        "group": "Lifestyle",
-        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "http://185.246.209.113/ANIMALPLANETHD/index.m3u8"
-      },
-      {
         "name": "PBS Travel (1080p)",
         "logo": "https://i.imgur.com/A6GXhta.png",
         "group": "Lifestyle",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
         "url": "https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8"
+      }
+    ],
+    "Sports": [
+      {
+        "name": "Big Ten Network (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "http://23.237.104.106:8080/USA_BTN/index.m3u8"
+      },
+      {
+        "name": "FIFA+ United States (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8"
+      },
+      {
+        "name": "Fight Network (1080p)",
+        "logo": "https://i.imgur.com/vlKPZHR.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8"
+      },
+      {
+        "name": "Game+ (720p)",
+        "logo": "https://i.imgur.com/Lj69WbR.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8"
+      },
+      {
+        "name": "Golf Channel (United States) (576p)",
+        "logo": "https://i.imgur.com/Lgux6Ik.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://tvsen6.aynaott.com/golfchannel/index.m3u8"
+      },
+      {
+        "name": "Hard Knocks (1080p) [Not 24/7]",
+        "logo": "https://i.imgur.com/nt9B6jx.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-SportsTribal/121.m3u8"
+      },
+      {
+        "name": "Pluto TV Snooker 900 (United States)",
+        "logo": "https://images.pluto.tv/channels/639b4f75d3d35c0007d37b30/colorLogoPNG_1759333260607.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8"
+      },
+      {
+        "name": "TSN The Ocho (1080p)",
+        "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8"
+      },
+      {
+        "name": "Willow Sports (1080p)",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
       }
     ],
     "Business": [
@@ -626,6 +698,13 @@
         "group": "Business",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
         "url": "https://pe-ak-lp01a-9c9media.akamaized.net/live/News1BNNDigi/p/dash/00000001/1bba52dc66e4c68e/manifest.mpd"
+      },
+      {
+        "name": "Fox Business Network (576p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Fox_Business.svg/960px-Fox_Business.svg.png",
+        "group": "Business",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://tvsen6.aynaott.com/foxbusiness/index.m3u8"
       }
     ],
     "Kids": [
@@ -742,6 +821,15 @@
         "group": "Movies;Series",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
         "url": "https://jmp2.uk/plu-65660223635c3c00086c2578.m3u8"
+      }
+    ],
+    "Entertainment;Lifestyle": [
+      {
+        "name": "Bravo (720p)",
+        "logo": "https://i.imgur.com/JmTIRLF.png",
+        "group": "Entertainment;Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "http://41.205.93.154/BRAVO/index.m3u8"
       }
     ],
     "Comedy": [
@@ -1214,6 +1302,13 @@
         "url": "https://tvsen6.aynaott.com/cp24/index.m3u8"
       },
       {
+        "name": "Fox News Channel (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://tvsen6.aynaott.com/foxnews/index.m3u8"
+      },
+      {
         "name": "Hamdard TV (1080p)",
         "logo": "https://i.ibb.co/JcD2xck/logo-hamda.png",
         "group": "News",
@@ -1240,6 +1335,13 @@
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
         "url": "https://tvalive.akamaized.net/hls/live/2014213/tvan01/tvan01.m3u8"
+      },
+      {
+        "name": "MS NOW (432p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/MS_NOW_logo.svg/960px-MS_NOW_logo.svg.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://tvsen6.aynaott.com/msnbc/index.m3u8"
       },
       {
         "name": "Probashi TV News (1080p)",
@@ -1547,15 +1649,6 @@
         "url": "https://jmp2.uk/plu-62e9145ec07f2a00070e68dc.m3u8"
       }
     ],
-    "Lifestyle;Outdoor": [
-      {
-        "name": "Cottage Life (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Cottage_Life_Logo.svg/960px-Cottage_Life_Logo.svg.png",
-        "group": "Lifestyle;Outdoor",
-        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "http://185.246.209.113/CottageLife/index.m3u8"
-      }
-    ],
     "Legislative": [
       {
         "name": "CPAC English (720p)",
@@ -1598,64 +1691,6 @@
         "group": "Legislative",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
         "url": "https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8"
-      }
-    ],
-    "Sports": [
-      {
-        "name": "FIFA+ United States (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8"
-      },
-      {
-        "name": "Fight Network (1080p)",
-        "logo": "https://i.imgur.com/vlKPZHR.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8"
-      },
-      {
-        "name": "Game+ (720p)",
-        "logo": "https://i.imgur.com/Lj69WbR.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8"
-      },
-      {
-        "name": "Golf Channel (United States) (576p)",
-        "logo": "https://i.imgur.com/Lgux6Ik.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "https://tvsen6.aynaott.com/golfchannel/index.m3u8"
-      },
-      {
-        "name": "Hard Knocks (1080p) [Not 24/7]",
-        "logo": "https://i.imgur.com/nt9B6jx.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-SportsTribal/121.m3u8"
-      },
-      {
-        "name": "Pluto TV Snooker 900 (United States)",
-        "logo": "https://images.pluto.tv/channels/639b4f75d3d35c0007d37b30/colorLogoPNG_1759333260607.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8"
-      },
-      {
-        "name": "TSN The Ocho (1080p)",
-        "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8"
-      },
-      {
-        "name": "Willow Sports (1080p)",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
       }
     ],
     "Classic;Comedy": [
@@ -1765,6 +1800,20 @@
         "group": "Classic;Movies",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
         "url": "https://jmp2.uk/plu-69a9ae4d3bd16a4ed04240d7.m3u8"
+      },
+      {
+        "name": "TCM (United States) (720p) [Geo-blocked]",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
+        "group": "Classic;Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8"
+      },
+      {
+        "name": "TCM (United States) West (720p) [Geo-blocked]",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
+        "group": "Classic;Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8"
       }
     ],
     "Documentary;Series": [
