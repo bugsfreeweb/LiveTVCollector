@@ -144,6 +144,12 @@
     "img": "https://i.imgur.com/7SE4CkE.png"
   },
   {
+    "name": "Canal Sete",
+    "type": "Variedades",
+    "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
+    "img": "https://i.imgur.com/0cq0BPp.png"
+  },
+  {
     "name": "Canal Séries Classic",
     "type": "Variedades",
     "url": "https://video10.logicahost.com.br/serieclassic/serieclassic/playlist.m3u8",
@@ -184,12 +190,6 @@
     "type": "Variedades",
     "url": "https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8",
     "img": "https://i.postimg.cc/htgntm8L/cbtv-play.jpg"
-  },
-  {
-    "name": "Clouding TV",
-    "type": "Variedades",
-    "url": "https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8",
-    "img": "https://i.postimg.cc/x1wPhzpF/clouding_tv_2.jpg"
   },
   {
     "name": "Coletiva TV",
@@ -342,6 +342,12 @@
     "img": "https://i.imgur.com/IK3F9Uq.png"
   },
   {
+    "name": "Nova TVI Petrópolis",
+    "type": "Variedades",
+    "url": "https://stmv8.samcast.com.br/novatvi2098/novatvi2098/playlist.m3u8",
+    "img": "https://pa-str.srvsite.com/arquivos/7140/cabecalho-7140-20240911033310.png"
+  },
+  {
     "name": "NTV",
     "type": "Variedades",
     "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8",
@@ -396,21 +402,21 @@
     "img": "https://i.imgur.com/VcHy0fu.png"
   },
   {
+    "name": "RecordTV Sao Paulo",
+    "type": "Variedades",
+    "url": "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png"
+  },
+  {
     "name": "Rede Brasil",
     "type": "Variedades",
     "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
     "img": "https://i.imgur.com/TXJKwzZ.png"
   },
   {
-    "name": "Rede Brasil",
-    "type": "Variedades",
-    "url": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/chunklist_w230245795.m3u8",
-    "img": "https://i.postimg.cc/rFzfZmQc/rede-brasil-tv.jpg"
-  },
-  {
     "name": "Rede CNT Rio de Janeiro",
     "type": "Variedades",
-    "url": "http://170.83.49.66:8083/REDECNTHD/index.m3u8",
+    "url": "http://186.219.52.187/cnt/index.m3u8",
     "img": "https://i.imgur.com/jcasAmw.png"
   },
   {
@@ -500,7 +506,7 @@
   {
     "name": "SESC TV",
     "type": "Variedades",
-    "url": "http://170.83.49.66:8083/SESCTVHD/index.m3u8",
+    "url": "http://186.219.52.187/sesc_tv/index.m3u8",
     "img": "https://i.imgur.com/Mu8O6CV.png"
   },
   {
@@ -508,12 +514,6 @@
     "type": "Variedades",
     "url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8",
     "img": "https://i.imgur.com/mHxQyB2.png"
-  },
-  {
-    "name": "Sony Channel",
-    "type": "Variedades",
-    "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png"
   },
   {
     "name": "SOU TV",
@@ -564,15 +564,9 @@
     "img": "https://i.postimg.cc/6q74Y2BB/astral-tv.jpg"
   },
   {
-    "name": "TV Bahia",
-    "type": "Variedades",
-    "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
-    "img": "https://i.imgur.com/sJOrvHg.png"
-  },
-  {
     "name": "TV Brasil",
     "type": "Variedades",
-    "url": "http://170.83.49.66:8083/TVBRASILHD/index.m3u8",
+    "url": "http://186.219.52.187/tv_brasil/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png"
   },
   {
@@ -606,16 +600,16 @@
     "img": "https://i.imgur.com/vLpm8tN.png"
   },
   {
-    "name": "TV CAJUI WEB",
-    "type": "Variedades",
-    "url": "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8",
-    "img": "https://github.com/user-attachments/assets/e7af691d-0d31-4576-a1eb-bcf85507c891"
-  },
-  {
     "name": "TV Cancao Nova",
     "type": "Variedades",
     "url": "http://170.83.16.50/CANCAO_NOVA/index.m3u8",
     "img": "https://i.imgur.com/OaM9hkH.png"
+  },
+  {
+    "name": "TV Caravelas",
+    "type": "Variedades",
+    "url": "https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8",
+    "img": "https://i.imgur.com/naVyW1Z.png"
   },
   {
     "name": "TV Carioca Internacional",
@@ -720,6 +714,12 @@
     "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
   },
   {
+    "name": "TV Globo Sao Paulo",
+    "type": "Variedades",
+    "url": "https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8",
+    "img": "https://i.imgur.com/OoSUg78.png"
+  },
+  {
     "name": "TV Guara",
     "type": "Variedades",
     "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8",
@@ -754,12 +754,6 @@
     "type": "Variedades",
     "url": "https://stmv1.voxtvhd.com.br/tvaracati/tvaracati/playlist.m3u8",
     "img": "https://i.postimg.cc/Y9Wz4ypS/tv-litoral-leste.png"
-  },
-  {
-    "name": "TV Litoral RN",
-    "type": "Variedades",
-    "url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/TV_LITORAL_RN.jpg"
   },
   {
     "name": "TV Mais Marica",
@@ -810,12 +804,6 @@
     "img": "https://i.postimg.cc/d3x0zNSc/tvolhodagua.jpg"
   },
   {
-    "name": "TV Pantanal MS",
-    "type": "Variedades",
-    "url": "https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8",
-    "img": "https://i.imgur.com/0FOmktl.png"
-  },
-  {
     "name": "TV Passo Fundo",
     "type": "Variedades",
     "url": "https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8",
@@ -830,7 +818,7 @@
   {
     "name": "TV Ra Tim Bum",
     "type": "Variedades",
-    "url": "http://170.83.49.66:8083/TVRATIMBUMHD/index.m3u8",
+    "url": "http://186.219.52.187/ratimbum/index.m3u8",
     "img": "https://i.imgur.com/JIQwz0w.png"
   },
   {
@@ -846,22 +834,10 @@
     "img": "https://i.imgur.com/duy6waL.png"
   },
   {
-    "name": "TV Show Fortaleza",
-    "type": "Variedades",
-    "url": "https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8",
-    "img": "https://static.wixstatic.com/media/9af6b8_e963e864c8fb40d3954f5c1c8cab1b40~mv2.png"
-  },
-  {
     "name": "TV Sonata",
     "type": "Variedades",
     "url": "https://video04.logicahost.com.br/isonata/isonata/chunklist_w910221052.m3u8",
     "img": "https://i.postimg.cc/bNK96RZH/tvsonata.png"
-  },
-  {
-    "name": "TV Sul Bahia",
-    "type": "Variedades",
-    "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
-    "img": "https://i.imgur.com/qM6nMWm.png"
   },
   {
     "name": "TV São Gabriel",
@@ -888,12 +864,6 @@
     "img": "https://i.imgur.com/Z1uWe7g.png"
   },
   {
-    "name": "TV+ News",
-    "type": "Variedades",
-    "url": "https://stmv2.samcast.com.br/adao6116/adao6116/playlist.m3u8",
-    "img": "https://i.postimg.cc/t47nvJ2j/tvmais_news.jpg"
-  },
-  {
     "name": "TVBC",
     "type": "Variedades",
     "url": "https://stmv2.samcast.com.br/sandro9822/sandro9822/playlist.m3u8",
@@ -916,12 +886,6 @@
     "type": "Variedades",
     "url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8",
     "img": "https://i.imgur.com/XeqcwKe.png"
-  },
-  {
-    "name": "TVNBN",
-    "type": "Variedades",
-    "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
-    "img": "https://i.imgur.com/zoHBxn1.png"
   },
   {
     "name": "Ultra TV",
@@ -1086,12 +1050,6 @@
     "img": "https://i.imgur.com/Ff5mj0o.png"
   },
   {
-    "name": "Box Kids TV",
-    "type": "Infantil",
-    "url": "http://170.83.49.66:8083/BOXKIDSHD/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/1/18/Boxkidstv.png"
-  },
-  {
     "name": "Canal Infantil",
     "type": "Infantil",
     "url": "https://stmv1.voxtvhd.com.br/canalinfantil/canalinfantil/playlist.m3u8",
@@ -1146,6 +1104,12 @@
     "img": "https://i.imgur.com/sqUlcaY.png"
   },
   {
+    "name": "Tooncast Brasil",
+    "type": "Infantil",
+    "url": "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8",
+    "img": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058"
+  },
+  {
     "name": "TV Kids Mais",
     "type": "Infantil",
     "url": "https://Stmv1.transmissaodigital.com/tvkidmais/tvkidmais/playlist.m3u8",
@@ -1156,6 +1120,12 @@
     "type": "Animação",
     "url": "https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8",
     "img": "https://i.imgur.com/R0aflu1.png"
+  },
+  {
+    "name": "NickOnline Bob Esponja",
+    "type": "Animação",
+    "url": "https://bob.x1colegal.com/hls/stream.m3u8",
+    "img": "https://x1colegal.com/nickonlinebobesponja.png"
   },
   {
     "name": "AgroMais",
@@ -1196,7 +1166,7 @@
   {
     "name": "CNN Brasil",
     "type": "Notícias",
-    "url": "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8",
+    "url": "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png"
   },
   {
@@ -1214,7 +1184,7 @@
   {
     "name": "Jovem Pan News",
     "type": "Notícias",
-    "url": "http://170.83.49.66:8083/JOVEMPANNEWSHD/index.m3u8",
+    "url": "http://186.219.52.187/jp_news/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Jovem_Pan_logo_2018.svg/960px-Jovem_Pan_logo_2018.svg.png"
   },
   {
@@ -1282,18 +1252,6 @@
     "type": "Notícias",
     "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8",
     "img": "https://i.imgur.com/J2EAZPS.png"
-  },
-  {
-    "name": "TV Sim Cachoeiro",
-    "type": "Notícias",
-    "url": "https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8",
-    "img": "https://i.imgur.com/t5oUK3C.png"
-  },
-  {
-    "name": "TV Sim Sao Mateus",
-    "type": "Notícias",
-    "url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8",
-    "img": "https://i.imgur.com/t5oUK3C.png"
   },
   {
     "name": "TVideoNews",
@@ -1374,6 +1332,12 @@
     "img": "https://i.imgur.com/ZFN1R4B.png"
   },
   {
+    "name": "Sony Channel",
+    "type": "Entretenimento",
+    "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png"
+  },
+  {
     "name": "TV Curuca",
     "type": "Entretenimento",
     "url": "https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8",
@@ -1384,6 +1348,12 @@
     "type": "Entretenimento",
     "url": "http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8",
     "img": "https://i.imgur.com/MTuErdw.png"
+  },
+  {
+    "name": "TV Mega Brejo HD",
+    "type": "Entretenimento",
+    "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8",
+    "img": "https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg"
   },
   {
     "name": "TV Vicosa",
@@ -1488,12 +1458,6 @@
     "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
   },
   {
-    "name": "Rede Super TV",
-    "type": "Religião",
-    "url": "https://tv02.zas.media:1936/redesuper/redesuper/chunklist_w232136848.m3u8",
-    "img": "https://i.postimg.cc/KzBqPDvc/rede-supertv.jpg"
-  },
-  {
     "name": "Rede Vida",
     "type": "Religião",
     "url": "http://46.151.196.223:14244",
@@ -1568,7 +1532,7 @@
   {
     "name": "AgroCanal",
     "type": "Educação",
-    "url": "http://170.83.49.66:8083/AGROCANALHD/index.m3u8",
+    "url": "http://186.219.52.187/agro_canal/index.m3u8",
     "img": "https://i.imgur.com/5XyopHf.png"
   },
   {
@@ -1582,12 +1546,6 @@
     "type": "Educação",
     "url": "http://170.83.16.50/FUTURA/index.m3u8",
     "img": "https://i.imgur.com/LgynEBC.png"
-  },
-  {
-    "name": "Futura",
-    "type": "Educação",
-    "url": "http://170.83.49.66:8083/FUTURAHD/index.m3u8",
-    "img": "https://i.ibb.co/Pz6Nqk7w/logo-futura-vazado.png"
   },
   {
     "name": "ISTV",
@@ -1612,24 +1570,6 @@
     "type": "Esportes",
     "url": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/1080p-cc/index.m3u8",
     "img": "https://i.postimg.cc/JnTJzqd5/cazetv.jpg"
-  },
-  {
-    "name": "ESPN",
-    "type": "Esportes",
-    "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png"
-  },
-  {
-    "name": "ESPN 3",
-    "type": "Esportes",
-    "url": "http://181.78.197.59:8000/play/a081/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png"
-  },
-  {
-    "name": "ESPN 4",
-    "type": "Esportes",
-    "url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png"
   },
   {
     "name": "RS SPORTS",
@@ -1662,16 +1602,10 @@
     "img": "https://i.postimg.cc/c4zc1M6Y/rs-sport05.png"
   },
   {
-    "name": "Music Box Brazil",
+    "name": "KpopTV Play",
     "type": "Música",
-    "url": "http://170.83.49.66:8083/MUSICBOXBRASILHD/index.m3u8",
-    "img": "https://i.imgur.com/CDPCF2X.png"
-  },
-  {
-    "name": "TikTok Radio Brasil",
-    "type": "Música",
-    "url": "https://jmp2.uk/plu-63dac32bda711800088a2ba3.m3u8",
-    "img": "https://static.wikia.nocookie.net/logopedia/images/f/f4/TikTok_Radio.svg"
+    "url": "https://live.kpoptv.top/cdn/index.m3u8",
+    "img": "https://i.imgur.com/Tf0vweF.png"
   },
   {
     "name": "TV Grande Natal",
@@ -1758,6 +1692,12 @@
     "img": "https://i.postimg.cc/VNBgtmS5/tv_mana_2.jpg"
   },
   {
+    "name": "TV Maná Argentina",
+    "type": "Internacional",
+    "url": "https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8",
+    "img": "https://i.postimg.cc/7LyXbfLz/mana_argentina.jpg"
+  },
+  {
     "name": "TV Maná Brasil",
     "type": "Internacional",
     "url": "https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8",
@@ -1800,39 +1740,15 @@
     "img": "https://i.postimg.cc/BnvwkBj7/way_tv.jpg"
   },
   {
-    "name": "Hallo Doc",
-    "type": "Documentários",
-    "url": "https://eitvplay.appmembers.com.br/event162/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-    "img": "https://www.rlnetpoa.com.br/images/canais/Hallo!%20Doc.png"
-  },
-  {
-    "name": "Hallo Classic",
-    "type": "Filmes e Séries",
-    "url": "https://eitvplay.appmembers.com.br/event161/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-    "img": "https://www.rlnetpoa.com.br/images/canais/Hallo!%20Classic.png"
-  },
-  {
-    "name": "Hallo Movies",
-    "type": "Filmes e Séries",
-    "url": "https://eitvplay.appmembers.com.br/event156/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
-  },
-  {
-    "name": "Hallo Series",
-    "type": "Filmes e Séries",
-    "url": "https://eitvplay.appmembers.com.br/event164/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-    "img": "https://www.rlnetpoa.com.br/images/canais/Hallo!%20S%C3%A9ries.png"
-  },
-  {
     "name": "TV Camara",
     "type": "Legislativo",
-    "url": "http://170.83.49.66:8083/TVCAMARAHD/index.m3u8",
+    "url": "http://186.219.52.187/tv_camara/index.m3u8",
     "img": "https://i.imgur.com/Sdou1Ab.png"
   },
   {
     "name": "Canal Rural",
     "type": "Outdoor",
-    "url": "http://170.83.49.66:8083/CANALRURALHD/index.m3u8",
+    "url": "http://186.219.52.187/canal_rural/index.m3u8",
     "img": "https://i.imgur.com/w9R9IIX.png"
   },
   {
@@ -1852,12 +1768,6 @@
     "type": "Outdoor",
     "url": "https://bamus-lovenature-lg.amagi.tv/playlist.m3u8",
     "img": "https://i.imgur.com/JEDlYlh.png"
-  },
-  {
-    "name": "Travel Box Brazil",
-    "type": "Viagem",
-    "url": "http://170.83.49.66:8083/TRAVELBOXHD/index.m3u8",
-    "img": "https://i.imgur.com/3tBJERH.png"
   },
   {
     "name": "TV Parana Turismo",
