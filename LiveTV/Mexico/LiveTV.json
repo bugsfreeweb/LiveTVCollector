@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19 09:39:27",
+  "date": "2026-12-20 09:24:52",
   "channels": {
     "Uncategorized": [
       {
@@ -1828,6 +1828,13 @@
         "url": "https://estrellatv-oando.amagi.tv/playlist.m3u8"
       },
       {
+        "name": "Hola! TV Latin America (720p)",
+        "logo": "https://i.imgur.com/i0Qexxd.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
+        "url": "https://streaming.onnethn.com/HOLA_TV/playlist.m3u8"
+      },
+      {
         "name": "IERTBCS Canal 8.2 (1080p) [Not 24/7]",
         "logo": "https://i.imgur.com/R3icGuG.png",
         "group": "Entertainment",
@@ -2031,6 +2038,13 @@
         "group": "Undefined",
         "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
         "url": "https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u8"
+      },
+      {
+        "name": "Universal TV Latin America Mexico (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
+        "url": "https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8"
       }
     ],
     "Legislative": [
@@ -2063,6 +2077,50 @@
         "group": "Culture;Entertainment",
         "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
         "url": "https://video.cdmx.gob.mx/redes/stream.m3u8"
+      }
+    ],
+    "Animation;Kids": [
+      {
+        "name": "Cartoonito Latin America Mexico (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
+        "url": "https://streaming.onnethn.com/CARTOONITO/playlist.m3u8"
+      },
+      {
+        "name": "Disney Channel Latin America Mexico (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
+        "url": "http://45.166.93.156:9999/play/a0f3/index.m3u8"
+      },
+      {
+        "name": "Disney Channel Latin America North (576p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
+        "url": "http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8"
+      },
+      {
+        "name": "Disney Jr. Latin America (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
+        "url": "http://190.14.10.19:16000/play/a02d/index.m3u8"
+      },
+      {
+        "name": "Disney Jr. Latin America North HD (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
+        "url": "http://181.78.14.26:4000/play/a073/index.m3u8"
+      },
+      {
+        "name": "Tooncast (1080p)",
+        "logo": "https://i.imgur.com/3yXRbQy.png",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8"
       }
     ],
     "Movies": [
@@ -2146,43 +2204,6 @@
         "url": "http://190.93.224.42/COMEDY-CENTRAL/index.m3u8"
       }
     ],
-    "Animation;Kids": [
-      {
-        "name": "Disney Channel Latin America Mexico (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
-        "url": "http://45.166.93.156:9999/play/a0f3/index.m3u8"
-      },
-      {
-        "name": "Disney Channel Latin America North (576p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
-        "url": "http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8"
-      },
-      {
-        "name": "Disney Jr. Latin America (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
-        "url": "http://190.14.10.19:16000/play/a02d/index.m3u8"
-      },
-      {
-        "name": "Disney Jr. Latin America North HD (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
-        "url": "http://181.78.14.26:4000/play/a073/index.m3u8"
-      },
-      {
-        "name": "Tooncast (1080p)",
-        "logo": "https://i.imgur.com/3yXRbQy.png",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
-        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8"
-      }
-    ],
     "Entertainment;News": [
       {
         "name": "E! Latin America Mexico (720p)",
@@ -2263,6 +2284,29 @@
         "group": "Lifestyle",
         "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
         "url": "http://38.87.224.19:2220/play/a01p/index.m3u8"
+      },
+      {
+        "name": "TLC Latin America Mexico (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
+        "group": "Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
+        "url": "https://streaming.onnethn.com/TLC/playlist.m3u8"
+      }
+    ],
+    "Documentary": [
+      {
+        "name": "History (Mexico) (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
+        "group": "Documentary",
+        "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
+        "url": "https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8"
+      },
+      {
+        "name": "National Geographic (Mexico) (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+        "group": "Documentary",
+        "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
+        "url": "http://138.121.15.230:9002/NAT-GEO/index.m3u8"
       }
     ],
     "Education": [
@@ -2337,15 +2381,6 @@
         "group": "Culture;Education",
         "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
         "url": "https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8"
-      }
-    ],
-    "Documentary": [
-      {
-        "name": "National Geographic (Mexico) (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-        "group": "Documentary",
-        "source": "https://iptv-org.github.io/iptv/countries/mx.m3u",
-        "url": "http://138.121.15.230:9002/NAT-GEO/index.m3u8"
       }
     ],
     "Family": [
