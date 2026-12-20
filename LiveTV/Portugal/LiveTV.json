@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19 09:11:34",
+  "date": "2026-12-20 08:56:50",
   "channels": {
     "TV": [
       {
@@ -1065,6 +1065,20 @@
         "group": "TV",
         "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
         "url": "https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8"
+      },
+      {
+        "name": "BFM Grand Lille",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/BFMGrandLille.fr.png",
+        "group": "TV",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://live-cdn-bfmtvlil-euw1.bfmtv.bct.nextradiotv.com/master.m3u8"
+      },
+      {
+        "name": "BFM Grand Littoral TV",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/BFMGrandLittoral.fr.png",
+        "group": "TV",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://live-cdn-bfmtvgdl-euw1.bfmtv.bct.nextradiotv.com/master.m3u8"
       },
       {
         "name": "Das Erste",
@@ -3140,6 +3154,13 @@
     ],
     "PCNELID": [
       {
+        "name": "PCNELID S06E256 - 18/12/2026",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",
+        "group": "PCNELID",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://videos.impresa.pt/videos/hls/sicnot/2026/12/18/694dbfc2-8699-4e2b-ba9b-80b4cdc48448/video.m3u8"
+      },
+      {
         "name": "PCNELID S06E255 - 11/12/2026",
         "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",
         "group": "PCNELID",
@@ -3898,14 +3919,16 @@
         "url": "https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8"
       }
     ],
-    "Sports": [
+    "Kids": [
       {
-        "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",DAZN 1 Portugal",
-        "logo": "https://i.imgur.com/2Z2EmZF.png",
-        "group": "Sports",
+        "name": "Disney Channel (Portugal) (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+        "group": "Kids",
         "source": "https://iptv-org.github.io/iptv/countries/pt.m3u",
-        "url": "http://50.7.120.34:8080/DAZN1/index.m3u8"
-      },
+        "url": "http://151.80.18.177:86/Disney_Channel_HD/index.m3u8"
+      }
+    ],
+    "Sports": [
       {
         "name": "Eurosport 1 Portugal",
         "logo": "https://i.imgur.com/olQJgm7.png",
@@ -3968,15 +3991,6 @@
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/pt.m3u",
         "url": "http://znty.dyndns.org:5010/hls/sportv+.m3u8"
-      }
-    ],
-    "Kids": [
-      {
-        "name": "Disney Channel (Portugal) (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/pt.m3u",
-        "url": "http://151.80.18.177:86/Disney_Channel_HD/index.m3u8"
       }
     ],
     "Animation;Kids;Religious": [
