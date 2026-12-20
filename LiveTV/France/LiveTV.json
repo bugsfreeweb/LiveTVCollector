@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19 08:18:18",
+  "date": "2026-12-20 08:00:04",
   "channels": {
     "Entertainment": [
       {
@@ -31,11 +31,25 @@
         "url": "http://5.180.164.197:8080/ARTEFR/index.m3u8"
       },
       {
-        "name": "C Star (720p)",
+        "name": "C Star (1080p)",
         "logo": "https://i.imgur.com/w4kAX1V.png",
         "group": "Entertainment",
         "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
-        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8"
+      },
+      {
+        "name": "Canal+ (720p)",
+        "logo": "https://i.imgur.com/5HcyMnW.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8"
+      },
+      {
+        "name": "Discovery Channel (France)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8"
       },
       {
         "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Entertainment\",M6 HD (1080p)",
@@ -152,6 +166,13 @@
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8"
       },
       {
+        "name": "Canal+ Box Office (720p)",
+        "logo": "https://i.imgur.com/RPZFpcH.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8"
+      },
+      {
         "name": "Cine 666 by Pluto TV",
         "logo": "https://images.pluto.tv/channels/6823648580b2665220d9e69a/colorLogoPNG-1757404141.png",
         "group": "Movies",
@@ -248,6 +269,20 @@
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
         "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027"
+      },
+      {
+        "name": "Cine+ Emotion (1080p)",
+        "logo": "https://i.imgur.com/upYjPvc.jpeg",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8"
+      },
+      {
+        "name": "Cine+ Frisson (720p)",
+        "logo": "https://i.imgur.com/MwFtbnR.jpeg",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8"
       },
       {
         "name": "Emotion L (1080p)",
@@ -785,6 +820,20 @@
         "url": "https://jmp2.uk/plu-5f8ed6d569d2d4000864a976.m3u8"
       },
       {
+        "name": "Novelas TV (504p)",
+        "logo": "https://i.imgur.com/HZw19jM.png",
+        "group": "Series",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8"
+      },
+      {
+        "name": "Planete+ Crime (504p)",
+        "logo": "https://i.imgur.com/xGGBbun.png",
+        "group": "Series",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8"
+      },
+      {
         "name": "Pluto TV Brigade Criminelle",
         "logo": "https://images.pluto.tv/channels/684bf01df7d8b74b625b7dd1/colorLogoPNG_1753890939606.png",
         "group": "Series",
@@ -983,13 +1032,6 @@
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8"
       },
       {
-        "name": "TMC HD (1080p) [Geo-blocked]",
-        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
-        "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8"
-      },
-      {
         "name": "TV3V (720p)",
         "logo": "https://i.ibb.co/X2yd0zL/logo-tv3v.jpg",
         "group": "General",
@@ -1087,6 +1129,13 @@
         "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
       },
       {
+        "name": "Canal+ Foot",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8"
+      },
+      {
         "name": "Equidia (1080p)",
         "logo": "https://i.imgur.com/QPpbRcZ.png",
         "group": "Sports",
@@ -1115,13 +1164,6 @@
         "url": "https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8"
       },
       {
-        "name": "Golf + (1080p) [Geo-blocked]",
-        "logo": "https://i.imgur.com/WHnddkg.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
-        "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8"
-      },
-      {
         "name": "Kozoom TV (1080p)",
         "logo": "https://i.imgur.com/M1Ee79b.png",
         "group": "Sports",
@@ -1143,11 +1185,34 @@
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8"
       },
       {
+        "name": "RMC Sport 1 (1080p)",
+        "logo": "https://i.imgur.com/NsFTG7u.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8"
+      },
+      {
         "name": "Trace Sport Stars (1080p)",
         "logo": "https://i.imgur.com/FabFP5A.png",
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
         "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
+      }
+    ],
+    "Culture": [
+      {
+        "name": "Berbere TV (720p)",
+        "logo": "https://i.imgur.com/Uc2PAmL.png",
+        "group": "Culture",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8"
+      },
+      {
+        "name": "Museum TV French [Geo-blocked]",
+        "logo": "https://i.imgur.com/WbjURLo.png",
+        "group": "Culture",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01492-secomsasmediart-museumtv-eng-samsungit/playlist.m3u8"
       }
     ],
     "Business;News": [
@@ -1259,6 +1324,13 @@
         "group": "Kids",
         "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
         "url": "https://jmp2.uk/plu-5f8eba14a4ffb8000764e950.m3u8"
+      },
+      {
+        "name": "TiJi (France)",
+        "logo": "https://i.imgur.com/ZjsfAGb.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8"
       }
     ],
     "Religious": [
@@ -1284,62 +1356,14 @@
         "url": "https://live-kto.akamaized.net/hls/live/2033284/KTO/master.m3u8"
       }
     ],
-    "Outdoor": [
-      {
-        "name": "Chasse & Peche (540p)",
-        "logo": "https://i.imgur.com/ZIS2ZQ1.png",
-        "group": "Outdoor",
-        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
-        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8"
-      }
-    ],
-    "Comedy": [
-      {
-        "name": "Comedy Central (France) (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
-        "group": "Comedy",
-        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
-        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8"
-      },
-      {
-        "name": "Comedy Central (France) HD (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
-        "group": "Comedy",
-        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
-        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8"
-      },
-      {
-        "name": "Pluto TV Comedie",
-        "logo": "https://images.pluto.tv/channels/5f8eb91bb9b9e7000817e67f/colorLogoPNG.png",
-        "group": "Comedy",
-        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
-        "url": "https://jmp2.uk/plu-5f8eb91bb9b9e7000817e67f.m3u8"
-      }
-    ],
-    "Animation;Kids": [
-      {
-        "name": "Detective Conan France (720p)",
-        "logo": "https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
-        "url": "https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8"
-      },
-      {
-        "name": "Mr Bean Animated FR (1080p)",
-        "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
-        "url": "https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8"
-      },
-      {
-        "name": "Pluto TV Retro Toons",
-        "logo": "https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoPNG.png",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
-        "url": "https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8"
-      }
-    ],
     "Documentary": [
+      {
+        "name": "Canal+ Docs (720p)",
+        "logo": "https://i.imgur.com/WFXhE8f.png",
+        "group": "Documentary",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8"
+      },
       {
         "name": "Dossiers FBI",
         "logo": "https://i.imgur.com/8Zx6dA7.png",
@@ -1404,6 +1428,68 @@
         "url": "https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8"
       }
     ],
+    "Outdoor": [
+      {
+        "name": "Chasse & Peche (540p)",
+        "logo": "https://i.imgur.com/ZIS2ZQ1.png",
+        "group": "Outdoor",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8"
+      }
+    ],
+    "Comedy": [
+      {
+        "name": "Comedy Central (France) (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
+        "group": "Comedy",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8"
+      },
+      {
+        "name": "Comedy Central (France) HD (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
+        "group": "Comedy",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8"
+      },
+      {
+        "name": "Pluto TV Comedie",
+        "logo": "https://images.pluto.tv/channels/5f8eb91bb9b9e7000817e67f/colorLogoPNG.png",
+        "group": "Comedy",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "https://jmp2.uk/plu-5f8eb91bb9b9e7000817e67f.m3u8"
+      }
+    ],
+    "Animation;Kids": [
+      {
+        "name": "Detective Conan France (720p)",
+        "logo": "https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8"
+      },
+      {
+        "name": "Mr Bean Animated FR (1080p)",
+        "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8"
+      },
+      {
+        "name": "Pluto TV Retro Toons",
+        "logo": "https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoPNG.png",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8"
+      },
+      {
+        "name": "Teletoon+",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8"
+      }
+    ],
     "Lifestyle": [
       {
         "name": "FashionTV Paris L'Original (1080p)",
@@ -1462,6 +1548,27 @@
         "group": "Undefined",
         "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
         "url": "http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8"
+      },
+      {
+        "name": "Piwi+ (720p)",
+        "logo": "https://i.imgur.com/Ahckjj2.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8"
+      },
+      {
+        "name": "Planete+ (1080p)",
+        "logo": "https://i.imgur.com/RMbMGMg.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8"
+      },
+      {
+        "name": "Planete+ Aventure (1080p)",
+        "logo": "https://i.imgur.com/h09sbN0.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8"
       },
       {
         "name": "RFM TV (504p)",
@@ -1534,6 +1641,13 @@
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8"
       },
       {
+        "name": "TV5 Monde (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_TV5_Monde_-_2021.svg/960px-Logo_TV5_Monde_-_2021.svg.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8"
+      },
+      {
         "name": "TV78 (720p)",
         "logo": "https://i.imgur.com/stzE1Ij.png",
         "group": "Undefined",
@@ -1592,15 +1706,6 @@
         "group": "Legislative",
         "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
         "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8"
-      }
-    ],
-    "Culture": [
-      {
-        "name": "Museum TV French [Geo-blocked]",
-        "logo": "https://i.imgur.com/WbjURLo.png",
-        "group": "Culture",
-        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
-        "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01492-secomsasmediart-museumtv-eng-samsungit/playlist.m3u8"
       }
     ],
     "Relax": [
