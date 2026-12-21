@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20 09:26:43",
+  "date": "2026-12-21 09:55:26",
   "channels": {
     "news": [
       {
@@ -1659,13 +1659,6 @@
         "url": "https://muc2.iptv-playoutcenter.de/volksmusik/volksmusik-sat1/playlist.m3u8"
       },
       {
-        "name": "TV RT Rheintal",
-        "logo": "https://www.tvrt.ch/design2020/logos/logo-tvrt-head.svg",
-        "group": "regional",
-        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://rtmp-vl.fidion.de/live/tvrt.m3u8"
-      },
-      {
         "name": "MATELE",
         "logo": "https://i.imgur.com/.png",
         "group": "regional",
@@ -2879,6 +2872,15 @@
         "group": "cartoon",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://viamotionhsi.netplus.ch/live/eds/disneychannelde/browser-HLS8/disneychannelde.m3u8"
+      }
+    ],
+    "local": [
+      {
+        "name": "Moselle.tv",
+        "logo": "https://moselle.tv/wp-content/uploads/2026/01/Logo-Moselle-TV-Couleur-2026-scaled.png",
+        "group": "local",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "https://www.dailymotion.com/cdn/live/video/x9lgbik.m3u8?sec=K-H8hzRiqkeMay3GiMAWAlPII_95m7sOlZkmHDShGnZEJ4a3SvqKXLwbWerdjN0B"
       }
     ],
     "Child/music": [
