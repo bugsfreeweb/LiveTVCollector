@@ -1001,6 +1001,18 @@ Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Star_Comedy_2024
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
 
+Group: DRM test
+Name: RTP 1 (DRM)
+URL: https://streaming-live.rtp.pt/liverepeater/rtpClean1HD.smil/manifest.mpd
+Logo: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP1.pt.png
+Source: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u
+--------------------------------------------------
+Name: SIC (DRM)
+URL: https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/5e99aa024db04f4a877d37ad9512ef24/index.mpd
+Logo: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SIC.pt.png
+Source: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u
+--------------------------------------------------
+
 Group: Eixo do Mal
 Name: Eixo do Mal S06E272 - 17/12/2026
 URL: https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_tks8xsu1/v/1/ev/7/flavorId/1_,yjm5v9g1,pknc2zow,jjxzzmen,zspkc3te,ihjgxq8g,uuc5jvei,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
@@ -1033,6 +1045,18 @@ Name: TVI Reality (720p) [Not 24/7]
 URL: https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
 Logo: https://i.imgur.com/C9rxqA5.png
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
+--------------------------------------------------
+
+Group: Fallback
+Name: Euronews PT
+URL: https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
+Logo: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/EuronewsPortuguese.fr.png
+Source: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u
+--------------------------------------------------
+Name: Euronews PT
+URL: https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
+Logo: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/EuronewsPortuguese.fr.png
+Source: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u
 --------------------------------------------------
 
 Group: General
@@ -1483,11 +1507,6 @@ Group: News
 Name: CNN Portugal (720p)
 URL: https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
 Logo: https://i.imgur.com/bc6tYVZ.png
-Source: https://iptv-org.github.io/iptv/countries/pt.m3u
---------------------------------------------------
-Name: Euronews Portuguese (720p)
-URL: https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
-Logo: https://i.imgur.com/8t9mdg9.png
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
 Name: RTP Noticias (720p) [Not 24/7]
@@ -2130,7 +2149,7 @@ Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 
 Group: TV
 Name: RTP 1
-URL: https://streaming-live.rtp.pt/liverepeater/rtpClean1HD.smil/manifest.mpd
+URL: https://streaming-live.rtp.pt/liverepeater/smil:rtp1HD.smil/manifest.mpd
 Logo: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP1.pt.png
 Source: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u
 --------------------------------------------------
@@ -2140,7 +2159,7 @@ Logo: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP2.pt.png
 Source: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u
 --------------------------------------------------
 Name: SIC
-URL: https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/5e99aa024db04f4a877d37ad9512ef24/index.mpd
+URL: https://sic.live.impresa.pt/sic1080p.m3u8
 Logo: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SIC.pt.png
 Source: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u
 --------------------------------------------------
@@ -2829,11 +2848,6 @@ URL: https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 Logo: https://i.imgur.com/V562tpO.png
 Source: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u
 --------------------------------------------------
-Name: beIN Sports Xtra en Español
-URL: https://bein-esp-xumo.amagi.tv/playlist.m3u8
-Logo: https://i.imgur.com/V562tpO.png
-Source: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u
---------------------------------------------------
 Name: beIN Sports Xtra
 URL: https://d9ssxzmclhfo4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t7en7ol3kq3sp/f881b29a-280a-4416-be20-40db0fcc0f07/3.m3u8
 Logo: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/beINSPORTSXTRA.us.png
@@ -2962,6 +2976,11 @@ Source: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u
 Name: Canção Nova
 URL: https://5c643ed5107b7.streamlock.net/cancaonova/CancaoNova.stream/manifest.mpd
 Logo: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVCancaoNova.pt.png
+Source: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u
+--------------------------------------------------
+Name: beIN Sports Xtra en Español
+URL: https://bein-esp-xumo.amagi.tv/playlist.m3u8
+Logo: https://i.imgur.com/V562tpO.png
 Source: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u
 --------------------------------------------------
 

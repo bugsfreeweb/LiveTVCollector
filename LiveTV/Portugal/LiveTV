@@ -2,7 +2,7 @@
   {
     "name": "RTP 1",
     "type": "TV",
-    "url": "https://streaming-live.rtp.pt/liverepeater/rtpClean1HD.smil/manifest.mpd",
+    "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtp1HD.smil/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP1.pt.png"
   },
   {
@@ -14,7 +14,7 @@
   {
     "name": "SIC",
     "type": "TV",
-    "url": "https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/5e99aa024db04f4a877d37ad9512ef24/index.mpd",
+    "url": "https://sic.live.impresa.pt/sic1080p.m3u8",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SIC.pt.png"
   },
   {
@@ -840,12 +840,6 @@
     "img": "https://i.imgur.com/V562tpO.png"
   },
   {
-    "name": "beIN Sports Xtra en Español",
-    "type": "TV",
-    "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
-    "img": "https://i.imgur.com/V562tpO.png"
-  },
-  {
     "name": "beIN Sports Xtra",
     "type": "TV",
     "url": "https://d9ssxzmclhfo4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t7en7ol3kq3sp/f881b29a-280a-4416-be20-40db0fcc0f07/3.m3u8",
@@ -1000,6 +994,12 @@
     "type": "TV",
     "url": "https://5c643ed5107b7.streamlock.net/cancaonova/CancaoNova.stream/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVCancaoNova.pt.png"
+  },
+  {
+    "name": "beIN Sports Xtra en Español",
+    "type": "TV",
+    "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
+    "img": "https://i.imgur.com/V562tpO.png"
   },
   {
     "name": "Rádio RTP Antena 1",
@@ -3150,6 +3150,30 @@
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/O_Planeta_Vivo.png"
   },
   {
+    "name": "Euronews PT",
+    "type": "Fallback",
+    "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8",
+    "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/EuronewsPortuguese.fr.png"
+  },
+  {
+    "name": "Euronews PT",
+    "type": "Fallback",
+    "url": "https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8",
+    "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/EuronewsPortuguese.fr.png"
+  },
+  {
+    "name": "RTP 1 (DRM)",
+    "type": "DRM test",
+    "url": "https://streaming-live.rtp.pt/liverepeater/rtpClean1HD.smil/manifest.mpd",
+    "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP1.pt.png"
+  },
+  {
+    "name": "SIC (DRM)",
+    "type": "DRM test",
+    "url": "https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/5e99aa024db04f4a877d37ad9512ef24/index.mpd",
+    "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SIC.pt.png"
+  },
+  {
     "name": "ADB TV (1080p)",
     "type": "Religious",
     "url": "https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8",
@@ -3310,12 +3334,6 @@
     "type": "News",
     "url": "https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8",
     "img": "https://i.imgur.com/bc6tYVZ.png"
-  },
-  {
-    "name": "Euronews Portuguese (720p)",
-    "type": "News",
-    "url": "https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8",
-    "img": "https://i.imgur.com/8t9mdg9.png"
   },
   {
     "name": "RTP Noticias (720p) [Not 24/7]",
