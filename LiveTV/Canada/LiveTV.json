@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20 08:23:25",
+  "date": "2026-12-21 08:42:06",
   "channels": {
     "Religious": [
       {
@@ -129,6 +129,13 @@
         "group": "Entertainment",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
         "url": "https://jmp2.uk/plu-6310cbee5a8ad300070fdb7c.m3u8"
+      },
+      {
+        "name": "BET (United States) (720p)",
+        "logo": "https://i.imgur.com/copIbc9.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8"
       },
       {
         "name": "Bondi Rescue (720p)",
@@ -776,11 +783,11 @@
     ],
     "Documentary": [
       {
-        "name": "American Heroes Channel (720p)",
+        "name": "American Heroes Channel (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png",
         "group": "Documentary",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8"
       },
       {
         "name": "Autentic History (1080p)",
@@ -876,6 +883,13 @@
         "group": "Lifestyle",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
         "url": "https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8"
+      },
+      {
+        "name": "TLC (United States) (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
+        "group": "Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8"
       }
     ],
     "Sports": [
@@ -922,6 +936,13 @@
         "url": "https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-SportsTribal/121.m3u8"
       },
       {
+        "name": "NFL Network (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8"
+      },
+      {
         "name": "Pluto TV Snooker 900 (United States)",
         "logo": "https://images.pluto.tv/channels/639b4f75d3d35c0007d37b30/colorLogoPNG_1759333260607.png",
         "group": "Sports",
@@ -947,7 +968,7 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ],
     "Business": [
@@ -1409,6 +1430,13 @@
         "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8"
       },
       {
+        "name": "Stingray Alternative (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+        "group": "Music",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
         "name": "Stingray Cityscapes (1080p)",
         "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s",
         "group": "Music",
@@ -1540,13 +1568,6 @@
         "group": "Music",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
         "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8"
-      },
-      {
-        "name": "Stingray Rock Alternative (1080p)",
-        "logo": "https://i.imgur.com/mt8ulVX.png",
-        "group": "Music",
-        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8"
       },
       {
         "name": "Stingray Romance Latino (1080p)",
@@ -1788,11 +1809,11 @@
         "url": "https://jmp2.uk/plu-69a9ae4d3bd16a4ed04240d7.m3u8"
       },
       {
-        "name": "TCM (United States) (720p) [Geo-blocked]",
+        "name": "TCM (United States) (720p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
         "group": "Classic;Movies",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8"
       },
       {
         "name": "TCM (United States) West (720p) [Geo-blocked]",
