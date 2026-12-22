@@ -1158,6 +1158,18 @@
     "img": "https://cdn-i.pr.trt.com.tr/trtportal/17776814_0-0-267-174.png"
   },
   {
+    "name": "CANAL+",
+    "type": "generalist",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8",
+    "img": "https://admin.senderinfo.de/images/JZGXLW.png"
+  },
+  {
+    "name": "Berbère TV",
+    "type": "generalist",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8",
+    "img": "https://freebox.cdn.scw.iliad.fr/487_b022f6cc64.png"
+  },
+  {
     "name": "TF1 CH HD",
     "type": "generalist",
     "url": "https://viamotionhsi.netplus.ch/live/eds/tf1hd/browser-HLS8/tf1hd.m3u8",
@@ -1608,6 +1620,48 @@
     "img": "https://admin.senderinfo.de/images/hfBG4P.png"
   },
   {
+    "name": "CINE+ EMOTION",
+    "type": "movie",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8",
+    "img": "https://admin.senderinfo.de/images/94Njty.png"
+  },
+  {
+    "name": "CINE+ FRISSON",
+    "type": "movie",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8",
+    "img": "https://admin.senderinfo.de/images/yve41C.png"
+  },
+  {
+    "name": "WB TV",
+    "type": "movie",
+    "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8",
+    "img": "https://admin.senderinfo.de/images/4UMgkC.png"
+  },
+  {
+    "name": "Comedy Central",
+    "type": "movie",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8",
+    "img": "https://admin.senderinfo.de/images/bMfVs6.png"
+  },
+  {
+    "name": "OCS",
+    "type": "movie",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_ocs/index.m3u8",
+    "img": "https://admin.senderinfo.de/images/i2t0l0.png"
+  },
+  {
+    "name": "CANAL+ CINEMA(S)",
+    "type": "movie",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_cinema/index.m3u8",
+    "img": "https://admin.senderinfo.de/images/wAfIHj.png"
+  },
+  {
+    "name": "CANAL+ BOX OFFICE",
+    "type": "movie",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8",
+    "img": "https://admin.senderinfo.de/images/h6CA7H.png"
+  },
+  {
     "name": "RMC STORY HD",
     "type": "documentary",
     "url": "https://viamotionhsi.netplus.ch/live/eds/numero23/browser-HLS8/numero23.m3u8",
@@ -1692,6 +1746,12 @@
     "img": "https://admin.senderinfo.de/images/IrYehd.png"
   },
   {
+    "name": "CANAL+ DOCS",
+    "type": "documentary",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8",
+    "img": "https://admin.senderinfo.de/images/K3YboT.png"
+  },
+  {
     "name": "blue zoom F HD",
     "type": "sport",
     "url": "https://viamotionhsi.netplus.ch/live/eds/bluezoomfr/browser-HLS8/bluezoomfr.m3u8",
@@ -1718,7 +1778,7 @@
   {
     "name": "eurosport1 de",
     "type": "sport",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/eurosportde/browser-HLS8/eurosportde.m3u8",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8",
     "img": "https://picserve.netplus.ch/channels/eurosportde.png"
   },
   {
@@ -1854,10 +1914,40 @@
     "img": "https://padel-time.tv/brand/padeltime-mark.webp"
   },
   {
+    "name": "beIN Sports 1",
+    "type": "sport",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8",
+    "img": "https://i.imgur.com/Vtk2cGI.png"
+  },
+  {
+    "name": "CANAL+ FOOT",
+    "type": "sport",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8",
+    "img": "https://admin.senderinfo.de/images/UOL8uB.png"
+  },
+  {
+    "name": "RMC Sport1",
+    "type": "sport",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8",
+    "img": "https://i.imgur.com/NsFTG7u.png"
+  },
+  {
+    "name": "EUROSPORT 2 fr",
+    "type": "sport",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8",
+    "img": "https://picserve.netplus.ch/channels/eurosport2.png"
+  },
+  {
     "name": "La chaine L'EQUIPE",
     "type": "sport",
     "url": "https://viamotionhsi.netplus.ch/live/eds/lequipe21/browser-HLS8/lequipe21.m3u8",
     "img": "https://picserve.netplus.ch/channels/lequipe21.png"
+  },
+  {
+    "name": "eurosport1 D",
+    "type": "sport",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/eurosportde/browser-HLS8/eurosportde.m3u8",
+    "img": "https://picserve.netplus.ch/channels/eurosportde.png"
   },
   {
     "name": "CARTOON NETWORK HD",
@@ -2140,6 +2230,12 @@
     "type": "lifestyle",
     "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
     "img": "https://cdn-i.pr.trt.com.tr/trtportal/avaz-logo-live-cms-21241277-0-0-290-173.png"
+  },
+  {
+    "name": "Discovery",
+    "type": "lifestyle",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8",
+    "img": "https://admin.senderinfo.de/images/NmQo0K.png"
   },
   {
     "name": "mezzo HD",
@@ -2440,6 +2536,18 @@
     "type": "cartoon",
     "url": "https://viamotionhsi.netplus.ch/live/eds/disneychannelde/browser-HLS8/disneychannelde.m3u8",
     "img": "https://lumiere-a.akamaihd.net/v1/images/disneytv_logo_5979bda9.png"
+  },
+  {
+    "name": "Piwi+",
+    "type": "cartoon",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8",
+    "img": "https://admin.senderinfo.de/images/lkVfNE.png"
+  },
+  {
+    "name": "TiJi",
+    "type": "cartoon",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8",
+    "img": "https://admin.senderinfo.de/images/NWb8Ym.png"
   },
   {
     "name": "Moselle.tv",
