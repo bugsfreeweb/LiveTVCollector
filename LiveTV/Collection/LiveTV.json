@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22 11:19:42",
+  "date": "2026-12-23 10:34:16",
   "channels": {
     "news": [
       {
@@ -1901,14 +1901,14 @@
         "url": "http://92.5.166.217:3000/direct/1295685361"
       },
       {
-        "name": "CINE+ EMOTION",
+        "name": "CINÉ+ émotion",
         "logo": "https://admin.senderinfo.de/images/94Njty.png",
         "group": "movie",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8"
       },
       {
-        "name": "CINE+ FRISSON",
+        "name": "CINÉ+ frisson",
         "logo": "https://admin.senderinfo.de/images/yve41C.png",
         "group": "movie",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
@@ -1948,6 +1948,27 @@
         "group": "movie",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8"
+      },
+      {
+        "name": "CINÉ+ classic",
+        "logo": "https://admin.senderinfo.de/images/ydPg5a.png",
+        "group": "movie",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_classic/index.m3u8"
+      },
+      {
+        "name": "CINÉ+ festival",
+        "logo": "https://admin.senderinfo.de/images/Uo8VGB.png",
+        "group": "movie",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_club/index.m3u8"
+      },
+      {
+        "name": "CINÉ+ family",
+        "logo": "https://admin.senderinfo.de/images/dUttbS.png",
+        "group": "movie",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_famiz/index.m3u8"
       }
     ],
     "documentary": [
@@ -2091,7 +2112,7 @@
         "logo": "https://picserve.netplus.ch/channels/eurosportde.png",
         "group": "sport",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8"
+        "url": "https://viamotionhsi.netplus.ch/live/eds/eurosportde/browser-HLS8/eurosportde.m3u8"
       },
       {
         "name": "Rai Sport HD",
@@ -2281,13 +2302,6 @@
         "group": "sport",
         "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
         "url": "https://viamotionhsi.netplus.ch/live/eds/lequipe21/browser-HLS8/lequipe21.m3u8"
-      },
-      {
-        "name": "eurosport1 D",
-        "logo": "https://picserve.netplus.ch/channels/eurosportde.png",
-        "group": "sport",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/eurosportde/browser-HLS8/eurosportde.m3u8"
       }
     ],
     "cartoons": [
@@ -2407,7 +2421,7 @@
       },
       {
         "name": "FashionTV HD",
-        "logo": "https://admin.senderinfo.de/images/l9XFwm.png",
+        "logo": "https://pbs.twimg.com/profile_images/1068041512259334146/fHIqp5i3_400x400.jpg",
         "group": "lifestyle",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8"

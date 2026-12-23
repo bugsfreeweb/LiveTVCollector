@@ -539,9 +539,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://admin.senderinfo.de/images/hfBG4P.png" group-title="movie",13EME RUE HD
 http://92.5.166.217:3000/direct/1295685361
-#EXTINF:-1 tvg-logo="https://admin.senderinfo.de/images/94Njty.png" group-title="movie",CINE+ EMOTION
+#EXTINF:-1 tvg-logo="https://admin.senderinfo.de/images/94Njty.png" group-title="movie",CINÉ+ émotion
 http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://admin.senderinfo.de/images/yve41C.png" group-title="movie",CINE+ FRISSON
+#EXTINF:-1 tvg-logo="https://admin.senderinfo.de/images/yve41C.png" group-title="movie",CINÉ+ frisson
 http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://admin.senderinfo.de/images/4UMgkC.png" group-title="movie",WB TV
 http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
@@ -553,6 +553,12 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_ocs/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_cinema/index.m3u8
 #EXTINF:-1 tvg-logo="https://admin.senderinfo.de/images/h6CA7H.png" group-title="movie",CANAL+ BOX OFFICE
 http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
+#EXTINF:-1 tvg-logo="https://admin.senderinfo.de/images/ydPg5a.png" group-title="movie",CINÉ+ classic
+http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_classic/index.m3u8
+#EXTINF:-1 tvg-logo="https://admin.senderinfo.de/images/Uo8VGB.png" group-title="movie",CINÉ+ festival
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_club/index.m3u8
+#EXTINF:-1 tvg-logo="https://admin.senderinfo.de/images/dUttbS.png" group-title="movie",CINÉ+ family
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_famiz/index.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/numero23.png" group-title="documentary",RMC STORY HD
 https://viamotionhsi.netplus.ch/live/eds/numero23/browser-HLS8/numero23.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/rmcdecouverte.png" group-title="documentary",RMC DECOUVERTE HD
@@ -592,7 +598,7 @@ https://viamotionhsi.netplus.ch/live/eds/sport1/browser-HLS8/sport1.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/bluezoomde.png" group-title="sport",blue zoom D HD
 https://viamotionhsi.netplus.ch/live/eds/bluezoomde/browser-HLS8/bluezoomde.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/eurosportde.png" group-title="sport",eurosport1 de
-http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8
+https://viamotionhsi.netplus.ch/live/eds/eurosportde/browser-HLS8/eurosportde.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/raisport1.png" group-title="sport",Rai Sport HD
 https://viamotionhsi.netplus.ch/live/eds/raisport1/browser-HLS8/raisport1.m3u8
 #EXTINF:-1 tvg-logo="https://ivoirechannel.ci/atvapp/res/tvlogos/africa24sport_logobbg.png" group-title="sport",Africa24 Sport HD
@@ -647,8 +653,6 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/lequipe21.png" group-title="sport",La chaine L'EQUIPE
 https://viamotionhsi.netplus.ch/live/eds/lequipe21/browser-HLS8/lequipe21.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/eurosportde.png" group-title="sport",eurosport1 D
-https://viamotionhsi.netplus.ch/live/eds/eurosportde/browser-HLS8/eurosportde.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/cartoonnetwork.png" group-title="cartoons",CARTOON NETWORK HD
 https://viamotionhsi.netplus.ch/live/eds/cartoonnetwork/browser-HLS8/cartoonnetwork.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/canalj.png" group-title="cartoons",Canal J HD
@@ -681,7 +685,7 @@ https://viamotionhsi.netplus.ch/live/eds/mtvfrance/browser-HLS8/mtvfrance.m3u8
 https://viamotionhsi.netplus.ch/live/eds/comedycentral/browser-HLS8/comedycentral.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/comedycentralnick.png" group-title="lifestyle",nickelodeon D
 https://viamotionhsi.netplus.ch/live/eds/comedycentralnick/browser-HLS8/comedycentralnick.m3u8
-#EXTINF:-1 tvg-logo="https://admin.senderinfo.de/images/l9XFwm.png" group-title="lifestyle",FashionTV HD
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1068041512259334146/fHIqp5i3_400x400.jpg" group-title="lifestyle",FashionTV HD
 https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/foodnetwork.png" group-title="lifestyle",food network E HD
 https://viamotionhsi.netplus.ch/live/eds/foodnetwork/browser-HLS8/foodnetwork.m3u8
