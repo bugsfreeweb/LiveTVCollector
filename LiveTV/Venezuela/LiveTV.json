@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22 11:43:40",
+  "date": "2026-12-23 11:05:22",
   "channels": {
     "News": [
       {
@@ -404,11 +404,11 @@
         "url": "https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8"
       },
       {
-        "name": "Venezolana de Television (1080p)",
+        "name": "Venezolana de Television (480p)",
         "logo": "https://i.imgur.com/FeRTDqz.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/ve.m3u",
-        "url": "https://cdnbarinas.tvzamora.com/vtv/index.m3u8"
+        "url": "http://200.59.191.177:8000/play/a0l5/index.m3u8"
       },
       {
         "name": "Wata Vision (1080p)",
@@ -715,18 +715,18 @@
         "url": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8"
       },
       {
-        "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 3 Latin America (1080p)",
+        "name": "ESPN 3 Latin America (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/ve.m3u",
-        "url": "https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8"
+        "url": "http://38.250.174.39:8199/play/a01l/index.m3u8"
       },
       {
-        "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 4 Latin America (1080p)",
+        "name": "ESPN 4 Latin America (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/ve.m3u",
-        "url": "https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8"
+        "url": "http://38.250.174.39:8199/play/a03i/index.m3u8"
       },
       {
         "name": "ESPN 5 Latin America (1080p)",
@@ -741,13 +741,6 @@
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/ve.m3u",
         "url": "http://38.250.174.39:8199/play/a01a/index.m3u8"
-      },
-      {
-        "name": "ESPN 7 Latin America (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/ve.m3u",
-        "url": "https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8"
       },
       {
         "name": "ESPN Latin America Colombia (1080p)",
@@ -999,6 +992,29 @@
         "url": "http://181.78.79.131:8000/play/a0qm"
       }
     ],
+    "Documentary": [
+      {
+        "name": "Animal Planet Latin America HD (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
+        "group": "Documentary",
+        "source": "https://iptv-org.github.io/iptv/countries/ve.m3u",
+        "url": "http://200.50.155.180:8010/play/animal/index.m3u8"
+      },
+      {
+        "name": "Investigation Discovery Latin America (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+        "group": "Documentary",
+        "source": "https://iptv-org.github.io/iptv/countries/ve.m3u",
+        "url": "http://38.250.174.39:8199/play/a03f/index.m3u8"
+      },
+      {
+        "name": "National Geographic Latin America (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+        "group": "Documentary",
+        "source": "https://iptv-org.github.io/iptv/countries/ve.m3u",
+        "url": "http://15.204.246.24:8080/NatGeoHD/index.m3u8"
+      }
+    ],
     "Legislative": [
       {
         "name": "ANTV (Venezuela) (720p)",
@@ -1095,13 +1111,6 @@
         "url": "https://stream.conexion.com.ve:3468/hybrid/play.m3u8"
       },
       {
-        "name": "Space Alternate (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/ve.m3u",
-        "url": "https://cdnbarinas.tvzamora.com/space/index.m3u8"
-      },
-      {
         "name": "Studio Universal Latin America (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png",
         "group": "Undefined",
@@ -1166,22 +1175,6 @@
         "url": "http://38.134.250.110:8000/play/a00n/index.m3u8"
       }
     ],
-    "Documentary": [
-      {
-        "name": "Investigation Discovery Latin America (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
-        "group": "Documentary",
-        "source": "https://iptv-org.github.io/iptv/countries/ve.m3u",
-        "url": "http://38.250.174.39:8199/play/a03f/index.m3u8"
-      },
-      {
-        "name": "National Geographic Latin America (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-        "group": "Documentary",
-        "source": "https://iptv-org.github.io/iptv/countries/ve.m3u",
-        "url": "http://15.204.246.24:8080/NatGeoHD/index.m3u8"
-      }
-    ],
     "Entertainment;Music": [
       {
         "name": "Mas Network Television (720p)",
@@ -1193,11 +1186,11 @@
     ],
     "Culture;Music": [
       {
-        "name": "ShowVen TV (720p)",
+        "name": "ShowVen TV (480p)",
         "logo": "https://i.imgur.com/AJIN8Dc.png",
         "group": "Culture;Music",
         "source": "https://iptv-org.github.io/iptv/countries/ve.m3u",
-        "url": "https://cdnbarinas.tvzamora.com/showven/index.m3u8"
+        "url": "http://200.59.191.177:8000/play/a0lf/index.m3u8"
       }
     ],
     "Movies;Series": [
