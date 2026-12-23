@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22 10:24:20",
+  "date": "2026-12-23 09:33:56",
   "channels": {
     "Religious": [
       {
@@ -894,11 +894,11 @@
     ],
     "Sports": [
       {
-        "name": "Big Ten Network (720p)",
+        "name": "Big Ten Network (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png",
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "http://23.237.104.106:8080/USA_BTN/index.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8"
       },
       {
         "name": "FIFA+ United States (720p)",
@@ -934,6 +934,13 @@
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
         "url": "https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-SportsTribal/121.m3u8"
+      },
+      {
+        "name": "NBA TV Canada (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/a/a4/NBA_TV_Canada_2020.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8"
       },
       {
         "name": "NFL Network (1080p)",
@@ -1323,11 +1330,11 @@
         "url": "https://tvsen6.aynaott.com/cp24/index.m3u8"
       },
       {
-        "name": "Fox News Channel (1080p)",
+        "name": "Fox News Channel",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png",
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "https://tvsen6.aynaott.com/foxnews/index.m3u8"
+        "url": "https://p14.usnlive.com/stream/foxnews.m3u8"
       },
       {
         "name": "Hamdard TV (1080p)",
@@ -1939,11 +1946,11 @@
     ],
     "General;Public": [
       {
-        "name": "TVE Internacional America (720p)",
+        "name": "TVE Internacional America",
         "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
         "group": "General;Public",
         "source": "https://iptv-org.github.io/iptv/countries/ca.m3u",
-        "url": "https://barinaslive1.boldmss.com/TVE/TVE.isml/index.m3u8"
+        "url": "http://116.121.59.72:9981/stream/channel/75f703b52ec2465e4ed2934b98f0f77a"
       },
       {
         "name": "TVE Internacional America HD (1080p) [Geo-blocked]",
