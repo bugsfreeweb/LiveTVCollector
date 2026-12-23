@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22 10:27:51",
+  "date": "2026-12-23 09:41:16",
   "channels": {
     "TV Aberta": [
       {
@@ -670,6 +670,13 @@
         "url": "https://video04.logicahost.com.br/tvaracati/tvaracati/chunklist_w1923731983.m3u8"
       },
       {
+        "name": "TV Arapuan",
+        "logo": "https://i.imgur.com/3395A2h.png",
+        "group": "Variedades",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+      },
+      {
         "name": "TV Astral",
         "logo": "https://i.postimg.cc/6q74Y2BB/astral-tv.jpg",
         "group": "Variedades",
@@ -1278,25 +1285,11 @@
         "url": "https://stmv1.voxtvhd.com.br/canalinfantil/canalinfantil/playlist.m3u8"
       },
       {
-        "name": "DumDum",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg",
-        "group": "Infantil",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "http://186.219.52.187/zoomoo/index.m3u8"
-      },
-      {
         "name": "Fox Kids",
         "logo": "https://i.postimg.cc/WbMWR38h/fox-kids-network.jpg",
         "group": "Infantil",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8?hls_ctx=h517o66o"
-      },
-      {
-        "name": "Hallo Anime",
-        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
-        "group": "Infantil",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://eitvplay.appmembers.com.br/event120/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ"
       },
       {
         "name": "Ministério Infantil TV",
@@ -1385,6 +1378,13 @@
         "group": "Notícias",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "http://170.83.16.50/BAND_NEWS/index.m3u8"
+      },
+      {
+        "name": "BM&C News",
+        "logo": "https://i.imgur.com/pOUY2Uz.png",
+        "group": "Notícias",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8"
       },
       {
         "name": "Canal 38",
@@ -1822,13 +1822,6 @@
         "url": "https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8"
       },
       {
-        "name": "TV Padre Cicero",
-        "logo": "https://i.imgur.com/Y7b29VG.png",
-        "group": "Religião",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8"
-      },
-      {
         "name": "TV Pai Eterno",
         "logo": "https://i.imgur.com/iuoXchN.png",
         "group": "Religião",
@@ -1936,6 +1929,13 @@
         "group": "Esportes",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://video07.logicahost.com.br/rssports05/rssports05/playlist.m3u8"
+      },
+      {
+        "name": "Xsports",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Xsports_logo.png",
+        "group": "Esportes",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "http://186.219.52.187/zoomoo/index.m3u8"
       }
     ],
     "Música": [
@@ -2140,15 +2140,6 @@
         "group": "Outdoor",
         "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
         "url": "https://bamus-lovenature-lg.amagi.tv/playlist.m3u8"
-      }
-    ],
-    "Shop": [
-      {
-        "name": "1001 Noites",
-        "logo": "https://i.imgur.com/dWA9y2J.png",
-        "group": "Shop",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8"
       }
     ],
     "Viagem": [
