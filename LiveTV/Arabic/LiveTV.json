@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24 10:52:21",
+  "date": "2026-12-25 10:35:07",
   "channels": {
     "General": [
       {
@@ -99,6 +99,20 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "http://185.9.2.18/chid_391/mono.m3u8"
+      },
+      {
+        "name": "Al Kahera Wal Nas 2 (576p)",
+        "logo": "https://i.imgur.com/5GVcS8t.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8"
+      },
+      {
+        "name": "Al Kahera Wal Nas (576p)",
+        "logo": "https://i.ibb.co/SD0YYqYW/alkahera-welnas.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8"
       },
       {
         "name": "Al Maghribia (1080p)",
@@ -204,6 +218,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8"
+      },
+      {
+        "name": "Bahia TV (1080p)",
+        "logo": "https://i.imgur.com/RvfNxIw.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8"
       },
       {
         "name": "Bahrain International (1080p)",
@@ -577,13 +598,6 @@
         "url": "https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8"
       },
       {
-        "name": "Roya TV (Jordan) (1080p)",
-        "logo": "https://i.imgur.com/WX80rty.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8"
-      },
-      {
         "name": "SBC (1080p)",
         "logo": "https://i.imgur.com/9JSQglj.png",
         "group": "General",
@@ -645,6 +659,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8"
+      },
+      {
+        "name": "TeN (576p)",
+        "logo": "https://i.imgur.com/gMnn6PD.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8"
       },
       {
         "name": "Tunisna TV (576p)",
@@ -3013,6 +3034,22 @@
         "url": "https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8"
       }
     ],
+    "General;News": [
+      {
+        "name": "Arirang TV (1080p)",
+        "logo": "https://i.imgur.com/Asu5pE9.png",
+        "group": "General;News",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
+      },
+      {
+        "name": "Seraj TV (1080i)",
+        "logo": "https://i.imgur.com/1d25a9Q.png",
+        "group": "General;News",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8"
+      }
+    ],
     "Documentary;Education": [
       {
         "name": "Asharq Discovery (1080p)",
@@ -3339,15 +3376,6 @@
         "group": "Classic",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "https://m3u8-byte.alwaysdata.net/live/3.m3u8"
-      }
-    ],
-    "General;News": [
-      {
-        "name": "Seraj TV (1080i)",
-        "logo": "https://i.imgur.com/1d25a9Q.png",
-        "group": "General;News",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8"
       }
     ],
     "Culture;Entertainment;News": [
