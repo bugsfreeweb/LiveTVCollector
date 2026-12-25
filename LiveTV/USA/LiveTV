@@ -888,6 +888,12 @@
     "img": "https://i.imgur.com/fU0ZhKD.png"
   },
   {
+    "name": "GOD TV USA (720p)",
+    "type": "Religious",
+    "url": "https://ott.god.tv/live/us/master.m3u8",
+    "img": "https://i.imgur.com/hW4g2oe.png"
+  },
+  {
     "name": "God's Learning Channel KPCB-DT (480p)",
     "type": "Religious",
     "url": "https://2-fss-1.streamhoster.com/pl_122/200562-1176456-1/playlist.m3u8",
@@ -1932,6 +1938,12 @@
     "img": "https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png"
   },
   {
+    "name": "beIN Sports USA (1080p)",
+    "type": "Sports",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png"
+  },
+  {
     "name": "beIN SPORTS XTRA (1080p)",
     "type": "Sports",
     "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
@@ -1978,6 +1990,12 @@
     "type": "Sports",
     "url": "https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8",
     "img": "https://i.imgur.com/q8BENJg.png"
+  },
+  {
+    "name": "CBS Sports Network USA HD (1080p)",
+    "type": "Sports",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8",
+    "img": "https://i.imgur.com/A8CnA8g.png"
   },
   {
     "name": "DraftKings Network (1080p)",
@@ -2100,9 +2118,9 @@
     "img": "https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png"
   },
   {
-    "name": "Golf Channel (United States) (576p)",
+    "name": "Golf Channel (United States) (1080p)",
     "type": "Sports",
-    "url": "https://tvsen6.aynaott.com/golfchannel/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/golf_channel/index.m3u8",
     "img": "https://i.imgur.com/Lgux6Ik.png"
   },
   {
@@ -2130,6 +2148,12 @@
     "img": "https://i.imgur.com/ym3su2J.png"
   },
   {
+    "name": "MLB Network (1080p)",
+    "type": "Sports",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8",
+    "img": "https://i.imgur.com/sA5V39D.png"
+  },
+  {
     "name": "MMA TV (576p)",
     "type": "Sports",
     "url": "http://31.148.48.15/M1_Global/index.m3u8",
@@ -2140,6 +2164,18 @@
     "type": "Sports",
     "url": "http://23.237.104.106:8080/USA_NBA/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png"
+  },
+  {
+    "name": "NBC Sports Boston (1080p)",
+    "type": "Sports",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/NBC_Sports_Boston.png/960px-NBC_Sports_Boston.png"
+  },
+  {
+    "name": "NBC Sports California Plus (1080p) [Not 24/7]",
+    "type": "Sports",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
   },
   {
     "name": "NBC Sports NOW (1080p)",
@@ -2166,9 +2202,15 @@
     "img": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png"
   },
   {
+    "name": "NFL RedZone (1080p) [Not 24/7]",
+    "type": "Sports",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8",
+    "img": "https://i.imgur.com/5lPqQj5.png"
+  },
+  {
     "name": "NHL Network (1080p)",
     "type": "Sports",
-    "url": "https://nhl-firetv.amagi.tv/playlist.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8",
     "img": "https://i.imgur.com/UNZ8bef.png"
   },
   {
@@ -2362,6 +2404,12 @@
     "type": "Sports",
     "url": "https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8",
     "img": "https://i.imgur.com/98kLMjj.png"
+  },
+  {
+    "name": "WWE Network (1080p)",
+    "type": "Sports",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/WWE_Network_logo.svg/500px-WWE_Network_logo.svg.png"
   },
   {
     "name": "XFC TV (720p)",
@@ -2730,9 +2778,9 @@
     "img": "https://i.imgur.com/1JnyzHv.png"
   },
   {
-    "name": "Local Now (720p) [Geo-blocked]",
+    "name": "Local Now",
     "type": "News",
-    "url": "https://localnow-vizio.amagi.tv/playlist.m3u8",
+    "url": "https://3d09ae6be3ae489c9c7886da2331f0a5.mediatailor.us-east-1.amazonaws.com/v1/manifest/385c85a93929f94966d0fb186fc33b431e6f1eb9/DIST_LocalNow_SelectTV/4a923a6e-b992-41f0-9dd0-aa780f95d0c3/0.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/LocalNow_logo_2020.png/500px-LocalNow_logo_2020.png"
   },
   {
@@ -3678,6 +3726,12 @@
     "img": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b0/60_Days_In_Title_Image.jpg/250px-60_Days_In_Title_Image.jpg"
   },
   {
+    "name": "A&E (1080p)",
+    "type": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/a_and_e/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png"
+  },
+  {
     "name": "Absolute Reality by WE TV (1080p)",
     "type": "Entertainment",
     "url": "https://amc-absolutereality-1-us.plex.wurl.tv/playlist.m3u8",
@@ -3966,9 +4020,9 @@
     "img": "https://i.imgur.com/Uuc5h1s.png"
   },
   {
-    "name": "Game Show Network (720p) [Not 24/7]",
+    "name": "Game Show Network (1080p)",
     "type": "Entertainment",
-    "url": "https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/game_show_network/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Game_Show_Network_2018.svg/960px-Game_Show_Network_2018.svg.png"
   },
   {
@@ -4080,6 +4134,12 @@
     "img": "https://i.imgur.com/Vr9LLc5.png"
   },
   {
+    "name": "Lifetime (1080p)",
+    "type": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/lifetime/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png"
+  },
+  {
     "name": "Live Music",
     "type": "Entertainment",
     "url": "https://jmp2.uk/plu-5873fc21cad696fb37aa9054.m3u8",
@@ -4108,6 +4168,12 @@
     "type": "Entertainment",
     "url": "https://d9069ugodwkju.cloudfront.net/Merit_Street.m3u8",
     "img": "https://static.wikia.nocookie.net/logopedia/images/1/1d/Merit_Street_Media_2024_1.svg/revision/latest/scale-to-width-down/512"
+  },
+  {
+    "name": "MeTV",
+    "type": "Entertainment",
+    "url": "https://sr-live-weigel1.akamaized.net/out/v1/ec1a82ca1e6b438daf35445bfbec9ad8/index_5.m3u8",
+    "img": "https://play-lh.googleusercontent.com/PO0C2_-FdOtMVn1rw_Q0_iystfcf6Ab8h1Q37P8fEgSLuAkQJBCI9kax_FIkUgXppgs4"
   },
   {
     "name": "Midnight Pulp (1080p)",
@@ -6132,181 +6198,181 @@
     "img": "https://i.imgur.com/nRiApdI.png"
   },
   {
-    "name": "Fox (1080p)",
+    "name": "Fox (United States) (1080p)",
     "type": "General",
     "url": "http://23.237.104.27:8080/USA_FOX/index.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox KBSI (720p) [Not 24/7]",
+    "name": "Fox (United States) KBSI (720p) [Not 24/7]",
     "type": "General",
     "url": "https://live.field59.com/kbsi/kbsi1/playlist.m3u8",
     "img": "https://static.wikia.nocookie.net/tvstations/images/8/8e/KBSIO6.png"
   },
   {
-    "name": "Fox KCPQ (1080p)",
+    "name": "Fox (United States) KCPQ (1080p)",
     "type": "General",
     "url": "https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox KDFW (1080p)",
+    "name": "Fox (United States) KDFW (1080p)",
     "type": "General",
     "url": "https://amg00488-foxdigital-fox4dallaskdfw-vizious-g5zvc.amagi.tv/playlist/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox KMSP-TV (1080p) [Geo-blocked]",
+    "name": "Fox (United States) KMSP-TV (1080p) [Geo-blocked]",
     "type": "General",
     "url": "https://amg00488-foxdigital-amg00488c8-vizio-us-904.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox9minneapoliskmsp-vizious/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox KRIV (1080p)",
+    "name": "Fox (United States) KRIV (1080p)",
     "type": "General",
     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-kriv-lgus/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox KSAZ-TV (1080p)",
+    "name": "Fox (United States) KSAZ-TV (1080p)",
     "type": "General",
     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox KSTU (1080p)",
+    "name": "Fox (United States) KSTU (1080p)",
     "type": "General",
     "url": "https://amg01438-amg01438c10-vizio-us-10896.playouts.now.amagi.tv/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox KTBC (1080p)",
+    "name": "Fox (United States) KTBC (1080p)",
     "type": "General",
     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ktbc-lgus/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox KTTV (1080p)",
+    "name": "Fox (United States) KTTV (1080p)",
     "type": "General",
     "url": "https://amg00488-foxdigital-fox11losangeleskttv-vizious-a7b8z.amagi.tv/playlist/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox KVVU-TV (1080p) [Geo-blocked]",
+    "name": "Fox (United States) KVVU-TV (1080p) [Geo-blocked]",
     "type": "General",
     "url": "https://amg00312-amg00312c57-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c57-amgplt0022/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox WAGA-TV (1080p)",
+    "name": "Fox (United States) WAGA-TV (1080p)",
     "type": "General",
     "url": "https://amg00488-foxdigital-fox5atlantawaga-vizious-3m41r.amagi.tv/playlist/amg00488-foxdigital-fox5atlantawaga-vizious/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox WALA-TV (1080p) [Geo-blocked]",
+    "name": "Fox (United States) WALA-TV (1080p) [Geo-blocked]",
     "type": "General",
     "url": "https://amg00312-amg00312c36-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c36-amgplt0022/playlist.m3u8",
     "img": "https://i.ibb.co/xtfQ8tG5/fox10news.png"
   },
   {
-    "name": "Fox WBRC (1080p) [Geo-blocked]",
+    "name": "Fox (United States) WBRC (1080p) [Geo-blocked]",
     "type": "General",
     "url": "https://amg00312-amg00312c32-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c32-amgplt0022/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox WDRB (1080p)",
+    "name": "Fox (United States) WDRB (1080p)",
     "type": "General",
     "url": "https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c33-amgplt0022/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox West (720p)",
+    "name": "Fox (United States) West (720p)",
     "type": "General",
     "url": "http://stream.cammonitorplus.net/1799/index.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox WFTX-TV (720p)",
+    "name": "Fox (United States) WFTX-TV (720p)",
     "type": "General",
     "url": "https://content.uplynk.com/channel/8975f81e6efd4e609873c3e8e25c7756.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox WFXT (1080p) [Geo-blocked]",
+    "name": "Fox (United States) WFXT (1080p) [Geo-blocked]",
     "type": "General",
     "url": "https://pubads.g.doubleclick.net/ssai/event/1kItNgwtQUe54NjjBiiTGg/master.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox WHBQ-TV (1080p)",
+    "name": "Fox (United States) WHBQ-TV (1080p)",
     "type": "General",
     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-whbqbreaking-ono/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox WHNS (1080p) [Geo-blocked]",
+    "name": "Fox (United States) WHNS (1080p) [Geo-blocked]",
     "type": "General",
     "url": "https://amg00312-amg00312c31-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c31-amgplt0022/playlist.m3u8",
     "img": "https://i.imgur.com/Fa7mQav.png"
   },
   {
-    "name": "Fox WITI (1080p)",
+    "name": "Fox (United States) WITI (1080p)",
     "type": "General",
     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-witi-lgus/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox WJBK (1080p)",
+    "name": "Fox (United States) WJBK (1080p)",
     "type": "General",
     "url": "https://amg00488-foxdigital-fox2detroitwjbk-vizious-v1gln.amagi.tv/playlist/amg00488-foxdigital-fox2detroitwjbk-vizious/playlist.m3u8",
     "img": "https://i.imgur.com/EL9Bwtf.png"
   },
   {
-    "name": "Fox WNYW (1080p)",
+    "name": "Fox (United States) WNYW (1080p)",
     "type": "General",
     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wnyw-lgus/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox WTTG (1080p)",
+    "name": "Fox (United States) WTTG (1080p)",
     "type": "General",
     "url": "https://amg00488-foxdigital-fox5dcwttg-vizious-c0eh0.amagi.tv/playlist/amg00488-foxdigital-fox5dcwttg-vizious/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox WTVT (1080p)",
+    "name": "Fox (United States) WTVT (1080p)",
     "type": "General",
     "url": "https://amg00488-foxdigital-fox13tampabaywtvt-vizious-xr5q9.amagi.tv/playlist/amg00488-foxdigital-fox13tampabaywtvt-vizious/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox WTXF-TV (1080p)",
+    "name": "Fox (United States) WTXF-TV (1080p)",
     "type": "General",
     "url": "https://amg00488-foxdigital-fox29philadelphiawtx-vizious-x0v1b.amagi.tv/playlist/amg00488-foxdigital-fox29philadelphiawtx-vizious/playlist.m3u8",
     "img": "https://i.imgur.com/fRjmk5r.png"
   },
   {
-    "name": "Fox WVUE-DT (1080p) [Geo-blocked]",
+    "name": "Fox (United States) WVUE-DT (1080p) [Geo-blocked]",
     "type": "General",
     "url": "https://amg00312-amg00312c34-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c34-amgplt0022/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox WXIX-TV (1080p) [Geo-blocked]",
+    "name": "Fox (United States) WXIX-TV (1080p) [Geo-blocked]",
     "type": "General",
     "url": "https://amg00312-amg00312c56-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c56-amgplt0022/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox WXMI (1080p)",
+    "name": "Fox (United States) WXMI (1080p)",
     "type": "General",
     "url": "https://amg01438-amg01438c37-vizio-us-10912.playouts.now.amagi.tv/playlist.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
-    "name": "Fox WXXV-TV (720p)",
+    "name": "Fox (United States) WXXV-TV (720p)",
     "type": "General",
     "url": "https://townnews.g-mana.live/media/c8c354e0-672f-4368-a17d-a862ee98af4a/main.m3u8",
     "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
@@ -6942,9 +7008,9 @@
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png"
   },
   {
-    "name": "truTV (720p) [Geo-blocked]",
+    "name": "truTV (1080p)",
     "type": "General",
-    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/tru_tv_hd/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/TruTV_2014.svg/960px-TruTV_2014.svg.png"
   },
   {
@@ -7005,6 +7071,12 @@
     "name": "UniMas Mountain (1080p)",
     "type": "General",
     "url": "http://168.228.44.241:9997/play/a09e/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png"
+  },
+  {
+    "name": "UniMas West (1080p) [Geo-blocked]",
+    "type": "General",
+    "url": "https://unidfp-nlds158.global.ssl.fastly.net/nlds/univisionnow/unimas_west2/as/live/unimas_west2_hd_pc.m3u8?t1=null",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png"
   },
   {
@@ -8208,7 +8280,7 @@
     "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
   },
   {
-    "name": "Freeform (480p)",
+    "name": "Freeform West (480p)",
     "type": "Family",
     "url": "http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8",
     "img": "https://i.ibb.co/qYtLJt8Q/IMG-2280.png"
@@ -8754,6 +8826,12 @@
     "img": "https://i.imgur.com/et6giFo.png"
   },
   {
+    "name": "Travel Channel (United States) (1080p)",
+    "type": "Travel",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/travel_channel/index.m3u8",
+    "img": "https://i.imgur.com/RmHGeP1.png"
+  },
+  {
     "name": "TVS Travel Network (720p) [Not 24/7]",
     "type": "Travel",
     "url": "https://rpn.bozztv.com/gusa/gusa-tvstravel/index.m3u8",
@@ -8976,7 +9054,7 @@
     "img": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp"
   },
   {
-    "name": "Bravo (720p)",
+    "name": "Bravo (United States) (720p)",
     "type": "Entertainment;Lifestyle",
     "url": "http://41.205.93.154/BRAVO/index.m3u8",
     "img": "https://i.imgur.com/JmTIRLF.png"
@@ -9192,12 +9270,6 @@
     "img": "https://i.imgur.com/3iWzQqw.png"
   },
   {
-    "name": "Pleasant Programming (1080p)",
-    "type": "Music;Relax",
-    "url": "https://hls.botflix.tv/pleasant-programming/index.m3u8",
-    "img": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp"
-  },
-  {
     "name": "Pluto TV Adventure",
     "type": "Entertainment;Outdoor;Series",
     "url": "https://jmp2.uk/plu-69d7ebb726eeec84158e28cb.m3u8",
@@ -9288,9 +9360,9 @@
     "img": "https://i.imgur.com/avBL8pQ.png"
   },
   {
-    "name": "USA Network (720p)",
+    "name": "USA Network (1080p)",
     "type": "Comedy;Movies;Series;Sports",
-    "url": "http://200.32.231.178/USA_NETWORK/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png"
   }
 ]
