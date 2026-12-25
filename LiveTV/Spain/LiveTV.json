@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24 09:42:31",
+  "date": "2026-12-25 09:25:41",
   "channels": {
     "General": [
       {
@@ -26573,6 +26573,13 @@
         "url": "https://jmp2.uk/plu-61922be835f3910007fc58f6.m3u8"
       },
       {
+        "name": "Energy (Spain) (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Energy.svg/960px-Energy.svg.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/energy/index.m3u8"
+      },
+      {
         "name": "ETB2 On (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Logo_ETB2_On_2026.svg",
         "group": "Entertainment",
@@ -26587,11 +26594,11 @@
         "url": "https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8"
       },
       {
-        "name": "Historia HD (1080p)",
+        "name": "Historia HD (576p)",
         "logo": "https://i.imgur.com/VUy8xIG.png",
         "group": "Entertainment",
         "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-        "url": "https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8"
       },
       {
         "name": "La Sexta (1080p)",
@@ -32907,6 +32914,13 @@
         "url": "https://amg01553-blueantmediaasi-zoomoonz-samsungnz-rdufn.amagi.tv/playlist/amg01553-blueantmediaasi-zoomoonz-samsungnz/playlist.m3u8"
       },
       {
+        "name": "BabyTV Spain (1080p)",
+        "logo": "https://i.imgur.com/4BDJ5FT.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/baby_tv/index.m3u8"
+      },
+      {
         "name": "Bob Esponja (720p)",
         "logo": "https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/colorLogoPNG.png",
         "group": "Kids",
@@ -34974,6 +34988,13 @@
         "group": "Series",
         "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
         "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8"
+      },
+      {
+        "name": "VinTV",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Logo_de_VinTV.png/960px-Logo_de_VinTV.png",
+        "group": "Series",
+        "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/enfamilia/index.m3u8"
       }
     ],
     "Entertainment;Family;General": [
@@ -50279,11 +50300,11 @@
         "url": "https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8"
       },
       {
-        "name": "AMC Europe Spain (720p)",
+        "name": "AMC Europe Spain (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8"
       },
       {
         "name": "Atrescine (1080i)",
@@ -50384,11 +50405,25 @@
         "url": "https://jmp2.uk/plu-676e7b4a4bd636000819c6a7.m3u8"
       },
       {
+        "name": "Somos",
+        "logo": "https://i.imgur.com/xAyOKCB.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8"
+      },
+      {
         "name": "TCM (Spain) (1080p)",
         "logo": "https://i.imgur.com/juCNJxd.png",
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
         "url": "http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8"
+      },
+      {
+        "name": "XTRM (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/XTRM_Espa%C3%B1a.png/960px-XTRM_Espa%C3%B1a.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8"
       }
     ],
     "Outdoor": [
@@ -64767,7 +64802,23 @@
         "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8"
       }
     ],
+    "Lifestyle;Travel": [
+      {
+        "name": "AMC Living",
+        "logo": "https://i.ibb.co/VRP6BnZ/AMC-Living.png",
+        "group": "Lifestyle;Travel",
+        "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8"
+      }
+    ],
     "Undefined": [
+      {
+        "name": "Be Mad (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/BeMad_2022_Logo.svg/960px-BeMad_2022_Logo.svg.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/be_mad_hd/index.m3u8"
+      },
       {
         "name": "Calle 13 Universal (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Calle13_logo.svg",
@@ -64816,6 +64867,13 @@
         "group": "Undefined",
         "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
         "url": "https://streaming.proceso.info:8888/vision6-web/stream.m3u8"
+      },
+      {
+        "name": "Warner TV (Spain)",
+        "logo": "https://i.imgur.com/QtGQR0c.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/warner_tv/index.m3u8"
       }
     ],
     "Kids;Public": [
