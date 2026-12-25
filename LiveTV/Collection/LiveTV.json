@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24 10:41:49",
+  "date": "2026-12-25 10:26:19",
   "channels": {
     "news": [
       {
@@ -964,6 +964,13 @@
         "url": "https://viamotionhsi.netplus.ch/live/eds/bbc4cbeebies/browser-HLS8/bbc4cbeebies.m3u8"
       },
       {
+        "name": "itv1 HD",
+        "logo": "https://picserve.netplus.ch/channels/itv.png",
+        "group": "generalist",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8"
+      },
+      {
         "name": "itv2 HD",
         "logo": "https://picserve.netplus.ch/channels/itv2.png",
         "group": "generalist",
@@ -1440,13 +1447,6 @@
         "url": "https://viamotionhsi.netplus.ch/live/eds/artehd/browser-HLS8/artehd.m3u8"
       },
       {
-        "name": "itv1 HD",
-        "logo": "https://picserve.netplus.ch/channels/itv.png",
-        "group": "generalist",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8"
-      },
-      {
         "name": "channel4 HD",
         "logo": "https://picserve.netplus.ch/channels/channel4.png",
         "group": "generalist",
@@ -1775,11 +1775,11 @@
         "url": "https://viamotionhsi.netplus.ch/live/eds/la7d/browser-HLS8/la7d.m3u8"
       },
       {
-        "name": "FILM4",
+        "name": "FILM4 HD",
         "logo": "https://picserve.netplus.ch/channels/film4.png",
         "group": "movie",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/film4/browser-HLS8/film4.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/film_4/index.m3u8"
       },
       {
         "name": "star ES HD",
@@ -1976,6 +1976,13 @@
         "group": "movie",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_famiz/index.m3u8"
+      },
+      {
+        "name": "FILM4",
+        "logo": "https://picserve.netplus.ch/channels/film4.png",
+        "group": "movie",
+        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/film4/browser-HLS8/film4.m3u8"
       }
     ],
     "documentary": [
@@ -2302,6 +2309,13 @@
         "group": "sport",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8"
+      },
+      {
+        "name": "EUROSPORT1",
+        "logo": "https://picserve.netplus.ch/channels/eurosportde.png",
+        "group": "sport",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8"
       },
       {
         "name": "La chaine L'EQUIPE",
@@ -2645,7 +2659,7 @@
       },
       {
         "name": "Discovery",
-        "logo": "https://admin.senderinfo.de/images/NmQo0K.png",
+        "logo": "https://pbs.twimg.com/profile_images/2003133137920913408/1BoRwySS_400x400.jpg",
         "group": "lifestyle",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8"
@@ -3028,6 +3042,43 @@
         "group": "local",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://www.dailymotion.com/cdn/live/video/x9lgbik.m3u8?sec=K-H8hzRiqkeMay3GiMAWAlPII_95m7sOlZkmHDShGnZEJ4a3SvqKXLwbWerdjN0B"
+      }
+    ],
+    "Uncategorized": [
+      {
+        "name": "U&Dave",
+        "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/U%26Dave_%282024%29.svg/250px-U%26Dave_%282024%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/dave/index.m3u8"
+      },
+      {
+        "name": "U&DRAMA",
+        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/drama/index.m3u8"
+      },
+      {
+        "name": "U&GOLD",
+        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/gold/index.m3u8"
+      },
+      {
+        "name": "U&TV",
+        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/utv/index.m3u8"
+      },
+      {
+        "name": "U&YESTERDAY",
+        "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/U%26Yesterday_%282024%29.svg/250px-U%26Yesterday_%282024%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/yesterday/index.m3u8"
       }
     ],
     "Child/music": [

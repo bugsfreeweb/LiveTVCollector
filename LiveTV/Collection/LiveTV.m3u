@@ -273,6 +273,8 @@ https://viamotionhsi.netplus.ch/live/eds/bbc2/browser-HLS8/bbc2.m3u8
 https://viamotionhsi.netplus.ch/live/eds/bbc3cbbc/browser-HLS8/bbc3cbbc.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/bbc4cbeebies.png" group-title="generalist",BBC FOUR CBeebies HD
 https://viamotionhsi.netplus.ch/live/eds/bbc4cbeebies/browser-HLS8/bbc4cbeebies.m3u8
+#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/itv.png" group-title="generalist",itv1 HD
+http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/itv2.png" group-title="generalist",itv2 HD
 https://viamotionhsi.netplus.ch/live/eds/itv2/browser-HLS8/itv2.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/itv3.png" group-title="generalist",itv3 HD
@@ -409,8 +411,6 @@ https://viamotionhsi.netplus.ch/live/eds/t18/browser-HLS8/t18.m3u8
 https://viamotionhsi.netplus.ch/live/eds/d17/browser-HLS8/d17.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/artehd.png" group-title="generalist",arte F HD
 https://viamotionhsi.netplus.ch/live/eds/artehd/browser-HLS8/artehd.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/itv.png" group-title="generalist",itv1 HD
-http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/channel4.png" group-title="generalist",channel4 HD
 https://viamotionhsi.netplus.ch/live/eds/channel4/browser-HLS8/channel4.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/canal9.png" group-title="regional",Canal9 HD
@@ -503,8 +503,8 @@ https://viamotionhsi.netplus.ch/live/eds/tcm/browser-HLS8/tcm.m3u8
 https://viamotionhsi.netplus.ch/live/eds/anixe/browser-HLS8/anixe.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/la7d.png" group-title="movie",LA7 CINEMA HD 720p
 https://viamotionhsi.netplus.ch/live/eds/la7d/browser-HLS8/la7d.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/film4.png" group-title="movie",FILM4
-https://viamotionhsi.netplus.ch/live/eds/film4/browser-HLS8/film4.m3u8
+#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/film4.png" group-title="movie",FILM4 HD
+http://edge01.cdn.omxx.net/live/en/uk/unit/film_4/index.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/starhd.png" group-title="movie",star ES HD
 https://viamotionhsi.netplus.ch/live/eds/starhd/browser-HLS8/starhd.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/fast_frequencenovelas.png" group-title="movie",Frequence Novelas F HD
@@ -561,6 +561,8 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_classic/index.m3u8
 http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_club/index.m3u8
 #EXTINF:-1 tvg-logo="https://admin.senderinfo.de/images/dUttbS.png" group-title="movie",CINÉ+ family
 http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_famiz/index.m3u8
+#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/film4.png" group-title="movie",FILM4
+https://viamotionhsi.netplus.ch/live/eds/film4/browser-HLS8/film4.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/numero23.png" group-title="documentary",RMC STORY HD
 https://viamotionhsi.netplus.ch/live/eds/numero23/browser-HLS8/numero23.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/rmcdecouverte.png" group-title="documentary",RMC DECOUVERTE HD
@@ -653,6 +655,8 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/eurosport2.png" group-title="sport",EUROSPORT 2 fr
 http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8
+#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/eurosportde.png" group-title="sport",EUROSPORT1
+http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/lequipe21.png" group-title="sport",La chaine L'EQUIPE
 https://viamotionhsi.netplus.ch/live/eds/lequipe21/browser-HLS8/lequipe21.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/cartoonnetwork.png" group-title="cartoons",CARTOON NETWORK HD
@@ -749,7 +753,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/avaz-logo-live-cms-21241277-0-0-290-173.png" group-title="lifestyle",TRT AVAZ
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="https://admin.senderinfo.de/images/NmQo0K.png" group-title="lifestyle",Discovery
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2003133137920913408/1BoRwySS_400x400.jpg" group-title="lifestyle",Discovery
 http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/mezzo.png" group-title="music",mezzo HD
 https://viamotionhsi.netplus.ch/live/eds/mezzo/browser-HLS8/mezzo.m3u8
@@ -857,6 +861,16 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
 #EXTINF:-1 tvg-logo="https://moselle.tv/wp-content/uploads/2026/01/Logo-Moselle-TV-Couleur-2026-scaled.png" group-title="local",Moselle.tv
 https://www.dailymotion.com/cdn/live/video/x9lgbik.m3u8?sec=K-H8hzRiqkeMay3GiMAWAlPII_95m7sOlZkmHDShGnZEJ4a3SvqKXLwbWerdjN0B
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/U%26Dave_%282024%29.svg/250px-U%26Dave_%282024%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Uncategorized",U&Dave
+http://edge01.cdn.omxx.net/live/en/uk/unit/dave/index.m3u8
+#EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Uncategorized",U&DRAMA
+http://edge01.cdn.omxx.net/live/en/uk/unit/drama/index.m3u8
+#EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Uncategorized",U&GOLD
+http://edge01.cdn.omxx.net/live/en/uk/unit/gold/index.m3u8
+#EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Uncategorized",U&TV
+http://edge01.cdn.omxx.net/live/en/uk/unit/utv/index.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/U%26Yesterday_%282024%29.svg/250px-U%26Yesterday_%282024%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Uncategorized",U&YESTERDAY
+http://edge01.cdn.omxx.net/live/en/uk/unit/yesterday/index.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/france4hd.png" group-title="Child/music",France4 HD
 https://viamotionhsi.netplus.ch/live/eds/france4hd/browser-HLS8/france4hd.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/france5hd.png" group-title="travel documentary",France5 HD

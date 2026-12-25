@@ -822,6 +822,12 @@
     "img": "https://picserve.netplus.ch/channels/bbc4cbeebies.png"
   },
   {
+    "name": "itv1 HD",
+    "type": "generalist",
+    "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8",
+    "img": "https://picserve.netplus.ch/channels/itv.png"
+  },
+  {
     "name": "itv2 HD",
     "type": "generalist",
     "url": "https://viamotionhsi.netplus.ch/live/eds/itv2/browser-HLS8/itv2.m3u8",
@@ -1230,12 +1236,6 @@
     "img": "https://picserve.netplus.ch/channels/artehd.png"
   },
   {
-    "name": "itv1 HD",
-    "type": "generalist",
-    "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8",
-    "img": "https://picserve.netplus.ch/channels/itv.png"
-  },
-  {
     "name": "channel4 HD",
     "type": "generalist",
     "url": "https://viamotionhsi.netplus.ch/live/eds/channel4/browser-HLS8/channel4.m3u8",
@@ -1512,9 +1512,9 @@
     "img": "https://picserve.netplus.ch/channels/la7d.png"
   },
   {
-    "name": "FILM4",
+    "name": "FILM4 HD",
     "type": "movie",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/film4/browser-HLS8/film4.m3u8",
+    "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/film_4/index.m3u8",
     "img": "https://picserve.netplus.ch/channels/film4.png"
   },
   {
@@ -1684,6 +1684,12 @@
     "type": "movie",
     "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_famiz/index.m3u8",
     "img": "https://admin.senderinfo.de/images/dUttbS.png"
+  },
+  {
+    "name": "FILM4",
+    "type": "movie",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/film4/browser-HLS8/film4.m3u8",
+    "img": "https://picserve.netplus.ch/channels/film4.png"
   },
   {
     "name": "RMC STORY HD",
@@ -1960,6 +1966,12 @@
     "type": "sport",
     "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8",
     "img": "https://picserve.netplus.ch/channels/eurosport2.png"
+  },
+  {
+    "name": "EUROSPORT1",
+    "type": "sport",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8",
+    "img": "https://picserve.netplus.ch/channels/eurosportde.png"
   },
   {
     "name": "La chaine L'EQUIPE",
@@ -2253,7 +2265,7 @@
     "name": "Discovery",
     "type": "lifestyle",
     "url": "http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8",
-    "img": "https://admin.senderinfo.de/images/NmQo0K.png"
+    "img": "https://pbs.twimg.com/profile_images/2003133137920913408/1BoRwySS_400x400.jpg"
   },
   {
     "name": "mezzo HD",
@@ -2572,6 +2584,36 @@
     "type": "local",
     "url": "https://www.dailymotion.com/cdn/live/video/x9lgbik.m3u8?sec=K-H8hzRiqkeMay3GiMAWAlPII_95m7sOlZkmHDShGnZEJ4a3SvqKXLwbWerdjN0B",
     "img": "https://moselle.tv/wp-content/uploads/2026/01/Logo-Moselle-TV-Couleur-2026-scaled.png"
+  },
+  {
+    "name": "U&Dave",
+    "type": "Uncategorized",
+    "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/dave/index.m3u8",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/U%26Dave_%282024%29.svg/250px-U%26Dave_%282024%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+  },
+  {
+    "name": "U&DRAMA",
+    "type": "Uncategorized",
+    "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/drama/index.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
+    "name": "U&GOLD",
+    "type": "Uncategorized",
+    "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/gold/index.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
+    "name": "U&TV",
+    "type": "Uncategorized",
+    "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/utv/index.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
+    "name": "U&YESTERDAY",
+    "type": "Uncategorized",
+    "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/yesterday/index.m3u8",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/U%26Yesterday_%282024%29.svg/250px-U%26Yesterday_%282024%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
   },
   {
     "name": "France4 HD",
