@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24 09:18:24",
+  "date": "2026-12-25 09:01:57",
   "channels": {
     "Entertainment": [
       {
@@ -1242,6 +1242,13 @@
         "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b"
       },
       {
+        "name": "Disney Channel (France) (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8"
+      },
+      {
         "name": "Disney Jr. (France) (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
         "group": "Kids",
@@ -1414,6 +1421,43 @@
         "url": "https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8"
       }
     ],
+    "Animation;Kids": [
+      {
+        "name": "Cartoon Network CEE France (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8"
+      },
+      {
+        "name": "Detective Conan France (720p)",
+        "logo": "https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8"
+      },
+      {
+        "name": "Mr Bean Animated FR (1080p)",
+        "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8"
+      },
+      {
+        "name": "Pluto TV Retro Toons",
+        "logo": "https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoPNG.png",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8"
+      },
+      {
+        "name": "Teletoon+ (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8"
+      }
+    ],
     "Outdoor": [
       {
         "name": "Chasse & Peche (540p)",
@@ -1444,36 +1488,6 @@
         "group": "Comedy",
         "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
         "url": "https://jmp2.uk/plu-5f8eb91bb9b9e7000817e67f.m3u8"
-      }
-    ],
-    "Animation;Kids": [
-      {
-        "name": "Detective Conan France (720p)",
-        "logo": "https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
-        "url": "https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8"
-      },
-      {
-        "name": "Mr Bean Animated FR (1080p)",
-        "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
-        "url": "https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8"
-      },
-      {
-        "name": "Pluto TV Retro Toons",
-        "logo": "https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoPNG.png",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
-        "url": "https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8"
-      },
-      {
-        "name": "Teletoon+ (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
-        "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8"
       }
     ],
     "Lifestyle": [
