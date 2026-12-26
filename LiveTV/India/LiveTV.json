@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25 09:53:06",
+  "date": "2026-12-26 09:51:21",
   "channels": {
     "News": [
       {
@@ -994,7 +994,7 @@
         "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_INDIA/images/LOGO_HD/image.png",
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/countries/in.m3u",
-        "url": "https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8"
       },
       {
         "name": "NDTV Madhya Pradesh Chhattisgarh (1080p)",
@@ -2123,7 +2123,7 @@
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png",
         "group": "Music",
         "source": "https://iptv-org.github.io/iptv/countries/in.m3u",
-        "url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8"
+        "url": "https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8"
       },
       {
         "name": "Boogle Bollywood (720p)",
@@ -5332,6 +5332,20 @@
         "group": "Lifestyle",
         "source": "https://iptv-org.github.io/iptv/countries/in.m3u",
         "url": "https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8"
+      },
+      {
+        "name": "TLC (India) (576p)",
+        "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TLC/images/LOGO_HD/image.png",
+        "group": "Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/countries/in.m3u",
+        "url": "http://45.251.32.131:8096/TLC/index.m3u8"
+      },
+      {
+        "name": "TLC (India) HD (1080p)",
+        "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TLC/images/LOGO_HD/image.png",
+        "group": "Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/countries/in.m3u",
+        "url": "http://45.251.32.131:8096/TLC_HD/index.m3u8"
       }
     ],
     "Business;News": [
