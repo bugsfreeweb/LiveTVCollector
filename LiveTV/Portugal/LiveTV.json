@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25 09:55:05",
+  "date": "2026-12-26 09:53:10",
   "channels": {
     "TV": [
       {
@@ -875,7 +875,7 @@
         "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TraceBrasil.fr.png",
         "group": "TV",
         "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
-        "url": "https://amg01131-tracetv-tracebrazuca-xiaomi-vvr19.amagi.tv/playlist/amg01131-tracetv-tracebrazuca-xiaomi/playlist.m3u8"
+        "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8"
       },
       {
         "name": "Trace Latina",
@@ -1163,13 +1163,6 @@
         "group": "TV",
         "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
         "url": "https://5c643ed5107b7.streamlock.net/cancaonova/CancaoNova.stream/manifest.mpd"
-      },
-      {
-        "name": "beIN Sports Xtra en Español",
-        "logo": "https://i.imgur.com/V562tpO.png",
-        "group": "TV",
-        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
-        "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
       }
     ],
     "Rádios": [
@@ -3706,6 +3699,97 @@
         "group": "Fallback",
         "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
         "url": "https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8"
+      },
+      {
+        "name": "beIN Sports Xtra en Español",
+        "logo": "https://i.imgur.com/V562tpO.png",
+        "group": "Fallback",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "Trace Brasil",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TraceBrasil.fr.png",
+        "group": "Fallback",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://amg01131-tracetv-tracebrazuca-xiaomi-vvr19.amagi.tv/playlist/amg01131-tracetv-tracebrazuca-xiaomi/playlist.m3u8"
+      },
+      {
+        "name": "Trace Brasil",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TraceBrasil.fr.png",
+        "group": "Fallback",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://channels.trace.plus/Traceprod/BRAZIL_hd/index.m3u8"
+      },
+      {
+        "name": "Trace Latina",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TraceLatina.fr.png",
+        "group": "Fallback",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://amg01131-tracetv-tracelatina-klowdtv-v10em.amagi.tv/playlist/amg01131-tracetv-tracelatina-klowdtv/playlist.m3u8"
+      },
+      {
+        "name": "Trace Latina",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TraceLatina.fr.png",
+        "group": "Fallback",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "Trace Latina",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TraceLatina.fr.png",
+        "group": "Fallback",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://channels.trace.plus/Traceprod/LATINA_hd/index.m3u8"
+      },
+      {
+        "name": "Trace Urban",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TraceUrban.fr.png",
+        "group": "Fallback",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8"
+      },
+      {
+        "name": "Trace Urban",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TraceUrban.fr.png",
+        "group": "Fallback",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-traceurban-samsungnz/playlist.m3u8"
+      },
+      {
+        "name": "Trace Urban",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TraceUrban.fr.png",
+        "group": "Fallback",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://amg01131-tracetv-traceurbanuk-samsunguk-6r213.amagi.tv/playlist/amg01131-tracetv-traceurbanuk-samsunguk/playlist.m3u8"
+      },
+      {
+        "name": "Trace Urban",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TraceUrban.fr.png",
+        "group": "Fallback",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://amg01131-tracetv-traceurbanse-samsungse-ov22d.amagi.tv/playlist/amg01131-tracetv-traceurbanse-samsungse/playlist.m3u8"
+      },
+      {
+        "name": "Trace Urban",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TraceUrban.fr.png",
+        "group": "Fallback",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://amg01131-tracetv-traceurban-glewed-g705j.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "Trace Urban",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TraceUrban.fr.png",
+        "group": "Fallback",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://amg01131-tracetv-traceurban-klowdtv-utiqd.amagi.tv/playlist/amg01131-tracetv-traceurban-klowdtv/playlist.m3u8"
+      },
+      {
+        "name": "Trace Urban",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TraceUrban.fr.png",
+        "group": "Fallback",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8"
       }
     ],
     "DRM test": [
