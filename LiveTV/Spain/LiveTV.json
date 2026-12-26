@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25 09:25:41",
+  "date": "2026-12-26 09:23:57",
   "channels": {
     "General": [
       {
@@ -16618,7 +16618,7 @@
         "logo": "https://upload.wikimedia.org/wikipedia/commons/9/93/Eltorotv.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-        "url": "https://edge-nodo-003.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8"
+        "url": "https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8"
       },
       {
         "name": "Fuengirola TV (720p)",
@@ -16719,7 +16719,7 @@
         "url": "https://5f71743aa95e4.streamlock.net:1936/Teleonuba/endirecto/playlist.m3u8"
       },
       {
-        "name": "Tenerife Plus TV",
+        "name": "Tenerife Plus TV (1080p)",
         "logo": "https://www.tenerifeplus.tv/assets/logo/tfplus.svg",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
@@ -22758,7 +22758,7 @@
         "logo": "https://i.imgur.com/LK4pLgT.png",
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-        "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=13696&live=1"
+        "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?live=1&network_id=13696"
       },
       {
         "name": "Nortevision (1080p)",
@@ -34990,7 +34990,7 @@
         "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8"
       },
       {
-        "name": "VinTV",
+        "name": "VinTV (720p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Logo_de_VinTV.png/960px-Logo_de_VinTV.png",
         "group": "Series",
         "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
@@ -50405,7 +50405,7 @@
         "url": "https://jmp2.uk/plu-676e7b4a4bd636000819c6a7.m3u8"
       },
       {
-        "name": "Somos",
+        "name": "Somos (720p)",
         "logo": "https://i.imgur.com/xAyOKCB.png",
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
@@ -52560,7 +52560,7 @@
         "url": "https://betistv-live.flumotion.com/amIKPhPFcG88HBZ85cpsVg/1797551083/betistv/live_all/playlist.m3u8"
       },
       {
-        "name": "DAZN 1 Spain",
+        "name": "DAZN 1 Spain (1080p)",
         "logo": "https://i.imgur.com/2Z2EmZF.png",
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
@@ -53057,6 +53057,13 @@
         "group": "Business",
         "source": "https://raw.githubusercontent.com/ahmedkassem2004/M3U-player/refs/heads/main/playlist.m3u",
         "url": "https://hw-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8"
+      },
+      {
+        "name": "Negocios TV (1080p)",
+        "logo": "https://m.media-amazon.com/images/I/21HEgSJn2gL.png",
+        "group": "Business",
+        "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
+        "url": "https://negociostv-negociostv-samsunges.amagi.tv/hls/amagi_hls_data_negociost-negociostv-samsunges/CDN/playlist.m3u8"
       }
     ],
     "Documentary;News": [
@@ -64620,7 +64627,7 @@
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/3CatInfo_logo.svg/960px-3CatInfo_logo.svg.png",
         "group": "News;Public",
         "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-        "url": "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8"
+        "url": "https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8"
       },
       {
         "name": "24 Horas (Spain) (720p)",
@@ -64722,7 +64729,7 @@
         "logo": "https://i.ibb.co/MxJNPHsn/La-1.png",
         "group": "General;Public",
         "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D"
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?app_bundle=[APP_BUNDLE]&avod=1&coppa=0&did=[DEVICE_ID]&dnt=[DNS]&ifa_type=[IFA_TYPE]&ip=[IP]&is_lat=[LMT]&network_id=15619&td=6&ua=[UA]&us_privacy=[US_PRIVACY]"
       },
       {
         "name": "La 1 Canarias (720p) [Geo-blocked]",
@@ -64804,7 +64811,7 @@
     ],
     "Lifestyle;Travel": [
       {
-        "name": "AMC Living",
+        "name": "AMC Living (1080p)",
         "logo": "https://i.ibb.co/VRP6BnZ/AMC-Living.png",
         "group": "Lifestyle;Travel",
         "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
@@ -64869,7 +64876,7 @@
         "url": "https://streaming.proceso.info:8888/vision6-web/stream.m3u8"
       },
       {
-        "name": "Warner TV (Spain)",
+        "name": "Warner TV (Spain) (720p)",
         "logo": "https://i.imgur.com/QtGQR0c.png",
         "group": "Undefined",
         "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
