@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26 10:33:13",
+  "date": "2026-12-27 10:21:59",
   "channels": {
     "General": [
       {
@@ -311,11 +311,11 @@
         "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8"
       },
       {
-        "name": "El Watania 2 (1080p)",
+        "name": "El Watania 2 (1080i)",
         "logo": "https://i.imgur.com/kgkrD3V.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR"
+        "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8"
       },
       {
         "name": "Elhiwar Ettounsi TV (720p)",
@@ -526,6 +526,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "https://pbc.furrera.ps/musawahd/index.m3u8"
+      },
+      {
+        "name": "Nessma El Jadida (720p)",
+        "logo": "https://i.imgur.com/66CJtdz.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8"
       },
       {
         "name": "Oman TV (1080p)",
@@ -1043,6 +1050,13 @@
         "group": "Religious",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8"
+      },
+      {
+        "name": "Al Insen TV (576p)",
+        "logo": "https://i.imgur.com/Hkdwoe8.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/alinsen/index.m3u8"
       },
       {
         "name": "Al Maaref TV (1080p)",
@@ -3401,6 +3415,13 @@
         "group": "Entertainment;Series",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8"
+      },
+      {
+        "name": "Zee Alwan Egypt (576p)",
+        "logo": "https://i.imgur.com/OLuCox7.png",
+        "group": "Entertainment;Series",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8"
       }
     ]
   }
