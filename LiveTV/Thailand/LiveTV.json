@@ -1,6 +1,948 @@
 {
-  "date": "2026-12-27 08:51:44",
+  "date": "2026-12-28 09:21:49",
   "channels": {
+    "VTV": [
+      {
+        "name": "VTV1",
+        "logo": "https://r2.epg.io.vn/2026-09-17/1.png",
+        "group": "VTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=2"
+      },
+      {
+        "name": "VTV2",
+        "logo": "https://r2.epg.io.vn/2026-09-17/2.png",
+        "group": "VTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/tv360/?id=vtv2"
+      },
+      {
+        "name": "VTV3",
+        "logo": "https://r2.epg.io.vn/2026-09-17/3.png",
+        "group": "VTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/tv360/?id=vtv3"
+      },
+      {
+        "name": "VTV4",
+        "logo": "https://r2.epg.io.vn/2026-09-17/4.png",
+        "group": "VTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/tv360/?id=vtv4"
+      },
+      {
+        "name": "VTV5",
+        "logo": "https://r2.epg.io.vn/2026-09-17/5.png",
+        "group": "VTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=110"
+      },
+      {
+        "name": "VTV5 Tây Nam Bộ",
+        "logo": "https://r2.epg.io.vn/2026-09-17/6.png",
+        "group": "VTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nam-bo"
+      },
+      {
+        "name": "VTV5 Tây Nguyên",
+        "logo": "https://r2.epg.io.vn/2026-09-17/7.png",
+        "group": "VTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nguyen"
+      },
+      {
+        "name": "VTV6",
+        "logo": "https://r2.epg.io.vn/2026-09-17/8.png",
+        "group": "VTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/tv360/?id=vtv6"
+      },
+      {
+        "name": "VTV7",
+        "logo": "https://r2.epg.io.vn/2026-09-17/9.png",
+        "group": "VTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/tv360/?id=vtv7"
+      },
+      {
+        "name": "VTV8",
+        "logo": "https://r2.epg.io.vn/2026-09-17/10.png",
+        "group": "VTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/tv360/?id=vtv8"
+      },
+      {
+        "name": "VTV9",
+        "logo": "https://r2.epg.io.vn/2026-09-17/11.png",
+        "group": "VTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/tv360/?id=vtv9"
+      },
+      {
+        "name": "VTV10",
+        "logo": "https://r2.epg.io.vn/2026-09-17/12.png",
+        "group": "VTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/tv360/?id=vtv10"
+      },
+      {
+        "name": "VietNam Today",
+        "logo": "https://r2.epg.io.vn/2026-09-17/13.png",
+        "group": "VTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9951"
+      }
+    ],
+    "VTVcab HD": [
+      {
+        "name": "ON Vie Giải Trí",
+        "logo": "https://r2.epg.io.vn/2026-09-17/12.png",
+        "group": "VTVcab HD",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd"
+      },
+      {
+        "name": "ON Phim Việt",
+        "logo": "https://r2.epg.io.vn/2026-09-17/13.png",
+        "group": "VTVcab HD",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/tv360/?id=vtvcab-2-phim-viet-hd"
+      },
+      {
+        "name": "ON Movies",
+        "logo": "https://r2.epg.io.vn/2026-09-17/15.png",
+        "group": "VTVcab HD",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=181"
+      },
+      {
+        "name": "ON E Channel",
+        "logo": "https://r2.epg.io.vn/2026-09-17/16.png",
+        "group": "VTVcab HD",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=182"
+      },
+      {
+        "name": "ON O2TV",
+        "logo": "https://r2.epg.io.vn/2026-09-17/18.png",
+        "group": "VTVcab HD",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=136"
+      },
+      {
+        "name": "ON BiBi",
+        "logo": "https://r2.epg.io.vn/2026-09-17/19.png",
+        "group": "VTVcab HD",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=178"
+      },
+      {
+        "name": "ON Info TV",
+        "logo": "https://r2.epg.io.vn/2026-09-17/20.png",
+        "group": "VTVcab HD",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=189"
+      },
+      {
+        "name": "ON Cine",
+        "logo": "https://r2.epg.io.vn/2026-09-17/21.png",
+        "group": "VTVcab HD",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=176"
+      },
+      {
+        "name": "ON Style TV",
+        "logo": "https://r2.epg.io.vn/2026-09-17/22.png",
+        "group": "VTVcab HD",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=184"
+      },
+      {
+        "name": "ON Music",
+        "logo": "https://r2.epg.io.vn/2026-09-17/23.png",
+        "group": "VTVcab HD",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=185"
+      },
+      {
+        "name": "ON Trending TV",
+        "logo": "https://r2.epg.io.vn/2026-09-17/25.png",
+        "group": "VTVcab HD",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=186"
+      },
+      {
+        "name": "ON Vie DRAMAS",
+        "logo": "https://r2.epg.io.vn/2026-09-17/27.png",
+        "group": "VTVcab HD",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://tv.vietanhtv.top/vieon/vieon.php?id=vie-dramas-hd"
+      },
+      {
+        "name": "ON VFamily",
+        "logo": "https://r2.epg.io.vn/2026-09-17/28.png",
+        "group": "VTVcab HD",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=187"
+      },
+      {
+        "name": "ON KIDS",
+        "logo": "https://r2.epg.io.vn/2026-09-17/29.png",
+        "group": "VTVcab HD",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=179"
+      },
+      {
+        "name": "On Life",
+        "logo": "https://r2.epg.io.vn/2026-09-17/30.png",
+        "group": "VTVcab HD",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=188"
+      },
+      {
+        "name": "ON Golf",
+        "logo": "https://r2.epg.io.vn/2026-09-17/31.png",
+        "group": "VTVcab HD",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel"
+      }
+    ],
+    "HTV": [
+      {
+        "name": "HTV1",
+        "logo": "https://r2.epg.io.vn/2026-09-17/32.png",
+        "group": "HTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=190"
+      },
+      {
+        "name": "HTV2",
+        "logo": "https://r2.epg.io.vn/2026-09-17/33.png",
+        "group": "HTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://tv.vietanhtv.top/vieon/vieon.php?id=vie-channel-htv2-hd"
+      },
+      {
+        "name": "HTV3",
+        "logo": "https://r2.epg.io.vn/2026-09-17/34.png",
+        "group": "HTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=192"
+      },
+      {
+        "name": "HTV Key",
+        "logo": "https://r2.epg.io.vn/2026-09-17/35.png",
+        "group": "HTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9"
+      },
+      {
+        "name": "HTV5 Bchannel",
+        "logo": "https://r2.epg.io.vn/2026-09-17/85.png",
+        "group": "HTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=151"
+      },
+      {
+        "name": "HTV7",
+        "logo": "https://r2.epg.io.vn/2026-09-17/36.png",
+        "group": "HTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=193"
+      },
+      {
+        "name": "HTV9",
+        "logo": "https://r2.epg.io.vn/2026-09-17/37.png",
+        "group": "HTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=194"
+      },
+      {
+        "name": "HTV Thể Thao",
+        "logo": "https://r2.epg.io.vn/2026-09-17/38.png",
+        "group": "HTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/tv360/?id=htv-the-thao"
+      }
+    ],
+    "HTVC": [
+      {
+        "name": "HTVC Du Lịch và Cuộc Sống",
+        "logo": "https://r2.epg.io.vn/2026-09-17/44.png",
+        "group": "HTVC",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=133"
+      },
+      {
+        "name": "HTVC Gia Đình",
+        "logo": "https://r2.epg.io.vn/2026-09-17/40.png",
+        "group": "HTVC",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=11"
+      },
+      {
+        "name": "HTVC Phim",
+        "logo": "https://r2.epg.io.vn/2026-09-17/42.png",
+        "group": "HTVC",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=15"
+      },
+      {
+        "name": "HTVC Phụ Nữ",
+        "logo": "https://r2.epg.io.vn/2026-09-17/41.png",
+        "group": "HTVC",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=12"
+      },
+      {
+        "name": "HTVC Thuần Việt",
+        "logo": "https://r2.epg.io.vn/2026-09-17/39.png",
+        "group": "HTVC",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=13"
+      },
+      {
+        "name": "HTVC+",
+        "logo": "https://r2.epg.io.vn/2026-09-17/45.png",
+        "group": "HTVC",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=132"
+      }
+    ],
+    "SCTV": [
+      {
+        "name": "SCTV1",
+        "logo": "https://r2.epg.io.vn/2026-09-17/46.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/VTVGo/?sctv1"
+      },
+      {
+        "name": "SCTV2",
+        "logo": "https://r2.epg.io.vn/2026-09-17/47.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=201"
+      },
+      {
+        "name": "SCTV3",
+        "logo": "https://r2.epg.io.vn/2026-09-17/48.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/VTVGo/?sctv3"
+      },
+      {
+        "name": "SCTV4",
+        "logo": "https://r2.epg.io.vn/2026-09-17/49.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/VTVGo/?sctv4"
+      },
+      {
+        "name": "SCTV6",
+        "logo": "https://r2.epg.io.vn/2026-09-17/50.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=232"
+      },
+      {
+        "name": "SCTV7",
+        "logo": "https://r2.epg.io.vn/2026-09-17/51.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/VTVGo/?sctv7"
+      },
+      {
+        "name": "SCTV8",
+        "logo": "https://r2.epg.io.vn/2026-09-17/52.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/VTVGo/?sctv8"
+      },
+      {
+        "name": "SCTV9",
+        "logo": "https://r2.epg.io.vn/2026-09-17/53.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/VTVGo/?sctv9"
+      },
+      {
+        "name": "SCTV11",
+        "logo": "https://r2.epg.io.vn/2026-09-17/54.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/VTVGo/?sctv11"
+      },
+      {
+        "name": "SCTV12",
+        "logo": "https://r2.epg.io.vn/2026-09-17/55.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/VTVGo/?sctv12"
+      },
+      {
+        "name": "SCTV13",
+        "logo": "https://r2.epg.io.vn/2026-09-17/56.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/VTVGo/?sctv13"
+      },
+      {
+        "name": "SCTV14",
+        "logo": "https://r2.epg.io.vn/2026-09-17/57.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/VTVGo/?sctv14"
+      },
+      {
+        "name": "SCTV16",
+        "logo": "https://r2.epg.io.vn/2026-09-17/59.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/VTVGo/?sctv16"
+      },
+      {
+        "name": "SCTV18",
+        "logo": "https://r2.epg.io.vn/2026-09-17/61.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/VTVGo/?sctv18"
+      },
+      {
+        "name": "SCTV19",
+        "logo": "https://r2.epg.io.vn/2026-09-17/62.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/VTVGo/?sctv19"
+      },
+      {
+        "name": "SCTV20",
+        "logo": "https://r2.epg.io.vn/2026-09-17/63.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/VTVGo/?sctv20"
+      },
+      {
+        "name": "SCTV21",
+        "logo": "https://r2.epg.io.vn/2026-09-17/64.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/VTVGo/?sctv21"
+      },
+      {
+        "name": "SCTV Phim tổng hợp",
+        "logo": "https://r2.epg.io.vn/2026-09-17/170.png",
+        "group": "SCTV",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vmttv.dpdns.org/VTVGo/?sctvphim"
+      }
+    ],
+    "TVB": [
+      {
+        "name": "TVB VIỆT NAM",
+        "logo": "https://tvbaw-na.s3.us-west-1.amazonaws.com/hb/TVB%20Vietnam%20Banner_Side.jpg",
+        "group": "TVB",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist1080p.m3u8"
+      }
+    ],
+    "Địa phương": [
+      {
+        "name": "ANTV HD",
+        "logo": "https://i.imgur.com/QztqOe0.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live-a.fptplay53.net/live/media/antv/live-hls-avc/antv-avc1_4000000=10000-mp4a_131600=20000.m3u8"
+      },
+      {
+        "name": "QPVN HD",
+        "logo": "https://i.imgur.com/UIGZw0y.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://vips-livecdn.fptplay.net/live/media/quocphongvn/live-hls-avc/quocphongvn-avc1_4000000=10000-mp4a_131600=20000.m3u8"
+      },
+      {
+        "name": "HanoiTV1 HD",
+        "logo": "https://i.imgur.com/Je3K25E.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://cloudstreamhntv.tek4tv.vn/capture/smil:HN1.smil/playlist.m3u8"
+      },
+      {
+        "name": "HanoiTV2 HD",
+        "logo": "https://i.imgur.com/szivqh2.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://cloudstreamhntv.tek4tv.vn/live/smil:HN2.smil/playlist.m3u8"
+      },
+      {
+        "name": "ATV1 | TH An Giang 1",
+        "logo": "https://i.imgur.com/0TkI4Ar.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://tv.kgtv.vn/live/kgtv/kgtv.m3u8"
+      },
+      {
+        "name": "ATV2 | TH An Giang 2",
+        "logo": "https://i.imgur.com/0TkI4Ar.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/epzsd1/angiang_hls.smil/chunklist.m3u8"
+      },
+      {
+        "name": "ATV3 | TH An Giang 3",
+        "logo": "https://i.imgur.com/0TkI4Ar.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "http://tv.kgtv.vn/live/kgtv1/kgtv1.m3u8"
+      },
+      {
+        "name": "CTV | TH Cà Mau",
+        "logo": "https://i.imgur.com/ZKV1ok2.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://tv.ctvcamau.vn/live/tv/tv.m3u8"
+      },
+      {
+        "name": "THTPCT1 | TH Cần Thơ 1",
+        "logo": "https://i.imgur.com/0fGI8cJ.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=47"
+      },
+      {
+        "name": "THTPCT2 | TH Cần Thơ 2",
+        "logo": "https://i.imgur.com/0fGI8cJ.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=61"
+      },
+      {
+        "name": "THTPCT3 | TH Cần Thơ 3",
+        "logo": "https://i.imgur.com/0fGI8cJ.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=84"
+      },
+      {
+        "name": "ĐN1 | TH Đồng Nai 1",
+        "logo": "https://i.imgur.com/DCLUAqZ.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=53"
+      },
+      {
+        "name": "ĐN2 | TH Đồng Nai 2",
+        "logo": "https://i.imgur.com/8qlDA5N.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=255"
+      },
+      {
+        "name": "THĐT1 | TH Đồng Tháp",
+        "logo": "https://i.imgur.com/TqAz7ET.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=54"
+      },
+      {
+        "name": "THĐT2 | TH Đồng Tháp",
+        "logo": "https://i.imgur.com/PfETBEp.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://618b88f69e53b.streamlock.net/THDT2/thdttv2/playlist.m3u8"
+      },
+      {
+        "name": "LTV1 | TH Lâm Đồng 1",
+        "logo": "https://r2.epg.io.vn/2026-09-17/111.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=50"
+      },
+      {
+        "name": "LTV2 | TH Lâm Đồng 2",
+        "logo": "https://r2.epg.io.vn/2026-09-17/112.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=45"
+      },
+      {
+        "name": "TTV1 | TH Tây Ninh 1",
+        "logo": "https://i.imgur.com/8rGiYuk.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=72"
+      },
+      {
+        "name": "TTV2 | TH Tây Ninh 2",
+        "logo": "https://i.imgur.com/8rGiYuk.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=86"
+      },
+      {
+        "name": "DNRT1 | TH Đà Nẵng 1",
+        "logo": "https://i.imgur.com/EdXvjrH.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/epzsd1/danang1_hls.smil/chunklist.m3u8"
+      },
+      {
+        "name": "DNRT2 | TH Đà Nẵng 2",
+        "logo": "https://i.imgur.com/6SujuqZ.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/epzsd1/danang2_hls.smil/chunklist.m3u8"
+      },
+      {
+        "name": "DRT | TH Đắk Lắk",
+        "logo": "https://i.imgur.com/jtyDVU5.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/playlist.m3u8"
+      },
+      {
+        "name": "THGL | TH Gia Lai",
+        "logo": "https://i.imgur.com/z7l0ZZg.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=55"
+      },
+      {
+        "name": "HUETV | TH Huế",
+        "logo": "https://i.imgur.com/HQ7jCa6.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/epzsd1/hue_hls.smil/chunklist.m3u8"
+      },
+      {
+        "name": "KTV | TH Khánh Hòa",
+        "logo": "https://i.imgur.com/N2gUYoh.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/epzsd1/khanhhoa_hls.smil/chunklist.m3u8"
+      },
+      {
+        "name": "KTV | TH Khánh Hòa 1",
+        "logo": "https://i.imgur.com/N2gUYoh.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=76"
+      },
+      {
+        "name": "QNgTV1 | TH Quảng Ngãi 1",
+        "logo": "https://r2.epg.io.vn/2026-09-17/119.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=81"
+      },
+      {
+        "name": "QTTV | TH Quảng Trị",
+        "logo": "https://img-zlr1.tv360.vn/image1/2025/07/01/09/1751335585476/9d5c42897302_640_360.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/epzsd1/quangtri_hls.smil/chunklist.m3u8"
+      },
+      {
+        "name": "BTV | TH Bắc Ninh",
+        "logo": "https://i.imgur.com/j9lbGel.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.mediatech.vn/live/285f5f227e988ab4445a2138091d3d62e8d/playlist.m3u8"
+      },
+      {
+        "name": "TN | TH Thái Nguyên",
+        "logo": "https://i.imgur.com/6HQeLRw.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv360&q=high&pkg=pkg11.hni"
+      },
+      {
+        "name": "CRTV | TH Cao Bằng",
+        "logo": "https://i.imgur.com/kETe9LN.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=48"
+      },
+      {
+        "name": "ĐTV | TH Điện Biên",
+        "logo": "https://i.imgur.com/hMDRDxN.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv362&q=high&pkg=pkg11.hni"
+      },
+      {
+        "name": "TTV | TH Tuyên Quang",
+        "logo": "https://i.imgur.com/zXqjjUf.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv365&q=high&pkg=pkg11.hni"
+      },
+      {
+        "name": "NTV | TH Ninh Bình",
+        "logo": "https://i.imgur.com/pL4NqYO.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=75"
+      },
+      {
+        "name": "BHTTV | TH Hà Tĩnh",
+        "logo": "https://i.imgur.com/4yIgKKx.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=58"
+      },
+      {
+        "name": "THP | TH Hải Phòng",
+        "logo": "https://i.imgur.com/iq9JLb9.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/live/media/haiphong/live-hls-avc/haiphong-avc1_4000000=10000-mp4a_131600=20000.m3u8"
+      },
+      {
+        "name": "THP3 | TH Hải Phòng 3",
+        "logo": "https://i.imgur.com/iq9JLb9.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=59"
+      },
+      {
+        "name": "PTV | TH Phú Thọ",
+        "logo": "https://i.imgur.com/LXuRwJY.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=77"
+      },
+      {
+        "name": "HY | TH Hưng Yên",
+        "logo": "https://i.imgur.com/JAglyuT.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.mediatech.vn/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/playlist.m3u8"
+      },
+      {
+        "name": "LTV | TH Lai Châu",
+        "logo": "https://i.imgur.com/n02cvKQ.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv361&q=high&pkg=pkg11.hni"
+      },
+      {
+        "name": "LSTV | TH Lạng Sơn",
+        "logo": "https://i.imgur.com/yxz02UD.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8"
+      },
+      {
+        "name": "THLC | TH Lào Cai",
+        "logo": "https://i.imgur.com/ldwQU4L.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/fnxsd1/laocai_hls.smil/chunklist.m3u8"
+      },
+      {
+        "name": "NTV | TH Nghệ An",
+        "logo": "https://i.imgur.com/FLvFSLS.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.truyenhinhnghean.vn/hls/na1/index.m3u8"
+      },
+      {
+        "name": "QTV1 | TH Quảng Ninh",
+        "logo": "https://i.imgur.com/KVia0uU.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.baoquangninh.vn/qtvlive/tv1live.m3u8"
+      },
+      {
+        "name": "QTV3 | TH Quảng Ninh",
+        "logo": "https://i.imgur.com/ci6kzgL.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.baoquangninh.vn/qtvlive/tv3live.m3u8"
+      },
+      {
+        "name": "STV | TH Sơn La",
+        "logo": "https://i.imgur.com/xjkm6Zg.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/playlist.m3u8"
+      },
+      {
+        "name": "TTV | TH Thanh Hóa",
+        "logo": "https://i.imgur.com/UwTCbZ5.png",
+        "group": "Địa phương",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/fnxsd1/thanhhoa_hls.smil/chunklist.m3u8"
+      }
+    ],
+    "THVL": [
+      {
+        "name": "THVL1",
+        "logo": "https://i.imgur.com/pTVybK6.png",
+        "group": "THVL",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live-a.fptplay53.net/live/media/vinhlong1/live247-hls-avc/vinhlong1-avc1_5600000=10000-mp4a_131600=20000.m3u8"
+      },
+      {
+        "name": "THVL2",
+        "logo": "https://i.imgur.com/MsHdGNZ.png",
+        "group": "THVL",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/live/media/vinhlong2/live247-hls-avc/vinhlong2-avc1_3800000=10000-mp4a_131600=20000.m3u8"
+      },
+      {
+        "name": "THVL3",
+        "logo": "https://i.imgur.com/44c1Yoz.png",
+        "group": "THVL",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live-a.fptplay53.net/live/media/vinhlong3/live247-hls-avc/vinhlong3-avc1_5600000=10000-mp4a_131600=20000.m3u8"
+      },
+      {
+        "name": "THVL4",
+        "logo": "https://i.imgur.com/JWDsJxB.png",
+        "group": "THVL",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/epzhd2/vinhlong4-hd_vhls.smil/chunklist_b5000000.m3u8"
+      },
+      {
+        "name": "THVL5",
+        "logo": "https://r2.epg.io.vn/2026-09-17/175.png",
+        "group": "THVL",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=91"
+      }
+    ],
+    "Quốc tế": [
+      {
+        "name": "Da Vinci",
+        "logo": "https://i.imgur.com/iBx7K1M.png",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/fnxhd2/davincihd_vhls.smil/chunklist.m3u8"
+      },
+      {
+        "name": "Animax HD",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Animax.jpg",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "http://ch-4k-top.org:80/play/live.php?mac=00:1A:79:7a:39:a6&stream=1165775&extension=ts&play_token=yyA3sijrgj"
+      },
+      {
+        "name": "KIX",
+        "logo": "https://r2.epg.io.vn/2026-09-17/167.png",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/fnxhd2/kixhd_vhls.smil/chunklist.m3u8"
+      },
+      {
+        "name": "HGTV",
+        "logo": "https://freem3u.xyz/static/images/global/hgtv.png",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://liveh34.vtvprime.vn/hls/HGTV/index.m3u8"
+      },
+      {
+        "name": "History",
+        "logo": "https://i.ibb.co/41wJdvL/history.png",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9856"
+      },
+      {
+        "name": "Asian Food Network",
+        "logo": "https://i.imgur.com/KL9oaqc.png",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/fnxhd2/afchd_vhls.smil/chunklist.m3u8"
+      },
+      {
+        "name": "Outdoor",
+        "logo": "https://i.imgur.com/isCqVcE.png",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/epzhd2/outdoorfhd_vhls.smil/chunklist.m3u8"
+      },
+      {
+        "name": "ABC News",
+        "logo": "https://i.imgur.com/GpgrYCb.png",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://c.mjh.nz/abc-nsw.m3u8"
+      },
+      {
+        "name": "CNA",
+        "logo": "https://i.imgur.com/awIDugE.png",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/fnxhd2/newsasia_hls.smil/chunklist.m3u8"
+      },
+      {
+        "name": "CNBC",
+        "logo": "https://i.ibb.co/h7xsfby/cnbc.png",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/fnxsd1/cnbc_hls.smil/chunklist.m3u8"
+      },
+      {
+        "name": "Deutsche Welle English",
+        "logo": "https://i.imgur.com/A1xzjOI.png",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/fnxhd2/dwenglish_hls.smil/chunklist.m3u8"
+      },
+      {
+        "name": "France 24 English",
+        "logo": "https://i.imgur.com/no9Mv3X.png",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/fnxhd2/france24_hls.smil/chunklist.m3u8"
+      },
+      {
+        "name": "France 24 French",
+        "logo": "https://i.imgur.com/no9Mv3X.png",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8"
+      },
+      {
+        "name": "Sky News",
+        "logo": "https://i.imgur.com/jP0rB8j.png",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://linear417-gb-hls3-prd-ak.cdn.skycdp.com/100e/Content/HLS_004_1080_30/Live/channel(skynews)/index_mob.m3u8"
+      },
+      {
+        "name": "TV5Monde ASIE",
+        "logo": "https://i.imgur.com/FRsRXRR.png",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/fnxhd2/tv5_hls.smil/chunklist.m3u8"
+      },
+      {
+        "name": "NHK WORLD JAPAN",
+        "logo": "https://i.imgur.com/Et3vExm.png",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/fnxhd2/nhkworld_vhls.smil/chunklist_b5000000.m3u8"
+      },
+      {
+        "name": "Arirang",
+        "logo": "https://i.ibb.co/nbzwz4w/arirang.jpg",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/fnxhd2/arirang_hls.smil/chunklist.m3u8"
+      },
+      {
+        "name": "KBS World",
+        "logo": "https://i.imgur.com/vylHBC8.png",
+        "group": "Quốc tế",
+        "source": "https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u",
+        "url": "https://live.fptplay53.net/epzhd2/kbs_hls.smil/chunklist.m3u8"
+      }
+    ],
     "General": [
       {
         "name": "3HD (576p)",
@@ -482,15 +1424,6 @@
         "group": "Religious",
         "source": "https://iptv-org.github.io/iptv/countries/th.m3u",
         "url": "https://vdo.plathong.net/tvmuslim/tvmuslim/playlist.m3u8"
-      }
-    ],
-    "Animation;Kids": [
-      {
-        "name": "Cartoon Network Asia Thailand",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/th.m3u",
-        "url": "http://103.148.210.190:8000/play/a14r"
       }
     ],
     "Series": [
