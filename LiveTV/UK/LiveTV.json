@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27 10:09:02",
+  "date": "2026-12-28 10:31:36",
   "channels": {
     "Series": [
       {
@@ -236,13 +236,6 @@
         "url": "https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8"
       },
       {
-        "name": "LuaLua TV (1080p)",
-        "logo": "https://i.imgur.com/Xoeeogw.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8"
-      },
-      {
         "name": "NBC News NOW (1080p)",
         "logo": "https://i.imgur.com/JZt2qh5.png",
         "group": "News",
@@ -320,6 +313,13 @@
         "group": "Religious",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
         "url": "https://ibc.massstream.net/IBC2/index.m3u8"
+      },
+      {
+        "name": "Imam Hussein TV 3 (1080p)",
+        "logo": "https://i.imgur.com/emQRHQZ.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "http://en.imamhossaintv.com/live/ih3.m3u8"
       },
       {
         "name": "Islam Channel (576p) [Not 24/7]",
@@ -976,18 +976,18 @@
         "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/iptv_hd_abr_v1.mpd"
       },
       {
-        "name": "BBC Three (720p) [Geo-blocked]",
+        "name": "BBC Three (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/BBC_Three_2022.svg/960px-BBC_Three_2022.svg.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/iptv_hd_abr_v1.mpd"
+        "url": "http://85.237.89.70:9590/uk-s/BBC-Three-HD/index.m3u8"
       },
       {
-        "name": "BBC Two HD (720p)",
+        "name": "BBC Two HD (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/960px-BBC_Two_logo_2021.svg.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8"
+        "url": "http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8"
       },
       {
         "name": "BBC Two Northern Ireland (540p) [Geo-blocked]",
@@ -1030,13 +1030,6 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
         "url": "https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8"
-      },
-      {
-        "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"General\",Eurochannel",
-        "logo": "https://i.imgur.com/yXAtmI6.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "http://45.186.240.164:9000/stream/54/index.m3u8"
       },
       {
         "name": "Hala London (1080p)",
@@ -1116,6 +1109,13 @@
         "group": "Lifestyle",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
         "url": "https://all3media-soreal-1-gb.samsung.wurl.tv/playlist.m3u8"
+      },
+      {
+        "name": "TLC (United Kingdom) (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
+        "group": "Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "http://94.130.33.171:8089/37/index.m3u8"
       }
     ],
     "Animation;Kids;Series": [
@@ -1168,21 +1168,7 @@
         "logo": "https://i.imgur.com/auecTS3.png",
         "group": "Kids",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/moonbug_kids/index.m3u8"
-      },
-      {
-        "name": "Nick Jr. (United Kingdom) (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr/index.m3u8"
-      },
-      {
-        "name": "Nick Jr. Too (540p)",
-        "logo": "https://i.imgur.com/Fa9Nqt9.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr_too/index.m3u8"
+        "url": "https://moonbug-rokuus.amagi.tv/playlist.m3u8"
       },
       {
         "name": "Nickelodeon (United Kingdom) (1080p)",
@@ -1215,11 +1201,11 @@
     ],
     "Culture;Documentary": [
       {
-        "name": "BBC Four (720p) [Not 24/7]",
+        "name": "BBC Four (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png",
         "group": "Culture;Documentary",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8"
+        "url": "http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8"
       }
     ],
     "Undefined": [
@@ -1582,6 +1568,13 @@
         "group": "Comedy",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
         "url": "https://jmp2.uk/plu-66276091cee0d900085fe053.m3u8"
+      },
+      {
+        "name": "U&Dave (1080p)",
+        "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2306.png",
+        "group": "Comedy",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8"
       }
     ],
     "Sports": [
@@ -1788,6 +1781,13 @@
         "group": "Outdoor",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
         "url": "https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8"
+      },
+      {
+        "name": "U&Eden (1080p)",
+        "logo": "https://i.imgur.com/K1GKUug.png",
+        "group": "Outdoor",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8"
       }
     ],
     "Comedy;Kids": [
