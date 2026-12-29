@@ -36,9 +36,9 @@
     "img": "https://i.imgur.com/svPXoAP.png"
   },
   {
-    "name": "ARY News",
+    "name": "ARY News (480p)",
     "type": "News",
-    "url": "https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8",
+    "url": "https://live.msnetworks.net/ary-news/master.m3u8",
     "img": "https://i.imgur.com/R4KtTbJ.jpg"
   },
   {
@@ -54,10 +54,16 @@
     "img": "https://i.imgur.com/U5BdY2g.png"
   },
   {
-    "name": "Dunya News (720p) [Not 24/7]",
+    "name": "Dunya News (720p)",
     "type": "News",
-    "url": "https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8",
+    "url": "https://live.msnetworks.net/dunya-news/master.m3u8",
     "img": "https://i.imgur.com/1PbtW0y.png"
+  },
+  {
+    "name": "Geo News (720p)",
+    "type": "News",
+    "url": "https://live.msnetworks.net/geo-news/master.m3u8",
+    "img": "https://i.imgur.com/Op4EsaB.png"
   },
   {
     "name": "KTN News (360p)",
@@ -96,6 +102,12 @@
     "img": "https://i.imgur.com/ivrRYMk.png"
   },
   {
+    "name": "PTV News (720p)",
+    "type": "News",
+    "url": "https://live.msnetworks.net/ptv-news/master.m3u8",
+    "img": "https://i.imgur.com/Fpn8VU7.png"
+  },
+  {
     "name": "Sky News Urdu (720p)",
     "type": "News",
     "url": "https://lbgo.bozztv.com/ssh101/ssh101/skynews/playlist.m3u8",
@@ -132,6 +144,42 @@
     "img": "https://i.imgur.com/KHuKQQL.png"
   },
   {
+    "name": "A Sports (720p)",
+    "type": "Sports",
+    "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+    "img": "https://i.imgur.com/EVJuFRs.png"
+  },
+  {
+    "name": "M Sports (1080p)",
+    "type": "Sports",
+    "url": "https://cdn.rabta.stream/M-Sports/index.m3u8",
+    "img": "https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png"
+  },
+  {
+    "name": "One Golf (720p)",
+    "type": "Sports",
+    "url": "http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8",
+    "img": "https://i.imgur.com/7JhaEW5.png"
+  },
+  {
+    "name": "PK Sports (720p)",
+    "type": "Sports",
+    "url": "https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8",
+    "img": "https://i.imgur.com/qtbSnrY.png"
+  },
+  {
+    "name": "PTV Sports (720p)",
+    "type": "Sports",
+    "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+    "img": "https://i.imgur.com/CPm6GHA.png"
+  },
+  {
+    "name": "Ten Sports Pakistan (720p)",
+    "type": "Sports",
+    "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+    "img": "https://i.imgur.com/7qS6TcE.png"
+  },
+  {
     "name": "A-Plus TV",
     "type": "Entertainment",
     "url": "https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8",
@@ -142,6 +190,12 @@
     "type": "Entertainment",
     "url": "https://ml-pull-dvc-myco.io:2096/AAJ_ENTERTAINMENT/index.m3u8",
     "img": "https://i.imgur.com/WK5Cqap.png"
+  },
+  {
+    "name": "AVT Khyber (720p)",
+    "type": "Entertainment",
+    "url": "https://live.msnetworks.net/avy-khyber/master.m3u8",
+    "img": "https://i.imgur.com/FqkABWT.png"
   },
   {
     "name": "Bol Entertainment HD (720p)",
@@ -160,6 +214,12 @@
     "type": "Entertainment",
     "url": "https://falak.rst.ae/index.m3u8",
     "img": "https://i.imgur.com/2TqlNsI.png"
+  },
+  {
+    "name": "Hum Sitaray (480p)",
+    "type": "Entertainment",
+    "url": "https://live.msnetworks.net/hum-sitaray/master.m3u8",
+    "img": "https://i.imgur.com/D0A0eUJ.png"
   },
   {
     "name": "Hum TV (720p)",
@@ -246,7 +306,7 @@
     "img": "https://i.imgur.com/QSaZPJ4.png"
   },
   {
-    "name": "Imam Hussein TV 4 (1080p)",
+    "name": "Imam Hussein TV4 Urdu (1080p)",
     "type": "Religious",
     "url": "http://ur.imamhossaintv.com/live/ih4.m3u8",
     "img": "https://i.imgur.com/0UYcylY.png"
@@ -312,6 +372,18 @@
     "img": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Jeremiah%20TV.jpeg"
   },
   {
+    "name": "Kay2 HD (720p)",
+    "type": "General",
+    "url": "https://live.msnetworks.net/kay-2/master.m3u8",
+    "img": "https://i.imgur.com/CRKk0iP.png"
+  },
+  {
+    "name": "PTV Global (720p)",
+    "type": "General",
+    "url": "https://live.msnetworks.net/ptv-global/master.m3u8",
+    "img": "https://i.imgur.com/CWFI3wg.png"
+  },
+  {
     "name": "Cartoon Network (Pakistan)",
     "type": "Animation;Kids",
     "url": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8",
@@ -360,30 +432,6 @@
     "img": "https://i.imgur.com/NX3vvAX.png"
   },
   {
-    "name": "M Sports (1080p)",
-    "type": "Sports",
-    "url": "https://cdn.rabta.stream/M-Sports/index.m3u8",
-    "img": "https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png"
-  },
-  {
-    "name": "One Golf (720p)",
-    "type": "Sports",
-    "url": "http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8",
-    "img": "https://i.imgur.com/7JhaEW5.png"
-  },
-  {
-    "name": "PK Sports (720p)",
-    "type": "Sports",
-    "url": "https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8",
-    "img": "https://i.imgur.com/qtbSnrY.png"
-  },
-  {
-    "name": "Ten Sports Pakistan",
-    "type": "Sports",
-    "url": "http://121.91.61.106:8000/play/a04h/index.m3u8",
-    "img": "https://i.imgur.com/7qS6TcE.png"
-  },
-  {
     "name": "Masala TV",
     "type": "Cooking",
     "url": "https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8",
@@ -414,9 +462,9 @@
     "img": "https://i.imgur.com/T9fIdLs.png"
   },
   {
-    "name": "PTV Home",
+    "name": "PTV Home (720p)",
     "type": "Undefined",
-    "url": "http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62",
+    "url": "https://live.msnetworks.net/ptv-home/master.m3u8",
     "img": "https://i.imgur.com/O1Bavlz.png"
   },
   {

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28 10:19:48",
+  "date": "2026-12-29 11:26:34",
   "channels": {
     "News": [
       {
@@ -45,11 +45,11 @@
         "url": "https://cdn23lhr.tamashaweb.com:8087/jazzauth/PNN-abr/live/vsat-84H/chunks.m3u8"
       },
       {
-        "name": "ARY News",
+        "name": "ARY News (480p)",
         "logo": "https://i.imgur.com/R4KtTbJ.jpg",
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
-        "url": "https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8"
+        "url": "https://live.msnetworks.net/ary-news/master.m3u8"
       },
       {
         "name": "Capital TV",
@@ -66,11 +66,18 @@
         "url": "http://163.61.227.29:8000/play/a02r/index.m3u8"
       },
       {
-        "name": "Dunya News (720p) [Not 24/7]",
+        "name": "Dunya News (720p)",
         "logo": "https://i.imgur.com/1PbtW0y.png",
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
-        "url": "https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8"
+        "url": "https://live.msnetworks.net/dunya-news/master.m3u8"
+      },
+      {
+        "name": "Geo News (720p)",
+        "logo": "https://i.imgur.com/Op4EsaB.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
+        "url": "https://live.msnetworks.net/geo-news/master.m3u8"
       },
       {
         "name": "KTN News (360p)",
@@ -113,6 +120,13 @@
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
         "url": "https://vodzong.mjunoon.tv:8087/streamtest/NEWS1-128/playlist.m3u8"
+      },
+      {
+        "name": "PTV News (720p)",
+        "logo": "https://i.imgur.com/Fpn8VU7.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
+        "url": "https://live.msnetworks.net/ptv-news/master.m3u8"
       },
       {
         "name": "Sky News Urdu (720p)",
@@ -159,6 +173,50 @@
         "url": "https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8"
       }
     ],
+    "Sports": [
+      {
+        "name": "A Sports (720p)",
+        "logo": "https://i.imgur.com/EVJuFRs.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
+        "url": "https://live.msnetworks.net/a-sports/master.m3u8"
+      },
+      {
+        "name": "M Sports (1080p)",
+        "logo": "https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
+        "url": "https://cdn.rabta.stream/M-Sports/index.m3u8"
+      },
+      {
+        "name": "One Golf (720p)",
+        "logo": "https://i.imgur.com/7JhaEW5.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
+        "url": "http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8"
+      },
+      {
+        "name": "PK Sports (720p)",
+        "logo": "https://i.imgur.com/qtbSnrY.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
+        "url": "https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8"
+      },
+      {
+        "name": "PTV Sports (720p)",
+        "logo": "https://i.imgur.com/CPm6GHA.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
+        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+      },
+      {
+        "name": "Ten Sports Pakistan (720p)",
+        "logo": "https://i.imgur.com/7qS6TcE.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
+        "url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+      }
+    ],
     "Entertainment": [
       {
         "name": "A-Plus TV",
@@ -173,6 +231,13 @@
         "group": "Entertainment",
         "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
         "url": "https://ml-pull-dvc-myco.io:2096/AAJ_ENTERTAINMENT/index.m3u8"
+      },
+      {
+        "name": "AVT Khyber (720p)",
+        "logo": "https://i.imgur.com/FqkABWT.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
+        "url": "https://live.msnetworks.net/avy-khyber/master.m3u8"
       },
       {
         "name": "Bol Entertainment HD (720p)",
@@ -194,6 +259,13 @@
         "group": "Entertainment",
         "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
         "url": "https://falak.rst.ae/index.m3u8"
+      },
+      {
+        "name": "Hum Sitaray (480p)",
+        "logo": "https://i.imgur.com/D0A0eUJ.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
+        "url": "https://live.msnetworks.net/hum-sitaray/master.m3u8"
       },
       {
         "name": "Hum TV (720p)",
@@ -296,7 +368,7 @@
         "url": "https://livecdn.live247stream.com/grace/tv/playlist.m3u8"
       },
       {
-        "name": "Imam Hussein TV 4 (1080p)",
+        "name": "Imam Hussein TV4 Urdu (1080p)",
         "logo": "https://i.imgur.com/0UYcylY.png",
         "group": "Religious",
         "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
@@ -373,6 +445,20 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
         "url": "https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8"
+      },
+      {
+        "name": "Kay2 HD (720p)",
+        "logo": "https://i.imgur.com/CRKk0iP.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
+        "url": "https://live.msnetworks.net/kay-2/master.m3u8"
+      },
+      {
+        "name": "PTV Global (720p)",
+        "logo": "https://i.imgur.com/CWFI3wg.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
+        "url": "https://live.msnetworks.net/ptv-global/master.m3u8"
       }
     ],
     "Animation;Kids": [
@@ -441,36 +527,6 @@
         "url": "https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8"
       }
     ],
-    "Sports": [
-      {
-        "name": "M Sports (1080p)",
-        "logo": "https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
-        "url": "https://cdn.rabta.stream/M-Sports/index.m3u8"
-      },
-      {
-        "name": "One Golf (720p)",
-        "logo": "https://i.imgur.com/7JhaEW5.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
-        "url": "http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8"
-      },
-      {
-        "name": "PK Sports (720p)",
-        "logo": "https://i.imgur.com/qtbSnrY.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
-        "url": "https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8"
-      },
-      {
-        "name": "Ten Sports Pakistan",
-        "logo": "https://i.imgur.com/7qS6TcE.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
-        "url": "http://121.91.61.106:8000/play/a04h/index.m3u8"
-      }
-    ],
     "Cooking": [
       {
         "name": "Masala TV",
@@ -512,11 +568,11 @@
         "url": "https://livecdn.live247stream.com/praise/tv/playlist.m3u8"
       },
       {
-        "name": "PTV Home",
+        "name": "PTV Home (720p)",
         "logo": "https://i.imgur.com/O1Bavlz.png",
         "group": "Undefined",
         "source": "https://iptv-org.github.io/iptv/countries/pk.m3u",
-        "url": "http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62"
+        "url": "https://live.msnetworks.net/ptv-home/master.m3u8"
       },
       {
         "name": "Samaa TV (576p)",
