@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28 10:31:36",
+  "date": "2026-12-29 11:39:44",
   "channels": {
     "Series": [
       {
@@ -315,7 +315,7 @@
         "url": "https://ibc.massstream.net/IBC2/index.m3u8"
       },
       {
-        "name": "Imam Hussein TV 3 (1080p)",
+        "name": "Imam Hussein TV3 English (1080p)",
         "logo": "https://i.imgur.com/emQRHQZ.png",
         "group": "Religious",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
@@ -497,6 +497,13 @@
         "group": "Entertainment",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
         "url": "http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8"
+      },
+      {
+        "name": "E4 (1080p)",
+        "logo": "https://i.imgur.com/22MfjF4.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "http://85.237.89.70:9590/uk-s/E4/index.m3u8"
       },
       {
         "name": "Geordie Shore (Germany) GB",
@@ -1018,11 +1025,18 @@
         "url": "https://5caf24a595d94.streamlock.net:1937/pvyugfkzkc/pvyugfkzkc/playlist.m3u8"
       },
       {
-        "name": "Channel 4 (United Kingdom) (576p)",
+        "name": "Channel 4 (United Kingdom) (1080p)",
         "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1621.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8"
+        "url": "http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8"
+      },
+      {
+        "name": "Channel 5 (United Kingdom) (1080p)",
+        "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1800.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8"
       },
       {
         "name": "Deen TV (576p)",
@@ -1079,6 +1093,85 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
         "url": "https://5a0e89631aa14.streamlock.net/live/LatestTelevision/playlist.m3u8"
+      }
+    ],
+    "Movies": [
+      {
+        "name": "AMC Europe (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8"
+      },
+      {
+        "name": "GREAT! movies (1080p)",
+        "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3709.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8"
+      },
+      {
+        "name": "GREAT! romance (1080p)",
+        "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3643.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8"
+      },
+      {
+        "name": "MovieSphere UK (1080p)",
+        "logo": "https://i.imgur.com/h1ejU90.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "MyTime Movie Network (United Kingdom) (1080p)",
+        "logo": "https://i.imgur.com/pw4NZK1.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "https://appletree-mytimeuk-rakuten.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "Nolly Africa (1080p)",
+        "logo": "https://i.imgur.com/IxtGpti.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "https://amg02784-amg02784c2-amgplt0002.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02784-amg02784c2-amgplt0002/playlist.m3u8"
+      },
+      {
+        "name": "Pluto TV Cult Films (Germany)",
+        "logo": "https://images.pluto.tv/channels/5c5c31f2f21b553c1f673fb0/colorLogoPNG.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "https://jmp2.uk/plu-5c5c31f2f21b553c1f673fb0.m3u8"
+      },
+      {
+        "name": "Pluto TV Family Movie Club",
+        "logo": "https://images.pluto.tv/channels/5dc3fc6b9133f500099c7d98/colorLogoPNG.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "https://jmp2.uk/plu-5dc3fc6b9133f500099c7d98.m3u8"
+      },
+      {
+        "name": "Pluto TV Fantasy & Horror",
+        "logo": "https://images.pluto.tv/channels/685041d936c9361b1921c26c/colorLogoPNG_1753696741486.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "https://jmp2.uk/plu-685041d936c9361b1921c26c.m3u8"
+      },
+      {
+        "name": "Pluto TV Movies GB",
+        "logo": "https://images.pluto.tv/channels/5c5c3b948002db3c3e0b262e/colorLogoPNG.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "https://jmp2.uk/plu-5ad8d3a31b95267e225e4e09.m3u8"
+      },
+      {
+        "name": "wedotv Movies UK (1080p) [Geo-blocked]",
+        "logo": "https://i.imgur.com/GYw6dpI.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8"
       }
     ],
     "Lifestyle": [
@@ -1406,6 +1499,13 @@
         "url": "https://amg01753-narrativeentert-popkids-lggb-xyy5k.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-popkids-lggb/playlist.m3u8"
       },
       {
+        "name": "Really (576p)",
+        "logo": "https://i.imgur.com/lY5sFgo.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "http://94.130.33.171:8089/55/index.m3u8"
+      },
+      {
         "name": "RugbyPass TV (720p)",
         "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
         "group": "Undefined",
@@ -1425,6 +1525,13 @@
         "group": "Undefined",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
         "url": "https://mumt06.tangotv.in/qYyB8fXVSANGATTV/index.m3u8"
+      },
+      {
+        "name": "Sky Mix (1080p)",
+        "logo": "https://i.imgur.com/hHEz5rq.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "http://94.130.33.171:8089/43/index.m3u8"
       },
       {
         "name": "Spark TV (United Kingdom) (1080p)",
@@ -1700,78 +1807,6 @@
         "group": "Shop",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
         "url": "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8"
-      }
-    ],
-    "Movies": [
-      {
-        "name": "GREAT! movies (1080p)",
-        "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3709.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8"
-      },
-      {
-        "name": "GREAT! romance (1080p)",
-        "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3643.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8"
-      },
-      {
-        "name": "MovieSphere UK (1080p)",
-        "logo": "https://i.imgur.com/h1ejU90.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8"
-      },
-      {
-        "name": "MyTime Movie Network (United Kingdom) (1080p)",
-        "logo": "https://i.imgur.com/pw4NZK1.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "https://appletree-mytimeuk-rakuten.amagi.tv/playlist.m3u8"
-      },
-      {
-        "name": "Nolly Africa (1080p)",
-        "logo": "https://i.imgur.com/IxtGpti.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "https://amg02784-amg02784c2-amgplt0002.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02784-amg02784c2-amgplt0002/playlist.m3u8"
-      },
-      {
-        "name": "Pluto TV Cult Films (Germany)",
-        "logo": "https://images.pluto.tv/channels/5c5c31f2f21b553c1f673fb0/colorLogoPNG.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "https://jmp2.uk/plu-5c5c31f2f21b553c1f673fb0.m3u8"
-      },
-      {
-        "name": "Pluto TV Family Movie Club",
-        "logo": "https://images.pluto.tv/channels/5dc3fc6b9133f500099c7d98/colorLogoPNG.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "https://jmp2.uk/plu-5dc3fc6b9133f500099c7d98.m3u8"
-      },
-      {
-        "name": "Pluto TV Fantasy & Horror",
-        "logo": "https://images.pluto.tv/channels/685041d936c9361b1921c26c/colorLogoPNG_1753696741486.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "https://jmp2.uk/plu-685041d936c9361b1921c26c.m3u8"
-      },
-      {
-        "name": "Pluto TV Movies GB",
-        "logo": "https://images.pluto.tv/channels/5c5c3b948002db3c3e0b262e/colorLogoPNG.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "https://jmp2.uk/plu-5ad8d3a31b95267e225e4e09.m3u8"
-      },
-      {
-        "name": "wedotv Movies UK (1080p) [Geo-blocked]",
-        "logo": "https://i.imgur.com/GYw6dpI.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8"
       }
     ],
     "Outdoor": [
