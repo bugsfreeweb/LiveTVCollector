@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28 10:36:52",
+  "date": "2026-12-29 11:43:50",
   "channels": {
     "news": [
       {
@@ -312,7 +312,7 @@
       },
       {
         "name": "Reuters TV HD",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/0/09/Reuters_TV_logo.png",
+        "logo": "https://pbs.twimg.com/profile_images/877583804646293504/OoLaxJyw_400x400.jpg",
         "group": "news",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8"
@@ -499,7 +499,7 @@
         "logo": "https://picserve.netplus.ch/channels/m6hd.png",
         "group": "generalist",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8"
+        "url": "https://viamotionhsi.netplus.ch/live/eds/m6hd/browser-HLS8/m6hd.m3u8"
       },
       {
         "name": "France3 HD",
@@ -1377,13 +1377,6 @@
         "url": "https://viamotionhsi.netplus.ch/live/eds/france3hd/browser-HLS8/france3hd.m3u8"
       },
       {
-        "name": "M6 CH HD",
-        "logo": "https://picserve.netplus.ch/channels/m6hd.png",
-        "group": "generalist",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/m6hd/browser-HLS8/m6hd.m3u8"
-      },
-      {
         "name": "TMC HD",
         "logo": "https://picserve.netplus.ch/channels/tmc.png",
         "group": "generalist",
@@ -1610,13 +1603,6 @@
         "url": "https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8"
       },
       {
-        "name": "MATELE HD",
-        "logo": "https://matele.tv/wp-content/uploads/2022/04/LOGO-MATELE-2021-HD-200DPI-FOND-277x156.png",
-        "group": "regional",
-        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/chunklist.m3u8"
-      },
-      {
         "name": "Reggio TV HD",
         "logo": "https://is4-ssl.mzstatic.com/image/thumb/Purple116/v4/ba/6a/6b/ba6a6be6-927e-f691-104a-20373b9d52c0/AppIcon-0-0-1x_U007emarketing-0-0-0-5-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/460x0w.webp",
         "group": "regional",
@@ -1758,7 +1744,7 @@
         "logo": "https://picserve.netplus.ch/channels/film4.png",
         "group": "movie",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/film_4/index.m3u8"
+        "url": "https://viamotionhsi.netplus.ch/live/eds/film4/browser-HLS8/film4.m3u8"
       },
       {
         "name": "star ES HD",
@@ -1892,13 +1878,6 @@
         "group": "movie",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027"
-      },
-      {
-        "name": "FILM4",
-        "logo": "https://picserve.netplus.ch/channels/film4.png",
-        "group": "movie",
-        "source": "https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8",
-        "url": "https://viamotionhsi.netplus.ch/live/eds/film4/browser-HLS8/film4.m3u8"
       }
     ],
     "documentary": [
@@ -2700,34 +2679,6 @@
         "group": "music",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://madrasfmtv.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8"
-      },
-      {
-        "name": "that's 70s",
-        "logo": "https://i.postimg.cc/xdWDWzXr/now70s.png",
-        "group": "music",
-        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://lightning-now70s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now70s-rakuten/CDN/playlist.m3u8"
-      },
-      {
-        "name": "that's 80s",
-        "logo": "https://i.postimg.cc/63nJwpZ8/now80s.png",
-        "group": "music",
-        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://lightning-now80s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now80s-rakuten/CDN/playlist.m3u8"
-      },
-      {
-        "name": "that's ROCK",
-        "logo": "https://i.postimg.cc/gjHCXtNd/nowrock.png",
-        "group": "music",
-        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://lightning-now90s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now90s-rakuten/CDN/playlist.m3u8"
-      },
-      {
-        "name": "that's 00s",
-        "logo": "https://i.postimg.cc/gjHCXtNd/now00.png",
-        "group": "music",
-        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist.m3u8"
       },
       {
         "name": "Totalmusic 2000s",
