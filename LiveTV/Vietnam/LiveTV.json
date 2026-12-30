@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29 12:09:12",
+  "date": "2026-12-30 11:14:04",
   "channels": {
     "Uncategorized": [
       {
@@ -978,13 +978,6 @@
         "url": "https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8"
       },
       {
-        "name": "Ha Tinh TV (720p)",
-        "logo": "https://i.imgur.com/4yIgKKx.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://cohauw9bgpvod.vcdn.cloud/httv1/index.m3u8"
-      },
-      {
         "name": "HanoiTV1 (720p)",
         "logo": "https://i.imgur.com/Je3K25E.png",
         "group": "General",
@@ -999,11 +992,11 @@
         "url": "https://freem3u.xyz/api/live/play.m3u8?vid=190"
       },
       {
-        "name": "HTV7 (1080p)",
+        "name": "HTV7 (720p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c0/HTV7_logo.webp",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=193"
+        "url": "https://dethich.pw/htv7/index.m3u8"
       },
       {
         "name": "Hung Yen TV (480p)",
@@ -1068,7 +1061,7 @@
         "logo": "https://static.wikia.nocookie.net/logos/images/1/1a/ANTV_2023.png/revision/latest/scale-to-width-down/512?path-prefix=vi",
         "group": "Undefined",
         "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=20"
+        "url": "https://liveh12.vtvprime.vn/hls/ANNINHTV/index.m3u8"
       },
       {
         "name": "Binh Thuan TV (720p)",
@@ -1106,32 +1099,11 @@
         "url": "https://dethich.pw/dongnai3/index.m3u8"
       },
       {
-        "name": "HiTV",
-        "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/HiTV.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=32"
-      },
-      {
-        "name": "ON Trending TV (1080p)",
-        "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab17%20-%20ON%20Trending%20TV.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=186"
-      },
-      {
         "name": "QPVN HD (1080p)",
         "logo": "https://i.imgur.com/GQO7UNu.png",
         "group": "Undefined",
         "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
         "url": "https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8"
-      },
-      {
-        "name": "Quang Nam TV",
-        "logo": "https://i.imgur.com/uWiOoVg.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=80"
       },
       {
         "name": "Quang Ngai TV (1080p)",
@@ -1337,15 +1309,6 @@
         "url": "https://dethich.pw/vtv10/index.m3u8"
       }
     ],
-    "Cooking": [
-      {
-        "name": "Asian Food Network Vietnam (1080p)",
-        "logo": "https://i.imgur.com/pux6WN8.png",
-        "group": "Cooking",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=215"
-      }
-    ],
     "Movies;Series": [
       {
         "name": "AXN Asia Vietnam (720p)",
@@ -1390,13 +1353,6 @@
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
         "url": "http://antm.dynu.net:14285/rtp/232.84.1.19:8088"
-      },
-      {
-        "name": "ON Movies (720p)",
-        "logo": "https://i.ibb.co/fdbgvtT8/IMG-2523.webp",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=181"
       }
     ],
     "Education;Science": [
@@ -1431,13 +1387,6 @@
         "group": "Kids",
         "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
         "url": "http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8?AdaptiveType=HLS"
-      },
-      {
-        "name": "ON Kids (720p)",
-        "logo": "https://i.ibb.co/RGsg8XfM/IMG-2512.webp",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=179"
       }
     ],
     "Education": [
@@ -1449,27 +1398,27 @@
         "url": "https://vmttv.dpdns.org/tv360?id=davinci-hd"
       },
       {
-        "name": "HTV4 (1080p)",
+        "name": "HTV4 (720p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/HTV4_logo.webp/960px-HTV4_logo.webp.png",
         "group": "Education",
         "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9"
+        "url": "https://dethich.pw/htv4/index.m3u8"
       }
     ],
     "General;News": [
       {
-        "name": "Dong Nai TV 1 (1080p)",
+        "name": "Dong Nai TV 1 (720p)",
         "logo": "https://i.imgur.com/oQyioVa.png",
         "group": "General;News",
         "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=53"
+        "url": "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8"
       },
       {
-        "name": "HTV9 (1080p)",
+        "name": "HTV9 (720p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bf/HTV9_logo.webp",
         "group": "General;News",
         "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=194"
+        "url": "https://dethich.pw/htv9/index.m3u8"
       },
       {
         "name": "Vinh Long TV 1 (720p)",
@@ -1481,11 +1430,11 @@
     ],
     "Entertainment;Sports": [
       {
-        "name": "Dong Nai TV 2 (1080p)",
+        "name": "Dong Nai TV 2 (720p)",
         "logo": "https://i.imgur.com/tNKPSkO.png",
         "group": "Entertainment;Sports",
         "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=255"
+        "url": "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8"
       },
       {
         "name": "ON Sports+ (720p)",
@@ -1497,29 +1446,20 @@
     ],
     "Entertainment;General": [
       {
-        "name": "HTV2 (1080p)",
+        "name": "HTV2 (720p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d2/HTV2_-_Vie_Channel.png",
         "group": "Entertainment;General",
         "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=191"
+        "url": "https://dethich.pw/htv2/index.m3u8"
       }
     ],
     "Entertainment;General;Series": [
       {
-        "name": "HTV3 (1080p)",
+        "name": "HTV3 (720p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/6/65/HTV3-2018.png",
         "group": "Entertainment;General;Series",
         "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=192"
-      }
-    ],
-    "Culture": [
-      {
-        "name": "HTV5 (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c3/HTV5_Bchannel.png",
-        "group": "Culture",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=151"
+        "url": "https://dethich.pw/htv3/index.m3u8"
       }
     ],
     "Sports": [
@@ -1529,13 +1469,6 @@
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
         "url": "https://dethich.pw/htvthethao/index.m3u8"
-      },
-      {
-        "name": "ON Golf (1080p)",
-        "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Golf.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://vmttv.dpdns.org/tv360?id=vtvcab-23-golf-channel"
       },
       {
         "name": "ON Sports HD (720p)",
@@ -1561,61 +1494,6 @@
         "url": "https://dethich.pw/htvcgiadinh/index.m3u8"
       }
     ],
-    "Entertainment": [
-      {
-        "name": "HTVC Plus (1080p)",
-        "logo": "https://i.ibb.co/BVckCtnc/IMG-2902.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=132"
-      },
-      {
-        "name": "ON E Channel (1080p)",
-        "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab5%20-%20ON%20E%20Channel.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=182"
-      },
-      {
-        "name": "ON Vie Dramas (1080i)",
-        "logo": "https://i.ibb.co/VptvgFVx/IMG-2530.webp",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=177"
-      },
-      {
-        "name": "ON Vie Giai Tri (1080p)",
-        "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab1%20-%20ON%20Vie%20GI%E1%BA%A2I%20TR%C3%8D.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=180"
-      }
-    ],
-    "Culture;Entertainment": [
-      {
-        "name": "HTVC Pure Vietnamese (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/vi/8/8c/HTVC_thuanviet.png",
-        "group": "Culture;Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=13"
-      },
-      {
-        "name": "Vinh Long TV 2 (1080p)",
-        "logo": "https://i.imgur.com/iluoazf.png",
-        "group": "Culture;Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://1011154949.vnns.net/CDN-FPT02/THVL2-HD-1080p/playlist.m3u8"
-      }
-    ],
-    "Lifestyle;Travel": [
-      {
-        "name": "HTVC Travel and Life (1080p)",
-        "logo": "https://i.ibb.co/wrLsstBH/IMG-2901.jpg",
-        "group": "Lifestyle;Travel",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=133"
-      }
-    ],
     "Lifestyle": [
       {
         "name": "HTVC Women (720p)",
@@ -1623,27 +1501,6 @@
         "group": "Lifestyle",
         "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
         "url": "https://dethich.pw/htvcphunu/index.m3u8"
-      },
-      {
-        "name": "ON Life (720p)",
-        "logo": "https://i.ibb.co/XxtcgQQv/IMG-2513.webp",
-        "group": "Lifestyle",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=188"
-      },
-      {
-        "name": "ON O2TV (1080p)",
-        "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab7%20-%20ON%20O2TV.png",
-        "group": "Lifestyle",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=136"
-      },
-      {
-        "name": "ON Style TV (1080p)",
-        "logo": "https://i.ibb.co/JFw65Mtk/IMG-2529.webp",
-        "group": "Lifestyle",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=184"
       }
     ],
     "Shop": [
@@ -1683,63 +1540,31 @@
         "group": "Music",
         "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
         "url": "http://antm.dynu.net:14285/rtp/232.84.3.144:9588"
+      }
+    ],
+    "Entertainment": [
+      {
+        "name": "ON Vie Dramas (1080p)",
+        "logo": "https://i.ibb.co/VptvgFVx/IMG-2530.webp",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
+        "url": "https://tv.vietanhtv.top/vieon/vieon.php?id=vie-dramas-hd"
       },
       {
-        "name": "ON Music (1080p)",
-        "logo": "https://i.ibb.co/DHk2gv86/IMG-2524.webp",
-        "group": "Music",
+        "name": "ON Vie Giai Tri (1080i)",
+        "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab1%20-%20ON%20Vie%20GI%E1%BA%A2I%20TR%C3%8D.png",
+        "group": "Entertainment",
         "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=185"
+        "url": "https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd"
       }
     ],
-    "Series": [
+    "Culture;Entertainment": [
       {
-        "name": "ON Cine",
-        "logo": "https://i.ibb.co/Jw0J5fnW/IMG-2509.png",
-        "group": "Series",
+        "name": "Vinh Long TV 2 (1080p)",
+        "logo": "https://i.imgur.com/iluoazf.png",
+        "group": "Culture;Entertainment",
         "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=176"
-      },
-      {
-        "name": "ON Phim Viet (1080p)",
-        "logo": "https://i.ibb.co/Swvp1vwM/IMG-2525.jpg",
-        "group": "Series",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://vmttv.dpdns.org/tv360?id=175"
-      }
-    ],
-    "Business;Entertainment": [
-      {
-        "name": "ON Info TV (1080p)",
-        "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab9%20-%20ON%20Info%20TV.png",
-        "group": "Business;Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=189"
-      }
-    ],
-    "Entertainment;Family": [
-      {
-        "name": "ON VFamily (480p)",
-        "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab20%20-%20ON%20VFamily.png",
-        "group": "Entertainment;Family",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://vmttv.dpdns.org/tv360?id=187"
-      },
-      {
-        "name": "YouTV",
-        "logo": "https://i.imgur.com/H8is0Qt.png",
-        "group": "Entertainment;Family",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=31"
-      }
-    ],
-    "Outdoor": [
-      {
-        "name": "Outdoor Channel Vietnam (1080p)",
-        "logo": "https://i.imgur.com/Kh4MWaY.png",
-        "group": "Outdoor",
-        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=216"
+        "url": "https://1011154949.vnns.net/CDN-FPT02/THVL2-HD-1080p/playlist.m3u8"
       }
     ],
     "Entertainment;Movies": [
@@ -1762,11 +1587,20 @@
     ],
     "Culture;Entertainment;Music;News": [
       {
-        "name": "Vinh Long TV 5 (1080p)",
+        "name": "Vinh Long TV 5 (720p)",
         "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%205%20HD.png",
         "group": "Culture;Entertainment;Music;News",
         "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=91"
+        "url": "https://dethich.pw/thvl5/index.m3u8"
+      }
+    ],
+    "Entertainment;Family": [
+      {
+        "name": "YouTV",
+        "logo": "https://i.imgur.com/H8is0Qt.png",
+        "group": "Entertainment;Family",
+        "source": "https://iptv-org.github.io/iptv/countries/vn.m3u",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=31"
       }
     ]
   }
