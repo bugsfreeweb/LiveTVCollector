@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29 10:58:14",
+  "date": "2026-12-30 09:56:37",
   "channels": {
     "Movies": [
       {
@@ -1675,13 +1675,6 @@
         "group": "Undefined",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8"
-      },
-      {
-        "name": "Fast TV (720p)",
-        "logo": "https://us1-prod-images.disco-api.com/2020/7/13/4f26aaf2-a993-480d-9675-0d501fb8d86f.png?bf=0&f=png&p=true&q=85&w=250",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://live-manifest.production-public.tubi.io/live/e7be5ad5-9044-4151-95d4-a9aae10ab0a5/playlist.m3u8"
       },
       {
         "name": "Homeful US (1080p)",
@@ -5166,6 +5159,13 @@
         "url": "http://41.205.93.154/ESPNNEWS/index.m3u8"
       },
       {
+        "name": "Fast TV (720p)",
+        "logo": "https://us1-prod-images.disco-api.com/2020/7/13/4f26aaf2-a993-480d-9675-0d501fb8d86f.png?bf=0&f=png&p=true&q=85&w=250",
+        "group": "Auto",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://live-manifest.production-public.tubi.io/live/e7be5ad5-9044-4151-95d4-a9aae10ab0a5/playlist.m3u8"
+      },
+      {
         "name": "Fierro a Fondo TV (1080p)",
         "logo": "https://pbs.twimg.com/profile_images/1903618079696773120/maQJpd9__400x400.jpg",
         "group": "Auto",
@@ -6103,7 +6103,7 @@
         "url": "http://85.237.89.70:9590/uk-s/Disney-Junior-HD/index.m3u8"
       },
       {
-        "name": "Disney XD (United States) (1080p)",
+        "name": "Disney XD (United States) (720p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
         "group": "Kids",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
@@ -6831,13 +6831,6 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://content.uplynk.com/channel/d1f868588ae5476dadaeff450170a183.m3u8"
-      },
-      {
-        "name": "CBS WANF (1080p) [Geo-blocked]",
-        "logo": "https://i.imgur.com/1yYlLZg.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8"
       },
       {
         "name": "CBS WCBI-TV (720p)",
@@ -8114,13 +8107,6 @@
         "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/kftr/kftr.isml/hls/kftr.m3u8"
       },
       {
-        "name": "UniMas KUVN-DT (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8"
-      },
-      {
         "name": "UniMas Mountain (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png",
         "group": "General",
@@ -8142,13 +8128,6 @@
         "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut.m3u8"
       },
       {
-        "name": "UniMas WXTV-DT (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8"
-      },
-      {
         "name": "Univision (1080p) [Geo-blocked]",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",
         "group": "General",
@@ -8161,6 +8140,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8"
+      },
+      {
+        "name": "Univision KUVN-DT (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8"
       },
       {
         "name": "Univision West (1080p) [Geo-blocked]",
@@ -8182,6 +8168,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "http://168.228.44.241:9997/play/a09d/index.m3u8"
+      },
+      {
+        "name": "Univision WXTV-DT (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8"
       },
       {
         "name": "VBS TV (480p) [Not 24/7]",
@@ -9630,13 +9623,6 @@
         "url": "https://foxsoul-vizio.amagi.tv/playlist.m3u8"
       },
       {
-        "name": "HarPal Geo (360p)",
-        "logo": "https://i.imgur.com/NX3vvAX.png",
-        "group": "Culture",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8"
-      },
-      {
         "name": "Hmong Star TV (720p) [Not 24/7]",
         "logo": "https://i.imgur.com/dRsacao.png",
         "group": "Culture",
@@ -10485,6 +10471,13 @@
         "group": "General;News",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://amg17596-ntdtv-amg17596c1-rakuten-gb-6741.playouts.now.amagi.tv/playlist/amg17596-newtangdynastytelevision-ntdtv-rakutengb/playlist.m3u8"
+      },
+      {
+        "name": "WANF 46.1 (1080p) [Geo-blocked]",
+        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "group": "General;News",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8"
       }
     ],
     "General;Religious": [

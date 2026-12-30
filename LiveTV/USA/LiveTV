@@ -1428,12 +1428,6 @@
     "img": "https://i.imgur.com/Z1QVkqu.png"
   },
   {
-    "name": "Fast TV (720p)",
-    "type": "Undefined",
-    "url": "https://live-manifest.production-public.tubi.io/live/e7be5ad5-9044-4151-95d4-a9aae10ab0a5/playlist.m3u8",
-    "img": "https://us1-prod-images.disco-api.com/2020/7/13/4f26aaf2-a993-480d-9675-0d501fb8d86f.png?bf=0&f=png&p=true&q=85&w=250"
-  },
-  {
     "name": "Homeful US (1080p)",
     "type": "Undefined",
     "url": "https://amg00090-blueantcanada-amg00090c4-samsung-au-819.playouts.now.amagi.tv/playlist/amg00090-blueantfast-homefulworldwide-samsungau/playlist.m3u8",
@@ -4398,6 +4392,12 @@
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_2025.svg/1920px-Discovery_Turbo_2025.svg.png"
   },
   {
+    "name": "Fast TV (720p)",
+    "type": "Auto",
+    "url": "https://live-manifest.production-public.tubi.io/live/e7be5ad5-9044-4151-95d4-a9aae10ab0a5/playlist.m3u8",
+    "img": "https://us1-prod-images.disco-api.com/2020/7/13/4f26aaf2-a993-480d-9675-0d501fb8d86f.png?bf=0&f=png&p=true&q=85&w=250"
+  },
+  {
     "name": "Fierro a Fondo TV (1080p)",
     "type": "Auto",
     "url": "http://45.70.201.81:8000/play/a00x/index.m3u8",
@@ -5196,7 +5196,7 @@
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png"
   },
   {
-    "name": "Disney XD (United States) (1080p)",
+    "name": "Disney XD (United States) (720p)",
     "type": "Kids",
     "url": "http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png"
@@ -5818,12 +5818,6 @@
     "type": "General",
     "url": "https://content.uplynk.com/channel/d1f868588ae5476dadaeff450170a183.m3u8",
     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/KZTV_logo%2C_introduced_in_2021.svg/960px-KZTV_logo%2C_introduced_in_2021.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-    "name": "CBS WANF (1080p) [Geo-blocked]",
-    "type": "General",
-    "url": "https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8",
-    "img": "https://i.imgur.com/1yYlLZg.png"
   },
   {
     "name": "CBS WCBI-TV (720p)",
@@ -6918,12 +6912,6 @@
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png"
   },
   {
-    "name": "UniMas KUVN-DT (1080p)",
-    "type": "General",
-    "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png"
-  },
-  {
     "name": "UniMas Mountain (1080p)",
     "type": "General",
     "url": "http://168.228.44.241:9997/play/a09e/index.m3u8",
@@ -6942,12 +6930,6 @@
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/WFUT-DT_(2021).svg/960px-WFUT-DT_(2021).svg.png"
   },
   {
-    "name": "UniMas WXTV-DT (1080p)",
-    "type": "General",
-    "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png"
-  },
-  {
     "name": "Univision (1080p) [Geo-blocked]",
     "type": "General",
     "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8",
@@ -6957,6 +6939,12 @@
     "name": "Univision KMEX-DT (1080p) [Geo-blocked]",
     "type": "General",
     "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png"
+  },
+  {
+    "name": "Univision KUVN-DT (1080p)",
+    "type": "General",
+    "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png"
   },
   {
@@ -6976,6 +6964,12 @@
     "type": "General",
     "url": "http://168.228.44.241:9997/play/a09d/index.m3u8",
     "img": "https://i.imgur.com/Sr3EoK5.png"
+  },
+  {
+    "name": "Univision WXTV-DT (1080p)",
+    "type": "General",
+    "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png"
   },
   {
     "name": "VBS TV (480p) [Not 24/7]",
@@ -8202,12 +8196,6 @@
     "img": "https://i.imgur.com/YIamDGn.png"
   },
   {
-    "name": "HarPal Geo (360p)",
-    "type": "Culture",
-    "url": "https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8",
-    "img": "https://i.imgur.com/NX3vvAX.png"
-  },
-  {
     "name": "Hmong Star TV (720p) [Not 24/7]",
     "type": "Culture",
     "url": "https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8",
@@ -8914,6 +8902,12 @@
     "type": "General;News",
     "url": "https://amg17596-ntdtv-amg17596c1-rakuten-gb-6741.playouts.now.amagi.tv/playlist/amg17596-newtangdynastytelevision-ntdtv-rakutengb/playlist.m3u8",
     "img": "https://i.imgur.com/26uv1ww.png"
+  },
+  {
+    "name": "WANF 46.1 (1080p) [Geo-blocked]",
+    "type": "General;News",
+    "url": "https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
   },
   {
     "name": "BX Inspire (720p)",
