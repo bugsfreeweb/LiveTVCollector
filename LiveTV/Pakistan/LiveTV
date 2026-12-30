@@ -1,11 +1,5 @@
 [
   {
-    "name": "7 News (720p)",
-    "type": "News",
-    "url": "https://sscsott.com/7news/live/index.m3u8",
-    "img": "https://i.imgur.com/PTl92P5.png"
-  },
-  {
     "name": "24 News HD",
     "type": "News",
     "url": "https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8",
@@ -22,6 +16,12 @@
     "type": "News",
     "url": "https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8",
     "img": "https://i.imgur.com/8I6PWof.png"
+  },
+  {
+    "name": "Aaj News (480p)",
+    "type": "News",
+    "url": "https://live.msnetworks.net/aaj-news/master.m3u8",
+    "img": "https://i.imgur.com/VNGnHYz.png"
   },
   {
     "name": "ABN News (360p)",
@@ -54,16 +54,34 @@
     "img": "https://i.imgur.com/U5BdY2g.png"
   },
   {
+    "name": "City 42 (720p)",
+    "type": "News",
+    "url": "https://live.msnetworks.net/city-42/master.m3u8",
+    "img": "https://i.imgur.com/vcSFetk.png"
+  },
+  {
     "name": "Dunya News (720p)",
     "type": "News",
     "url": "https://live.msnetworks.net/dunya-news/master.m3u8",
     "img": "https://i.imgur.com/1PbtW0y.png"
   },
   {
+    "name": "Express News (480p)",
+    "type": "News",
+    "url": "https://live.msnetworks.net/express-news/master.m3u8",
+    "img": "https://i.imgur.com/2ugiEOt.png"
+  },
+  {
     "name": "Geo News (720p)",
     "type": "News",
     "url": "https://live.msnetworks.net/geo-news/master.m3u8",
     "img": "https://i.imgur.com/Op4EsaB.png"
+  },
+  {
+    "name": "Hum News (720p)",
+    "type": "News",
+    "url": "https://live.msnetworks.net/hum-news/master.m3u8",
+    "img": "https://i.imgur.com/9OroocT.png"
   },
   {
     "name": "KTN News (360p)",
@@ -84,12 +102,6 @@
     "img": "https://mnews.pk/wp-content/uploads/2025/10/mnews-logo-news.png"
   },
   {
-    "name": "Mashriq TV",
-    "type": "News",
-    "url": "https://cdn4.mjunoon.tv:8087/streamtest/108M/chunks.m3u8",
-    "img": "https://i.imgur.com/8pMiqcp.png"
-  },
-  {
     "name": "Neo News (1080p)",
     "type": "News",
     "url": "https://vodzong.mjunoon.tv:8087/streamtest/Neo-110/playlist.m3u8",
@@ -108,6 +120,12 @@
     "img": "https://i.imgur.com/Fpn8VU7.png"
   },
   {
+    "name": "Public News (720p)",
+    "type": "News",
+    "url": "https://live.msnetworks.net/public-tv/master.m3u8",
+    "img": "https://i.imgur.com/q3ij8wO.png"
+  },
+  {
     "name": "Sky News Urdu (720p)",
     "type": "News",
     "url": "https://lbgo.bozztv.com/ssh101/ssh101/skynews/playlist.m3u8",
@@ -120,28 +138,10 @@
     "img": "https://i.imgur.com/yYMh3JJ.png"
   },
   {
-    "name": "8XM",
-    "type": "Music",
-    "url": "https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8",
-    "img": "https://i.imgur.com/KLrfKRn.png"
-  },
-  {
-    "name": "ARY Musik (1080p)",
-    "type": "Music",
-    "url": "https://arymusik.aryzap.com/3fd38b2c62d0c3bbd74aedabb533c03a/6459fa78/v1/01847ac7a4930b8ed5aa6ed04aba/01847ac8f5f70b8ed5aa6ed04abd/main.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/en/b/bb/ARY_Musik_logo.png"
-  },
-  {
-    "name": "Jalwa TV",
-    "type": "Music",
-    "url": "https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8",
-    "img": "https://i.imgur.com/HWb5Iat.png"
-  },
-  {
-    "name": "JooMusic (720p)",
-    "type": "Music",
-    "url": "https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8",
-    "img": "https://i.imgur.com/KHuKQQL.png"
+    "name": "Suno News HD (720p)",
+    "type": "News",
+    "url": "https://live.msnetworks.net/suno-news/master.m3u8",
+    "img": "https://i.imgur.com/FeSntVO.jpg"
   },
   {
     "name": "A Sports (720p)",
@@ -348,9 +348,15 @@
     "img": "https://github.com/fawazahmed0/tiger/raw/master/peace/urdu.jpg"
   },
   {
-    "name": "aurLife HD (614p)",
+    "name": "ARY Digital (720p)",
     "type": "General",
-    "url": "http://124.109.47.101/hls/stream1.m3u8",
+    "url": "https://live.msnetworks.net/ary-digital/master.m3u8",
+    "img": "https://i.imgur.com/TVP7g03.png"
+  },
+  {
+    "name": "aurLife HD (720p)",
+    "type": "General",
+    "url": "https://live.msnetworks.net/aur-life/master.m3u8",
     "img": "https://i.imgur.com/GfWLn3O.jpg"
   },
   {
@@ -384,6 +390,24 @@
     "img": "https://i.imgur.com/CWFI3wg.png"
   },
   {
+    "name": "ARY Musik (1080p)",
+    "type": "Music",
+    "url": "https://arymusik.aryzap.com/3fd38b2c62d0c3bbd74aedabb533c03a/6459fa78/v1/01847ac7a4930b8ed5aa6ed04aba/01847ac8f5f70b8ed5aa6ed04abd/main.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/en/b/bb/ARY_Musik_logo.png"
+  },
+  {
+    "name": "Jalwa TV",
+    "type": "Music",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8",
+    "img": "https://i.imgur.com/HWb5Iat.png"
+  },
+  {
+    "name": "JooMusic (720p)",
+    "type": "Music",
+    "url": "https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8",
+    "img": "https://i.imgur.com/KHuKQQL.png"
+  },
+  {
     "name": "Cartoon Network (Pakistan)",
     "type": "Animation;Kids",
     "url": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8",
@@ -400,6 +424,12 @@
     "type": "Movies",
     "url": "https://s3.ideationtec.live/Filmax/Filmax.m3u8",
     "img": "https://i.imgur.com/eLmdZ6k.png"
+  },
+  {
+    "name": "InPlus Pakistan (720p)",
+    "type": "Movies",
+    "url": "https://live.msnetworks.net/in-plus/master.m3u8",
+    "img": "https://i.imgur.com/z5AOb2n.png"
   },
   {
     "name": "God Stands Kids Club TV",
@@ -424,12 +454,6 @@
     "type": "Kids;Religious",
     "url": "https://online.godstands.tv:5443/WebRTCApp/streams/KidsUrdu.m3u8",
     "img": "https://i.imgur.com/FxDBbpz.jpeg"
-  },
-  {
-    "name": "HarPal Geo (360p)",
-    "type": "Culture",
-    "url": "https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8",
-    "img": "https://i.imgur.com/NX3vvAX.png"
   },
   {
     "name": "Masala TV",
