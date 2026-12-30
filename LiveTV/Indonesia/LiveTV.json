@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29 10:44:04",
+  "date": "2026-12-30 09:33:41",
   "channels": {
     "INDONESIA": [
       {
@@ -1881,6 +1881,13 @@
         "url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5dbfeb961b411c00090b52b3/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel"
       },
       {
+        "name": "Moviesphere Free",
+        "logo": "https://images.samsung.com/is/image/samsung/assets/au/tvs/smart-tv/samsung-tv-plus/all-channels/Moviesphere-Free_SamsungAsset_Logo_1000x1000_C_White.png",
+        "group": "Movies",
+        "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
+        "url": "https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8"
+      },
+      {
         "name": "Douyu TV Movies",
         "logo": "https://i.ibb.co/B4xvBb8/600px-Douyu-TV-logo.png",
         "group": "Movies",
@@ -3467,118 +3474,6 @@
         "group": "Sports",
         "source": "https://raw.githubusercontent.com/denimaung/nontontv/refs/heads/main/playlist.M3U",
         "url": "http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/64b67f0424ade50008a3be17livestitch/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus&profilesFromStream=true"
-      },
-      {
-        "name": "beIN Sports 2",
-        "logo": "https://www.mncvision.id/userfiles/image/channel/channel_310.png",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://103.165.207.108:8000/play/a012/index.m3u8"
-      },
-      {
-        "name": "BEIN Sports 1 HD",
-        "logo": "http://s3.i3ns.net:2052/portal/picon/2023-05/0df06bc563f4f3bf615dc3ea7e55fb8c.png",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd"
-      },
-      {
-        "name": "BEIN Sports 3 HD",
-        "logo": "http://s3.i3ns.net:2052/portal/picon/2023-05/ba5a124ab816d4a371da240396786a62.png",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd"
-      },
-      {
-        "name": "FOX SPORTS PREMIUM",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJRAbMifGeQVKUmLfuyLnDzA-VTEMyGKjAgBz618USDmlaNj2CFtHfUKQ&s=10",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://195.178.110.110/foxsportspremium/index.m3u8"
-      },
-      {
-        "name": "FOX SPORTS",
-        "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/2015_Fox_Sports_1_logo.svg/1280px-2015_Fox_Sports_1_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://195.178.110.110/foxsports/index.m3u8"
-      },
-      {
-        "name": "FOX SPORTS 2",
-        "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/FS2_logo_2015.svg/1280px-FS2_logo_2015.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://195.178.110.110/foxsports2/index.m3u8"
-      },
-      {
-        "name": "FOX SPORTS 3",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbQUJA02Qz9f_92dF__4nZqH0xnnrw7t6zDID0NcPMmQ&s",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://195.178.110.110/foxsports3/index.m3u8"
-      },
-      {
-        "name": "BEIN SPORTS 2",
-        "logo": "https://thumbor.prod.vidiocdn.com/4Gq0GkWs-JKQ0i7xVY6j7Uap14Y=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-e66e44.jpg",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd"
-      },
-      {
-        "name": "BEIN SPORTS EXTRA ID",
-        "logo": "https://images.pluto.tv/channels/5df975e2b27cf5000921c102/featuredImage.jpg",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8"
-      },
-      {
-        "name": "TNT SPORTS",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFLukYBSLHmGfu6GoC68z95_NM9Rnte7bGHEhXfiaqleltngR-hpWh47uv&s=10",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://168.196.127.137:6001/play/a05t/index.m3u8"
-      },
-      {
-        "name": "TYC SPORTS",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFLukYBSLHmGfu6GoC68z95_NM9Rnte7bGHEhXfiaqleltngR-hpWh47uv&s=10",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://45.224.96.220:18000/play/a07y/index.m3u8"
-      },
-      {
-        "name": "DAZN 1",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFLukYBSLHmGfu6GoC68z95_NM9Rnte7bGHEhXfiaqleltngR-hpWh47uv&s=10",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://50.7.120.34:8080/DAZN1/index.m3u8"
-      },
-      {
-        "name": "DAZN 2",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFLukYBSLHmGfu6GoC68z95_NM9Rnte7bGHEhXfiaqleltngR-hpWh47uv&s=10",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://23.237.104.106:8080/DAZN_2/index.m3u8"
-      },
-      {
-        "name": "DAZN 3",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFLukYBSLHmGfu6GoC68z95_NM9Rnte7bGHEhXfiaqleltngR-hpWh47uv&s=10",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://23.237.104.106:8080/DAZN_3/index.m3u8"
-      },
-      {
-        "name": "DAZN 4",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFLukYBSLHmGfu6GoC68z95_NM9Rnte7bGHEhXfiaqleltngR-hpWh47uv&s=10",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://23.237.104.106:8080/DAZN_4/index.m3u8"
-      },
-      {
-        "name": "DAZN 5",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFLukYBSLHmGfu6GoC68z95_NM9Rnte7bGHEhXfiaqleltngR-hpWh47uv&s=10",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://23.237.104.106:8080/DAZN_5/index.m3u8"
       },
       {
         "name": "SpoTV",
@@ -9457,17 +9352,24 @@
       },
       {
         "name": "SUNNA TV (DNS)",
-        "logo": "https://mimipipi22.github.io/logo/religion/sunnatv.jpg",
+        "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687504962_tvchannels_v1.jpg",
         "group": "RELIGI",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h38/index.m3u8?app_type=web&userid=lite&chname=Sunna_TV"
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h38/01.m3u8"
       },
       {
         "name": "AL QURAN KAREEM (DNS)",
-        "logo": "https://mimipipi22.github.io/logo/religion/alqurankareem.jpg",
+        "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687504956_tvchannels_v1.jpg",
         "group": "RELIGI",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h15/index.m3u8?app_type=web&userid=lite&chname=Quran_TV"
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h15/01.m3u8"
+      },
+      {
+        "name": "TV9 (STREAM)",
+        "logo": "https://mimipipi22.github.io/logo/religion/tv9.jpg",
+        "group": "RELIGI",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://5bf7b725107e5.streamlock.net/tv9/tv9/chunklist_w1748930125.m3u8"
       }
     ],
     "Kids": [
@@ -15399,6 +15301,111 @@
         "group": "Premium Movies",
         "source": "https://raw.githubusercontent.com/denimaung/nontontv/refs/heads/main/playlist.M3U",
         "url": "https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Andpictureshd/default/index.mpd"
+      },
+      {
+        "name": "Hits (Vision+)",
+        "logo": "https://www.hitstv.com/assets/hits.png",
+        "group": "Premium Movies",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://dsgtq5sngxkde.cloudfront.net/hits/1024.m3u8"
+      },
+      {
+        "name": "HitsMovies (Vision+)",
+        "logo": "https://static.wikia.nocookie.net/logos/images/1/16/HITS_Movies_logo.png/revision/latest/scale-to-width-down/423?cb=20220323123229&path-prefix=vi",
+        "group": "Premium Movies",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://dsgtq5sngxkde.cloudfront.net/hitsmovies/1024.m3u8"
+      },
+      {
+        "name": "STUDIO UNIVERSAL (Vision+)",
+        "logo": "https://i.imgur.com/484iq4l.jpeg",
+        "group": "Premium Movies",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://dsgtq5sngxkde.cloudfront.net/universal/1024.m3u8"
+      },
+      {
+        "name": "AXN (Vision+)",
+        "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bb/AXN_2011.png/revision/latest?cb=20201126072546",
+        "group": "Premium Movies",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://dsgtq5sngxkde.cloudfront.net/axn/1024.m3u8"
+      },
+      {
+        "name": "Galaxy (Vision+)",
+        "logo": "https://static.wikia.nocookie.net/logos/images/1/19/Galaxy_tv_2020.png/revision/latest/scale-to-width-down/1200?cb=20241026110710&path-prefix=id",
+        "group": "Premium Movies",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://dsgtq5sngxkde.cloudfront.net/galaxy/1024.m3u8"
+      },
+      {
+        "name": "Galaxy Premium (Vision+)",
+        "logo": "https://static.wikia.nocookie.net/logos/images/1/19/Galaxy_tv_2020.png/revision/latest/scale-to-width-down/1200?cb=20241026110710&path-prefix=id",
+        "group": "Premium Movies",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://dsgtq5sngxkde.cloudfront.net/galaxyprem/1024.m3u8"
+      },
+      {
+        "name": "KIX (Vision+)",
+        "logo": "https://static.wikia.nocookie.net/logos/images/2/21/KIX_HD.png/revision/latest?cb=20220216043203&path-prefix=vi",
+        "group": "Premium Movies",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://dsgtq5sngxkde.cloudfront.net/kix/512.m3u8"
+      },
+      {
+        "name": "Thriil (Vision+)",
+        "logo": "https://www.mncvision.id/userfiles/image/channel/thrill_150x150px.jpg",
+        "group": "Premium Movies",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://dsgtq5sngxkde.cloudfront.net/thrill/512.m3u8"
+      },
+      {
+        "name": "Celestial Movies (Vision+)",
+        "logo": "https://alchetron.com/cdn/celestial-movies-bb30cf54-c796-47e1-aa8f-f2b8bdbbf5a-resize-750.png",
+        "group": "Premium Movies",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://dsgtq5sngxkde.cloudfront.net/celestialmovies/512.m3u8"
+      },
+      {
+        "name": "CCM (Vision+)",
+        "logo": "https://www.visionplus.id/images/repository/613/613-LOGO-m.png",
+        "group": "Premium Movies",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://dsgtq5sngxkde.cloudfront.net/celestialclassic/512.m3u8"
+      },
+      {
+        "name": "Cineedge (Vision+)",
+        "logo": "https://www.mncvision.id/userfiles/image/channel/channel_8.png",
+        "group": "Premium Movies",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://dsgtq5sngxkde.cloudfront.net/cineedge/1024.m3u8"
+      },
+      {
+        "name": "ORIGINALS (Vision+)",
+        "logo": "https://www.mncvision.id/userfiles/image/channel/channel_7.png",
+        "group": "Premium Movies",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://dsgtq5sngxkde.cloudfront.net/originals/1024.m3u8"
+      },
+      {
+        "name": "SUPERRIX (Vision+)",
+        "logo": "https://www.mncvision.id/userfiles/image/channel/channel_10.png",
+        "group": "Premium Movies",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://dsgtq5sngxkde.cloudfront.net/superrix/1024.m3u8"
+      },
+      {
+        "name": "Uniquest (Vision+)",
+        "logo": "https://www.mncvision.id/userfiles/image/channel/channel_6.png",
+        "group": "Premium Movies",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://dsgtq5sngxkde.cloudfront.net/uniques/1024.m3u8"
+      },
+      {
+        "name": "Zee Bioskop (Vision+)",
+        "logo": "https://www.mncvision.id/userfiles/image/channel/channel_23.png",
+        "group": "Premium Movies",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://dsgtq5sngxkde.cloudfront.net/zeebioskop/512.m3u8"
       }
     ],
     "MY 🇲🇾": [
@@ -16818,53 +16825,60 @@
         "url": "https://a77aivottepl-a.akamaihd.net/pdx-nitro/live/clients/dash/enc/zuf794yutz/out/v1/ca3534bfe4f148298b36719204d108e0/cenc.mpd"
       },
       {
-        "name": "Kids TV (V+)",
+        "name": "Kids TV",
         "logo": "https://object-streamo.emonaja.com/img/kidstv.png",
         "group": "Kids Channel",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://proxy-v.rctiplus.id/live/web/hapykids/index.m3u8"
+        "url": "https://dsgtq5sngxkde.cloudfront.net/kidstv/index.m3u8"
       },
       {
-        "name": "Mentari TV (V+)",
+        "name": "Mentari TV",
         "logo": "https://object-streamo.emonaja.com/img/mentaritv.png",
         "group": "Kids Channel",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash"
+        "url": "https://dsgtq5sngxkde.cloudfront.net/mentari/index.m3u8"
       },
       {
-        "name": "Nickelodeon (V+)",
-        "logo": "https://www.mncvision.id/userfiles/image/channel/channel_49.png",
+        "name": "CBeebies",
+        "logo": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_180x180_CBeebies_2025_12_03_10_31_32.jpg",
         "group": "Kids Channel",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/1179169"
+        "url": "https://dsgtq5sngxkde.cloudfront.net/cbeebies/index.m3u8"
       },
       {
-        "name": "Nickelodeon Junior (V+)",
+        "name": "Nickelodeon Junior",
         "logo": "https://www.mncvision.id/userfiles/image/channel/channel_37.jpg",
         "group": "Kids Channel",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://proxy-v.rctiplus.id/live/web/nickjr/index.m3u8"
+        "url": "https://dsgtq5sngxkde.cloudfront.net/nickjr/index.m3u8"
       },
       {
-        "name": "Dreamworks HD (V+)",
+        "name": "Nickelodeon",
+        "logo": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_nick.png",
+        "group": "Kids Channel",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://dsgtq5sngxkde.cloudfront.net/nikleodeon/index.m3u8"
+      },
+      {
+        "name": "Dreamworks",
         "logo": "https://www.mncvision.id/userfiles/image/channel/channel_47.png",
         "group": "Kids Channel",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://proxy-v.rctiplus.id/live/web/dreamworks/index.m3u8"
+        "url": "https://dsgtq5sngxkde.cloudfront.net/dreamworks/index.m3u8"
       },
       {
-        "name": "Animax (V+)",
+        "name": "Animax",
         "logo": "https://object-streamo.emonaja.com/img/animax.png",
         "group": "Kids Channel",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://proxy-v.rctiplus.id/live/web/animax/index.m3u8"
+        "url": "https://dsgtq5sngxkde.cloudfront.net/animax/index.m3u8"
       },
       {
         "name": "Zoomoo",
         "logo": "https://www.visionplus.id/images/repository/626/626-LOGO-m.png",
         "group": "Kids Channel",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://proxy-v.rctiplus.id/live/web/zoomoo/index.m3u8"
+        "url": "https://dsgtq5sngxkde.cloudfront.net/zoomoo/index.m3u8"
       }
     ],
     "Mediacorp Singapore": [
@@ -17628,6 +17642,55 @@
         "group": "Uncategorized",
         "source": "https://raw.githubusercontent.com/denimaung/nontontv/refs/heads/main/playlist.M3U",
         "url": "https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8"
+      },
+      {
+        "name": "Sportstars 3 (V+)",
+        "logo": "https://www.mncvision.id/userfiles/image/channel/channel_99.png",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://d2xz2v5wuvgur6.cloudfront.net/out/v1/6f5596513af749c19d0bcdac013dda3c/index.mpd"
+      },
+      {
+        "name": "MotoGP",
+        "logo": "https://upload.wikimedia.org/wikipedia/id/thumb/e/e1/MotoGP_logo_%282024%29.svg.png/500px-MotoGP_logo_%282024%29.svg.png",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd"
+      },
+      {
+        "name": "F1 TV",
+        "logo": "https://logodownload.org/wp-content/uploads/2024/05/f1-tv-logo.png",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://a184aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/5fjow0mrvw/out/v1/f870533ee24b4f3bb98d2afe4b1e1bac/cenc.mpd"
+      },
+      {
+        "name": "FIFA+ US",
+        "logo": "https://static.cdnlogo.com/logos/f/70/fifa_thumb.png",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8"
+      },
+      {
+        "name": "beIN Sports 1",
+        "logo": "https://www.mncvision.id/userfiles/image/channel/channel_309.png",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd"
+      },
+      {
+        "name": "beIN Sports 2",
+        "logo": "https://www.mncvision.id/userfiles/image/channel/channel_310.png",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd"
+      },
+      {
+        "name": "beIN Sports 3",
+        "logo": "https://www.mncvision.id/userfiles/image/channel/channel_311.png",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd"
       }
     ],
     "☆OLAHRAGA☆": [
@@ -19750,116 +19813,95 @@
     ],
     "INDONESIA TV": [
       {
-        "name": "RCTI 1",
+        "name": "RCTI",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rcti.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
         "url": "https://rplus.inisemar.my.id/rcti.m3u8"
       },
       {
-        "name": "MNCTV 2",
+        "name": "MNCTV",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mnctv.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
         "url": "https://rplus.inisemar.my.id/mnctv.m3u8"
       },
       {
-        "name": "GTV 1",
+        "name": "GTV",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/gtv.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
         "url": "https://rplus.inisemar.my.id/gtv.m3u8"
       },
       {
-        "name": "INEWS 2",
+        "name": "INEWS",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/INews.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://linier-inews.rctiplus.id/inews-sdi-avc1_450000=11-mp4a_96000=1.m3u8"
+        "url": "http://qtv.my.id/vision/index.m3u8?id=4"
       },
       {
-        "name": "INEWS 1",
-        "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/INews.png",
-        "group": "INDONESIA TV",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://dsgtq5sngxkde.cloudfront.net/inews/index.m3u8"
-      },
-      {
-        "name": "SCTV 1",
+        "name": "SCTV",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/sctv.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h0217/02.m3u8"
+        "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h0217/02.m3u8"
       },
       {
-        "name": "INDOSIAR 1",
+        "name": "INDOSIAR",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/indosiar.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h0235/02.m3u8"
+        "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h0235/02.m3u8"
       },
       {
-        "name": "TRANS TV 2",
+        "name": "TRANS TV",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/transtv.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34324"
+        "url": "https://bandeltv.xyz/sc1980/2025/Kvision/master/mpd.php/.mpd?id=6"
       },
       {
-        "name": "TRANS 7 2",
+        "name": "TRANS 7",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/trans7.jpg",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34325"
+        "url": "https://bandeltv.xyz/sc1980/2025/Kvision/master/mpd.php/.mpd?id=7"
       },
       {
-        "name": "ANTV 1",
+        "name": "ANTV",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/antv.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
         "url": "https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8"
       },
       {
-        "name": "RTV 1",
+        "name": "RTV",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rtv.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
         "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h10/01.m3u8"
       },
       {
-        "name": "TVONE 1",
+        "name": "TVONE",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/tvone.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
         "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h40/01.m3u8"
       },
       {
-        "name": "METRO TV 2",
-        "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/metrotv.png",
-        "group": "INDONESIA TV",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://edge.medcom.id/live-edge/smil:metro.smil/chunklist_w25391797_b1492000_sleng.m3u8"
-      },
-      {
-        "name": "METRO TV 1",
-        "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/metrotv.png",
-        "group": "INDONESIA TV",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8"
-      },
-      {
-        "name": "MOJI TV 1",
+        "name": "MOJI TV",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/moji.jpg",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
         "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/02.m3u8"
       },
       {
-        "name": "MENTARI TV 2",
+        "name": "MENTARI TV",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mentari.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash"
+        "url": "https://bandeltv.xyz/sc1980/2025/Kvision/master/mpd.php/.mpd?id=20"
       },
       {
         "name": "VTV",
@@ -19869,11 +19911,11 @@
         "url": "https://dsgtq5sngxkde.cloudfront.net/vtv/index.m3u8"
       },
       {
-        "name": "BERITASATU (MAX)",
-        "logo": "https://mimipipi22.github.io/logo/nasional/beritasatu.jpg",
+        "name": "BERITA SATU",
+        "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/berita1.jpg",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h314/S2/mnf.m3u8"
+        "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h314/stream.m3u8"
       },
       {
         "name": "TVRI NASIONAL 1",
@@ -19883,13 +19925,6 @@
         "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8"
       },
       {
-        "name": "TVRI NASIONAL 2",
-        "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/tvri.png",
-        "group": "INDONESIA TV",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng-avc1_1500000=10006-mp4a_96000=20001.m3u8"
-      },
-      {
         "name": "TVRI JATENG",
         "logo": "https://mimipipi22.github.io/logo/nasional/tvriworld.jpg",
         "group": "INDONESIA TV",
@@ -19897,398 +19932,76 @@
         "url": "https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng-avc1_500000=10007-mp4a_64000=20002.m3u8"
       },
       {
-        "name": "JTV (FEED)",
+        "name": "JAKTV",
+        "logo": "https://mimipipi22.github.io/logo/nasional/jaktv.jpg",
+        "group": "INDONESIA TV",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://op-flashcon-digdayasd-1.dens.tv/h/h209/S1/mnf.m3u8"
+      },
+      {
+        "name": "NUSANTARA TV",
+        "logo": "https://mimipipi22.github.io/logo/nasional/nusantaratv.jpg",
+        "group": "INDONESIA TV",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h37/02.m3u8"
+      },
+      {
+        "name": "JTV",
         "logo": "https://mimipipi22.github.io/logo/nasional/jtv.jpg",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8"
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/s/s05/01.m3u8"
       },
       {
-        "name": "group-title=\"INDONESIA TV\", Music Information Channel (720p)",
-        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "name": "tvg-logo=\"https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mic.png\", group-title=\"INDONESIA TV\", Music Information Channel (720p)",
+        "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mic.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
         "url": "https://mic.siar.us/mic/live/mic.m3u8"
       },
       {
-        "name": "THE INDONESIA CHANNEL (FEED)",
+        "name": "BALI TV",
+        "logo": "https://mimipipi22.github.io/logo/nasional/balitv.jpg",
+        "group": "INDONESIA TV",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/s/s15/01.m3u8"
+      },
+      {
+        "name": "GARUDA TV",
+        "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1796786245_tvchannels_v1.jpg",
+        "group": "INDONESIA TV",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/s/s14/01.m3u8"
+      },
+      {
+        "name": "ELSINTA TV",
+        "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501688_tvchannels_v1.jpg",
+        "group": "INDONESIA TV",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://op-flashcon-digdayasd-1.dens.tv/h/h216/S1/mnf.m3u8"
+      },
+      {
+        "name": "THE INDONESIA CHANNEL",
         "logo": "https://www.theindonesiachannel.world/logotic.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221_output_0.m3u8?session=nbyNcn6zyXaUxFnXPYkdhw"
+        "url": "https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221_output_0.m3u8"
       },
       {
-        "name": "JOWO TV (DNS)",
+        "name": "JOWO TV",
         "logo": "https://mimipipi22.github.io/logo/nasional/jowotv.jpg",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h208/index.m3u8"
+        "url": "https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8"
       }
     ],
-    "📂 HIBURAN": [
+    "SPORTS": [
       {
-        "name": "Cinemax",
-        "logo": "https://iptv.lancartech.co.id:443/images/YKMemZJn8ZK3UAp45Xvyj6un5rWGZ2eBiL3OsDHYkeXxKqC2D6nYQGw8o5IpyMpH.png",
-        "group": "📂 HIBURAN",
+        "name": "Fight Sports (V+)",
+        "logo": "https://www.visionplus.id/images/repository/658/658-LOGO-m.png",
+        "group": "SPORTS",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://141.94.193.53/Cinemax_HD/index.m3u8"
-      },
-      {
-        "name": "HBO HD",
-        "logo": "http://s3.i3ns.net:2052/portal/picon/2022-01/0ccfe41056aa7d1274f1fc80abe17ea3.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://141.94.193.53/HBO_HD/index.m3u8"
-      },
-      {
-        "name": "HBO Family HD",
-        "logo": "http://s3.i3ns.net:2052/portal/picon/2022-01/43c918deb93b6cb276bc97bc3316d66a.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://104.248.13.17:7080/play/a05d/index.m3u8"
-      },
-      {
-        "name": "HBO 2",
-        "logo": "https://iili.io/Ju79f8g.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://185.227.34.179:8080/hbo-2-hd/index.m3u8"
-      },
-      {
-        "name": "HBO 3",
-        "logo": "https://iili.io/Ju79f8g.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://185.227.34.179:8080/hbo-3-hd/index.m3u8"
-      },
-      {
-        "name": "4ever Cinema (1080p)",
-        "logo": "https://i.imgur.com/vFOgVbG.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://stream.mcquack.net/258/index.m3u8"
-      },
-      {
-        "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"📂 HIBURAN\",AXN Movies (720p)",
-        "logo": "https://i.imgur.com/tJQckal.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://50.7.120.34:8080/AXN_BLACK/index.m3u8"
-      },
-      {
-        "name": "Boreal (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/KSquHTG.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8"
-      },
-      {
-        "name": "like Gecko) Chrome/152.0.0.0 Safari/537.36\" group-title=\"📂 HIBURAN\",Cine+ Hit",
-        "logo": "https://i.imgur.com/b3FcLU1.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDAvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI3NDUmc3Q9cVZaQ3Vpd2l3UzEwLW1tMzEwMktDZw%3D%3D&master=539"
-      },
-      {
-        "name": "like Gecko) Chrome/152.0.0.0 Safari/537.36\" group-title=\"📂 HIBURAN\",Cine+ Legend",
-        "logo": "https://i.imgur.com/QtOfzSH.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoMzQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI2Mzgmc3Q9RHdRc3AyN2l6V3J1dllqUEZ5aS1yUQ%3D%3D&master=568"
-      },
-      {
-        "name": "Dom kino (576p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://stream.mcquack.net/236/index.m3u8"
-      },
-      {
-        "name": "Dom kino International (576p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv"
-      },
-      {
-        "name": "Dom kino Premium HD (1080p)",
-        "logo": "https://i.imgur.com/rJpQtvK.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://stream.mcquack.net/108/index.m3u8"
-      },
-      {
-        "name": "Dorama (576p)",
-        "logo": "https://i.imgur.com/ZH5LuXU.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv"
-      },
-      {
-        "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"📂 HIBURAN\",Dorama HD (1080p)",
-        "logo": "https://i.imgur.com/ZH5LuXU.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://stream.mcquack.net/412/index.m3u8"
-      },
-      {
-        "name": "EBS Cinema (720p)",
-        "logo": "https://i.imgur.com/fewPTFE.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://rpn.bozztv.com/ebstv/ebscinema/index.m3u8"
-      },
-      {
-        "name": "Epic Bhojpuri Digital (1080p)",
-        "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0032BVJ8.png?lock=720x540",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://cc-8hy4a26pz2uos.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/playlist.m3u8"
-      },
-      {
-        "name": "ETV Cinema HD (1080p)",
-        "logo": "https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://d27zlkxhgwrfgo.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264_cloud_in/index.m3u8"
-      },
-      {
-        "name": "Hallmark Movies & More (1080p)",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/29af70d1-d3ba-4a16-bc4d-bd99e7e7def4/hallmark-movies-and-more_color.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709"
-      },
-      {
-        "name": "IFC (1080p)",
-        "logo": "https://i.imgur.com/bQdkyF9.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://23.237.104.106:8080/USA_IFC/index.m3u8"
-      },
-      {
-        "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"📂 HIBURAN\",Kino 1 (1080p)",
-        "logo": "https://i.imgur.com/FWVxBWI.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://stream.mcquack.net/395/index.m3u8"
-      },
-      {
-        "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"📂 HIBURAN\",Kino 2 (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/uk/3/35/KINO_2_UA.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://stream.mcquack.net/465/index.m3u8"
-      },
-      {
-        "name": "MBC+ Drama (1080p)",
-        "logo": "https://i.imgur.com/lxWdjXG.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8"
-      },
-      {
-        "name": "Mei Ah Movie Channel (1080p)",
-        "logo": "https://i.imgur.com/laGiFM1.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://103.172.187.30:12000/stream/mytv/null-9/master.m3u8"
-      },
-      {
-        "name": "MNX (576p)",
-        "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MNX/images/LOGO_HD/image.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://59.103.38.46:8000/play/a052/index.m3u8"
-      },
-      {
-        "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"📂 HIBURAN\",MovieBox (1080p)",
-        "logo": "https://www.mongolsat.mn/assets/img/channel/909.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://cdn4.skygo.mn/live/disk1/Moviebox/DASH-FTA/Moviebox.mpd"
-      },
-      {
-        "name": "Movies Action (1080p)",
-        "logo": "https://i.imgur.com/NIVhISa.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8"
-      },
-      {
-        "name": "MovieSphere (1080p)",
-        "logo": "https://i.imgur.com/h1ejU90.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8"
-      },
-      {
-        "name": "MovieSphere UK (1080p)",
-        "logo": "https://i.imgur.com/h1ejU90.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8"
-      },
-      {
-        "name": "Persiana Cinema",
-        "logo": "https://i.imgur.com/hgIro9r.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://cinehls.persiana.live/hls/stream.m3u8"
-      },
-      {
-        "name": "Persiana Family",
-        "logo": "https://i.imgur.com/lMZsuWi.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://familyhls.persiana.live/hls/stream.m3u8"
-      },
-      {
-        "name": "Persiana Iranian",
-        "logo": "https://i.imgur.com/vqrrpBi.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://irhls.persiana.live/hls/stream.m3u8"
-      },
-      {
-        "name": "Persiana Korea",
-        "logo": "https://i.imgur.com/si2ZnIA.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://korhls.persiana.live/hls/stream.m3u8"
-      },
-      {
-        "name": "Persiana Latino",
-        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://latinohls.persiana.live/hls/stream.m3u8"
-      },
-      {
-        "name": "Persiana Plus",
-        "logo": "https://i.imgur.com/0xttibX.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://euhls.persiana.live/hls/stream.m3u8"
-      },
-      {
-        "name": "Shokiruyushchee HD (1080p)",
-        "logo": "https://i.imgur.com/UG63hZ0.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://stream.mcquack.net/75/index.m3u8"
-      },
-      {
-        "name": "Star Cinema",
-        "logo": "https://i.imgur.com/5sis895.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8"
-      },
-      {
-        "name": "Star Family (1080p)",
-        "logo": "https://i.imgur.com/eGuGHnZ.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8"
-      },
-      {
-        "name": "Starz Cinema (720p)",
-        "logo": "https://i.imgur.com/ghzzKoT.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://23.237.104.106:8080/USA_STARZ_CINEMA/index.m3u8"
-      },
-      {
-        "name": "TV 21 International (576p)",
-        "logo": "https://ibb.co/BH6CZx3K",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://stream.mcquack.net/152/index.m3u8"
-      },
-      {
-        "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"📂 HIBURAN\",Viasat Kino Romania",
-        "logo": "https://i.imgur.com/io0WAkA.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://flash1.bogulus1.cfd/tivi10/usergenrxs4f7zc.m3u8"
-      },
-      {
-        "name": "like Gecko) Chrome/152.0.0.0 Safari/537.36\" group-title=\"📂 HIBURAN\",Viasat Kino World",
-        "logo": "https://i.imgur.com/GPiE2Rb.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDgvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk5NDcmc3Q9N3ROblpCZy02WTBka1RuekRIZjU0QQ%3D%3D&master=102"
-      },
-      {
-        "name": "like Gecko) Chrome/152.0.0.0 Safari/537.36\" group-title=\"📂 HIBURAN\",Viasat Serial",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Viasat_Serial.svg",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDUvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA2MDExNzAmc3Q9VS12czVHQmhOdF9WQXJ4bHVYVzR2dw%3D%3D&master=599"
-      },
-      {
-        "name": "viju TV1000 (576p)",
-        "logo": "https://i.imgur.com/ZMsyjSr.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://stream.mcquack.net/110/index.m3u8"
-      },
-      {
-        "name": "viju TV1000 action (576p)",
-        "logo": "https://i.imgur.com/TMmyuzh.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://stream.mcquack.net/100/index.m3u8"
-      },
-      {
-        "name": "viju TV1000 russkoe (576p)",
-        "logo": "https://i.imgur.com/Meak2y4.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv"
-      },
-      {
-        "name": "viju+ Megahit HD (1080p)",
-        "logo": "https://i.imgur.com/oIQNddV.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://stream.mcquack.net/200/index.m3u8"
-      },
-      {
-        "name": "viju+ Premiere HD (1080p)",
-        "logo": "https://i.imgur.com/klRvhR5.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://stream.mcquack.net/202/index.m3u8"
-      },
-      {
-        "name": "Xtrema Accion",
-        "logo": "https://i.imgur.com/z5NwizH.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8"
-      },
-      {
-        "name": "Xtrema Cine Clasico",
-        "logo": "https://i.imgur.com/j91M4Yf.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8"
-      },
-      {
-        "name": "Xtrema Terror",
-        "logo": "https://i.imgur.com/FcaTUym.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8"
-      },
-      {
-        "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"📂 HIBURAN\",Yes Movies Action (1080p)",
-        "logo": "https://i.imgur.com/Bgz7p5F.png",
-        "group": "📂 HIBURAN",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://stream.mcquack.net/380/index.m3u8"
+        "url": "https://dsgtq5sngxkde.cloudfront.net/fightsports/index.m3u8"
       }
     ],
     "📌 iNFo ( っ'-')っ": [
@@ -20946,13 +20659,6 @@
         "url": "https://seprai.jasoncreak8.workers.dev/play.mpd?id=19404&type=dash"
       },
       {
-        "name": "Sportstars 3 🔵",
-        "logo": "https://www.visionplus.id/images/repository/652/652-LOGO-m.png",
-        "group": "No SignaL 📺",
-        "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
-        "url": "https://d2xz2v5wuvgur6.cloudfront.net/out/v1/6f5596513af749c19d0bcdac013dda3c/index.mpd"
-      },
-      {
         "name": "Fight Sports 🔵",
         "logo": "https://www.visionplus.id/images/repository/658/658-LOGO-m.png",
         "group": "No SignaL 📺",
@@ -21168,6 +20874,13 @@
         "group": "No SignaL 📺",
         "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
         "url": "https://d6m3sfa7e58z5.cloudfront.net/out/v1/a265695db5cb461095cbfefc02ad793b/index.mpd|referer=https://www.visionplus.id/"
+      },
+      {
+        "name": "BEIN SPORTS EXTRA",
+        "logo": "https://images.pluto.tv/channels/5df975e2b27cf5000921c102/featuredImage.jpg",
+        "group": "No SignaL 📺",
+        "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
+        "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8"
       },
       {
         "name": "beIN Sports 1",
@@ -23162,18 +22875,18 @@
         "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8"
       },
       {
+        "name": "Mentari TV",
+        "logo": "https://i.imgur.com/7gWNch5.png",
+        "group": "Nasional 🇮🇩",
+        "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
+        "url": "https://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash"
+      },
+      {
         "name": "Moji",
         "logo": "https://i.imgur.com/TOKWJqi.png",
         "group": "Nasional 🇮🇩",
         "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
         "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h207/02.m3u8"
-      },
-      {
-        "name": "Nusantara TV",
-        "logo": "https://i.imgur.com/lZO4muM.png",
-        "group": "Nasional 🇮🇩",
-        "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
-        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h37/02.m3u8"
       },
       {
         "name": "Riau TV",
@@ -25811,6 +25524,13 @@
         "group": "Dens TV",
         "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
         "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/index2.m3u8"
+      },
+      {
+        "name": "METRO TV",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5WI1zwFD5QQllmY40Don7HGxohmRCOGkxrPFVBC6trTtyO5cTnPSV4jeH9SeCfw7E3qB5XDtk4fqb9eDZeU7l8q_phqw_p7ezv-jkdwv4cFQPcgqAfDSF4c2wXbMzbSFOHM869h92Jmx_Iw77Akrm_pY9cgqGGIOFYhX9tC19XPRXuN4f-JheICGsNJhj/s700/METRO%20TV.png",
+        "group": "Dens TV",
+        "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8"
       },
       {
         "name": "BTV",
@@ -39401,6 +39121,13 @@
         "url": "https://atemeshield1-voe.sysln.id/live/eds/JTV/mediampd/JTV.mpd"
       },
       {
+        "name": "JTV (FEED)",
+        "logo": "https://mimipipi22.github.io/logo/nasional/jtv.jpg",
+        "group": "TV BackUP",
+        "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
+        "url": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8"
+      },
+      {
         "name": "JAWAPOST TV (FEED)",
         "logo": "https://mimipipi22.github.io/logo/nasional/jawapost.jpg",
         "group": "TV BackUP",
@@ -39448,6 +39175,20 @@
         "group": "TV BackUP",
         "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
         "url": "https://cdnbal1.indihometv.com/atm/DASH/sinpotv/sinpotv-avc1_2500000=7-3277707030000000.mpd"
+      },
+      {
+        "name": "THE INDONESIA CHANNEL (FEED)",
+        "logo": "https://www.theindonesiachannel.world/logotic.png",
+        "group": "TV BackUP",
+        "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
+        "url": "https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221_output_0.m3u8?session=nbyNcn6zyXaUxFnXPYkdhw"
+      },
+      {
+        "name": "JOWO TV (DNS)",
+        "logo": "https://mimipipi22.github.io/logo/nasional/jowotv.jpg",
+        "group": "TV BackUP",
+        "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h208/index.m3u8"
       }
     ],
     "Tilawah Al-Qur'an": [
