@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30 10:44:57",
+  "date": "2026-12-31 10:47:54",
   "channels": {
     "Entertainment": [
       {
@@ -1088,6 +1088,13 @@
         "url": "https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8"
       },
       {
+        "name": "Eurochannel",
+        "logo": "https://i.imgur.com/yXAtmI6.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "http://45.130.161.15:8000/play/a019/index.m3u8"
+      },
+      {
         "name": "Hala London (1080p)",
         "logo": "https://i.imgur.com/bM4VZDH.png",
         "group": "General",
@@ -1151,6 +1158,13 @@
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
         "url": "http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8"
+      },
+      {
+        "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Movies\",Film4 (United Kingdom) (576p) [Geo-blocked]",
+        "logo": "https://i.imgur.com/MTSgoGI.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest_sd.mpd"
       },
       {
         "name": "GREAT! movies (1080p)",
@@ -1325,6 +1339,13 @@
         "group": "Kids",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
         "url": "https://amg01753-amg01753c9-samsung-gb-8005.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeuk-popup-samsunggb/playlist.m3u8"
+      },
+      {
+        "name": "Sky Kids (720p)",
+        "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1147.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8"
       },
       {
         "name": "Teletubbies (720p)",
@@ -1817,6 +1838,22 @@
         "url": "https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8"
       }
     ],
+    "Science": [
+      {
+        "name": "Discovery Science Europe UK (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Discovery_Science_2017_Logo.svg/960px-Discovery_Science_2017_Logo.svg.png",
+        "group": "Science",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "http://85.237.89.70:9590/uk-s/Discovery-Science/index.m3u8"
+      },
+      {
+        "name": "Wonder (1080p)",
+        "logo": "https://i.imgur.com/LquGNbh.png",
+        "group": "Science",
+        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+        "url": "https://lds-wonder-rakuten.amagi.tv/playlist.m3u8"
+      }
+    ],
     "Cooking": [
       {
         "name": "Foodxp (1080p)",
@@ -2020,15 +2057,6 @@
         "group": "Documentary;Outdoor",
         "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
         "url": "https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8"
-      }
-    ],
-    "Science": [
-      {
-        "name": "Wonder (1080p)",
-        "logo": "https://i.imgur.com/LquGNbh.png",
-        "group": "Science",
-        "source": "https://iptv-org.github.io/iptv/countries/uk.m3u",
-        "url": "https://lds-wonder-rakuten.amagi.tv/playlist.m3u8"
       }
     ]
   }
