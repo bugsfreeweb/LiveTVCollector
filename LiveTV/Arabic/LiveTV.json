@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31 11:01:29",
+  "date": "2027-01-01 11:22:49",
   "channels": {
     "General": [
       {
@@ -119,7 +119,7 @@
         "logo": "https://i.imgur.com/GRQTndk.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://m3u8-byte.alwaysdata.net/live/2.m3u8"
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8"
       },
       {
         "name": "Al Shallal TV (1080p)",
@@ -297,13 +297,6 @@
         "url": "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8"
       },
       {
-        "name": "Kurdistan TV (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/mjQptpc.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8"
-      },
-      {
         "name": "Lana TV (1080p)",
         "logo": "https://i.imgur.com/xPoycVY.png",
         "group": "General",
@@ -448,7 +441,7 @@
         "logo": "https://i.imgur.com/N5RB4sp.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8"
+        "url": "https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8"
       },
       {
         "name": "Radio Albalad TV (720p)",
@@ -476,7 +469,7 @@
         "logo": "https://i.imgur.com/9JSQglj.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://m3u8-byte.alwaysdata.net/live/1.m3u8"
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8"
       },
       {
         "name": "Sharjah Radio (1080p)",
@@ -791,11 +784,11 @@
         "url": "https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8"
       },
       {
-        "name": "Al Quran Al Kareem TV (1080p)",
+        "name": "Al Quran Al Kareem TV (720p)",
         "logo": "https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png",
         "group": "Religious",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://m3u8-byte.alwaysdata.net/live/7.m3u8"
+        "url": "http://m.live.net.sa:1935/live/quran/gmswf.m3u8"
       },
       {
         "name": "Al Resalah (1080p) [Geo-blocked]",
@@ -805,11 +798,11 @@
         "url": "https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8"
       },
       {
-        "name": "Al Sunnah Al Nabawiyah TV (1080p)",
+        "name": "Al Sunnah Al Nabawiyah TV (720p)",
         "logo": "https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png",
         "group": "Religious",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://m3u8-byte.alwaysdata.net/live/6.m3u8"
+        "url": "http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8"
       },
       {
         "name": "Al Wilayah (720p)",
@@ -1301,7 +1294,7 @@
         "logo": "https://i.imgur.com/WcRlHQm.png",
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://m3u8-byte.alwaysdata.net/live/4.m3u8"
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8"
       },
       {
         "name": "Al Ghad TV (1080p)",
@@ -1771,6 +1764,13 @@
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
         "url": "https://stream.badinan.xyz/welat/tv/playlist.m3u8"
+      },
+      {
+        "name": "Zagros 24 (1080p)",
+        "logo": "https://zagros24.net/wp-content/uploads/2026/04/ZAGROS24-Pos-scaled.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8"
       }
     ],
     "Movies": [
@@ -1951,34 +1951,6 @@
         "url": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8"
       },
       {
-        "name": "KSA Sports 1 (1080p)",
-        "logo": "https://i.imgur.com/ONKNOAp.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://m3u8-byte.alwaysdata.net/live/9.m3u8"
-      },
-      {
-        "name": "KSA Sports 2 (1080p)",
-        "logo": "https://i.imgur.com/v8ULLqg.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://m3u8-byte.alwaysdata.net/live/10.m3u8"
-      },
-      {
-        "name": "KSA Sports 3 (1080p)",
-        "logo": "https://i.imgur.com/BXfCvez.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://m3u8-byte.alwaysdata.net/live/16.m3u8"
-      },
-      {
-        "name": "KSA Sports 4 (1080p)",
-        "logo": "https://i.imgur.com/TNZEKP6.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://m3u8-byte.alwaysdata.net/live/17.m3u8"
-      },
-      {
         "name": "KTV Sport (1080p)",
         "logo": "https://i.imgur.com/R1hGX1d.png",
         "group": "Sports",
@@ -2020,7 +1992,7 @@
         "logo": "https://i.imgur.com/v6VsFEt.png",
         "group": "Documentary",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8"
+        "url": "https://live-documentary.asharq.com/asharq.m3u8"
       }
     ],
     "Undefined": [
@@ -2366,7 +2338,7 @@
         "logo": "https://i.imgur.com/Czxi7yk.png",
         "group": "Documentary;Education",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8"
+        "url": "https://live-discovery.asharq.com/asharq.m3u8"
       }
     ],
     "Business;News": [
@@ -2382,14 +2354,14 @@
         "logo": "https://i.imgur.com/M6K8cD3.jpeg",
         "group": "Business;News",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8"
+        "url": "https://live-radio.asharq.com/asharq.m3u8"
       },
       {
         "name": "QBC (1080p)",
         "logo": "https://www.qbc.news/_next/static/media/logo.0~2x9wpd284~a.svg",
         "group": "Business;News",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://googlecdn1.alkassdigital.net/livestream/qbc4/main.m3u8"
+        "url": "https://live.kwikmotion.com/qbusinesslive/qbusiness.smil/playlist.m3u8"
       }
     ],
     "Series": [
@@ -2463,50 +2435,6 @@
         "url": "https://hls.dabangasudan.org/hls/stream.m3u8"
       }
     ],
-    "Entertainment": [
-      {
-        "name": "Fujairah TV (720p)",
-        "logo": "https://i.imgur.com/D2tOhbE.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8"
-      },
-      {
-        "name": "Kurdsat (1080p)",
-        "logo": "https://i.imgur.com/UAbSwYA.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8"
-      },
-      {
-        "name": "MBC 4 (1080p)",
-        "logo": "https://i.imgur.com/BcXASJp.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8"
-      },
-      {
-        "name": "MBC Action (1080p)",
-        "logo": "https://i.imgur.com/OWZAghw.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "http://185.9.2.18/chid_378/index.m3u8"
-      },
-      {
-        "name": "MBC Drama (United Arab Emirates) (1080p)",
-        "logo": "https://i.imgur.com/g5PWnqp.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8"
-      },
-      {
-        "name": "Ritmu TV",
-        "logo": "https://play-lh.googleusercontent.com/aO-2614npPjbJny21ljgGDRqfixPUG39uLfXwG-xX6fd2y5sxjp_SR6ty92d9l08yt10",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8"
-      }
-    ],
     "Kids;Religious": [
       {
         "name": "God Stands Kids Club TV Arabic",
@@ -2536,7 +2464,7 @@
         "logo": "https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png",
         "group": "General;Religious",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://m3u8-byte.alwaysdata.net/live/13.m3u8"
+        "url": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8"
       }
     ],
     "Culture;Music;Religious": [
@@ -2612,6 +2540,43 @@
         "url": "https://136044159.r.cdnsun.net/storychannel.m3u8"
       }
     ],
+    "Entertainment": [
+      {
+        "name": "Kurdsat (1080p)",
+        "logo": "https://i.imgur.com/UAbSwYA.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8"
+      },
+      {
+        "name": "MBC 4 (1080p)",
+        "logo": "https://i.imgur.com/BcXASJp.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8"
+      },
+      {
+        "name": "MBC Action (1080p)",
+        "logo": "https://i.imgur.com/OWZAghw.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "http://185.9.2.18/chid_378/index.m3u8"
+      },
+      {
+        "name": "MBC Drama (United Arab Emirates) (1080p)",
+        "logo": "https://i.imgur.com/g5PWnqp.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8"
+      },
+      {
+        "name": "Ritmu TV",
+        "logo": "https://play-lh.googleusercontent.com/aO-2614npPjbJny21ljgGDRqfixPUG39uLfXwG-xX6fd2y5sxjp_SR6ty92d9l08yt10",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+        "url": "https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8"
+      }
+    ],
     "Cooking;Education": [
       {
         "name": "Master Chefs Academy TV (720p)",
@@ -2639,11 +2604,11 @@
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8"
       },
       {
-        "name": "Thikrayat TV (1080p)",
+        "name": "Thikrayat TV (1080p) [Geo-blocked]",
         "logo": "https://i.imgur.com/AKa1X9d.png",
         "group": "Classic",
         "source": "https://iptv-org.github.io/iptv/languages/ara.m3u",
-        "url": "https://m3u8-byte.alwaysdata.net/live/3.m3u8"
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8"
       }
     ],
     "Entertainment;Series": [
