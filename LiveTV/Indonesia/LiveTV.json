@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31 09:44:50",
+  "date": "2027-01-01 10:03:41",
   "channels": {
     "INDONESIA": [
       {
@@ -19764,6 +19764,20 @@
     ],
     "INDONESIA TV": [
       {
+        "name": "INDOSIAR",
+        "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/indosiar.png",
+        "group": "INDONESIA TV",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h0235/02.m3u8"
+      },
+      {
+        "name": "SCTV",
+        "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/sctv.png",
+        "group": "INDONESIA TV",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h0217/02.m3u8"
+      },
+      {
         "name": "RCTI",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rcti.png",
         "group": "INDONESIA TV",
@@ -19792,32 +19806,18 @@
         "url": "http://qtv.my.id/vision/index.m3u8?id=4"
       },
       {
-        "name": "SCTV",
-        "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/sctv.png",
-        "group": "INDONESIA TV",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h0217/02.m3u8"
-      },
-      {
-        "name": "INDOSIAR",
-        "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/indosiar.png",
-        "group": "INDONESIA TV",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h0235/02.m3u8"
-      },
-      {
         "name": "TRANS TV",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/transtv.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://bandeltv.xyz/sc1980/2025/Kvision/master/mpd.php/.mpd?id=6"
+        "url": "https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=6"
       },
       {
         "name": "TRANS 7",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/trans7.jpg",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://bandeltv.xyz/sc1980/2025/Kvision/master/mpd.php/.mpd?id=7"
+        "url": "https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=7"
       },
       {
         "name": "ANTV",
@@ -22833,11 +22833,18 @@
         "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h313/stream.m3u8?app_type=web&userid=lite&chname=BTV"
       },
       {
+        "name": "CNBC Indonesia",
+        "logo": "https://i.imgur.com/XKEJwhD.png",
+        "group": "Nasional 🇮🇩",
+        "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
+        "url": "http://gvisiontv2.channell.my.id/chxy/id/trans.php/.m3u8?ch=cnbc"
+      },
+      {
         "name": "CNN Indonesia",
         "logo": "https://i.imgur.com/lU0ESEv.png",
         "group": "Nasional 🇮🇩",
         "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
-        "url": "https://video.detik.com/livecnn/smil:cnntv.smil/playlist.m3u8"
+        "url": "http://gvisiontv2.channell.my.id/chxy/id/trans.php/.m3u8?ch=cnn"
       },
       {
         "name": "GTV",
@@ -22858,7 +22865,7 @@
         "logo": "https://i.imgur.com/CJajHRL.png",
         "group": "Nasional 🇮🇩",
         "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
-        "url": "https://astatv.karaa.web.id/api/s/1053.m3u8"
+        "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h0235/index.m3u8"
       },
       {
         "name": "iNews",
@@ -22907,7 +22914,7 @@
         "logo": "https://i.imgur.com/8g6gNYB.png",
         "group": "Nasional 🇮🇩",
         "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
-        "url": "https://vidsemar.pages.dev/terraluna3/204.mpd"
+        "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h0217/index.m3u8"
       },
       {
         "name": "SindoNews TV",
@@ -36508,6 +36515,13 @@
         "group": "TV BackUP",
         "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
         "url": "https://live.cnnindonesia.com/livecnbc/smil:cnbctv.smil/playlist.m3u8"
+      },
+      {
+        "name": "CNN INDONESIA",
+        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "group": "TV BackUP",
+        "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
+        "url": "https://video.detik.com/livecnn/smil:cnntv.smil/playlist.m3u8"
       },
       {
         "name": "GARUDA",
