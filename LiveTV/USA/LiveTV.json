@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31 10:06:46",
+  "date": "2027-01-01 10:21:46",
   "channels": {
     "Movies": [
       {
@@ -540,6 +540,13 @@
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://aka-live1050.delivery.roku.com/bf4fff9b-e81f-4dcb-baaf-71b75e091599/t2-origin/out/v1/live.m3u8"
+      },
+      {
+        "name": "Showtime Extreme (720p)",
+        "logo": "https://i.imgur.com/byJNJdm.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://4.30.180.36:8420/showtimeextreme/index.m3u8?token=test"
       },
       {
         "name": "Sony Canal Novelas",
@@ -1908,6 +1915,13 @@
         "url": "https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/chunklist.m3u8"
       },
       {
+        "name": "Taiwan Plus TV (1080p)",
+        "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Taiwan_Plus.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://fastly.live.brightcove.com/6385235869112/ap-northeast-1/6282251407001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWU4OWZvLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjI4MjI1MTQwNzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MjgyMjUxNDA3MDAxIl0sImp0aSI6IjYzODUyMzU4NjkxMTIifQ.4c-V1Ks3nBx9nRljtn5-jCNP_nLuWBbk-pw9BFWZfMQ/playlist-hls.m3u8"
+      },
+      {
         "name": "TAP TV Channel 23 (720p)",
         "logo": "https://i.imgur.com/5mhYHtD.png",
         "group": "Undefined",
@@ -3108,6 +3122,13 @@
         "url": "https://estrella-news-oando.amagi.tv/playlist.m3u8"
       },
       {
+        "name": "FOX 11 Local Los Angeles",
+        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://jmp2.uk/plu-667f2c7b22acab0008b7072b.m3u8"
+      },
+      {
         "name": "Fox News Channel",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png",
         "group": "News",
@@ -3176,6 +3197,20 @@
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://tvsen6.aynaott.com/msnbc/index.m3u8"
+      },
+      {
+        "name": "NBC 4 Los Angeles News (720p)",
+        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://jmp2.uk/plu-65790cda6e4f6a0008768764.m3u8"
+      },
+      {
+        "name": "NBC 5 Chicago News (1080p)",
+        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://nbcu-nbcchicagonews-firetv.amagi.tv/playlist.m3u8"
       },
       {
         "name": "NBC News NOW (1080p)",
@@ -3463,13 +3498,6 @@
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8"
-      },
-      {
-        "name": "WFTS-TV 32.1 (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/2/27/WWAY_logo.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8"
       },
       {
         "name": "WPLG 10.1 (720p)",
@@ -4882,11 +4910,11 @@
         "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-kokibreaking-ono/playlist.m3u8"
       },
       {
-        "name": "Roar WTVF (1080p)",
-        "logo": "https://iili.io/FxYNwOB.md.png",
+        "name": "Screambox TV (1080p)",
+        "logo": "https://i.imgur.com/MghRT59.png",
         "group": "Entertainment",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg01438-amg01438c25-vizio-us-10911.playouts.now.amagi.tv/playlist.m3u8"
+        "url": "https://wurlcineverse.global.transmit.live/hls/678864b20b2848c81efe74be/v1/cinedigm_entertainment_corp_screamboxtv_1/vizio_us/latest/main/hls/playlist.m3u8"
       },
       {
         "name": "Shabakeh 7",
@@ -5975,6 +6003,13 @@
         "url": "http://41.205.93.154/HALLMARK/index.m3u8"
       },
       {
+        "name": "HBO (United States) (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+        "group": "Movies;Series",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://tvsen7.aynascope.net/hbo/index.m3u8"
+      },
+      {
         "name": "HerSphere (1080p) [Geo-blocked]",
         "logo": "https://provider-static.plex.tv/epg/cms/production/3ed082aa-5659-4fd0-8775-22613a65f924/HerSphere_1500x1000_Logo_Dark.png",
         "group": "Movies;Series",
@@ -5994,6 +6029,13 @@
         "group": "Movies;Series",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8"
+      },
+      {
+        "name": "Paramount+ with Showtime (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Paramount%2B_with_Showtime_logo.svg/960px-Paramount%2B_with_Showtime_logo.svg.png",
+        "group": "Movies;Series",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://4.30.180.36:8420/showtime/index.m3u8?token=test"
       },
       {
         "name": "Pluto TV Horror",
@@ -6364,11 +6406,11 @@
     ],
     "General": [
       {
-        "name": "like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246\" group-title=\"General\",ABC (1080p)",
+        "name": "ABC (720p) [Not 24/7]",
         "logo": "https://i.imgur.com/pvXZ8DX.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8"
+        "url": "http://23.237.104.27:8080/USA_ABC/index.m3u8"
       },
       {
         "name": "ABC KAAL (1080p)",
@@ -6425,6 +6467,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://content.uplynk.com/channel/64ca339f04964a5e961c3207a7771bf1.m3u8"
+      },
+      {
+        "name": "ABC KNXV-TV (1080p)",
+        "logo": "https://i.imgur.com/pvXZ8DX.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://amg01438-amg01438c7-vizio-us-10930.playouts.now.amagi.tv/playlist.m3u8"
       },
       {
         "name": "ABC KRGV-TV (720p)",
@@ -6488,6 +6537,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://amg01438-amg01438c1-vizio-us-10865.playouts.now.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "ABC WFTS-TV (1080p)",
+        "logo": "https://i.imgur.com/pvXZ8DX.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8"
       },
       {
         "name": "ABC WFTV (1080p) [Geo-blocked]",
@@ -6805,6 +6861,13 @@
         "url": "https://amg01438-amg01438c32-vizio-us-10898.playouts.now.amagi.tv/playlist.m3u8"
       },
       {
+        "name": "CBS KCTV (1080p) [Geo-blocked]",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://amg00312-amg00312c41-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c41-amgplt0022/playlist.m3u8"
+      },
+      {
         "name": "CBS KIRO-TV (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
         "group": "General",
@@ -6854,6 +6917,13 @@
         "url": "https://amg01438-amg01438c27-vizio-us-10895.playouts.now.amagi.tv/playlist.m3u8"
       },
       {
+        "name": "CBS KWCH-DT (1080p) [Geo-blocked]",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://amg00312-amg00312c39-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c39-amgplt0022/playlist.m3u8"
+      },
+      {
         "name": "CBS KWTV-DT (720p) [Not 24/7]",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
         "group": "General",
@@ -6866,6 +6936,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://content.uplynk.com/channel/d1f868588ae5476dadaeff450170a183.m3u8"
+      },
+      {
+        "name": "CBS WBTV (1080p) [Geo-blocked]",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://amg00312-amg00312c42-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c42-amgplt0022/playlist.m3u8"
       },
       {
         "name": "CBS WCBI-TV (720p)",
@@ -6917,11 +6994,25 @@
         "url": "https://amg00312-amg00312c38-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c38-amgplt0022/playlist.m3u8"
       },
       {
+        "name": "CBS WOIO (1080p) [Geo-blocked]",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://amg00312-amg00312c60-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c60-amgplt0022/playlist.m3u8"
+      },
+      {
         "name": "CBS WTKR (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://amg01438-amg01438c24-vizio-us-10860.playouts.now.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "CBS WTVF (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://amg01438-amg01438c25-vizio-us-10911.playouts.now.amagi.tv/playlist.m3u8"
       },
       {
         "name": "CBS WTVR-TV (1080p)",
@@ -7162,6 +7253,13 @@
         "url": "https://amg00488-foxdigital-amg00488c8-vizio-us-904.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox9minneapoliskmsp-vizious/playlist.m3u8"
       },
       {
+        "name": "Fox KPTV (1080p) [Geo-blocked]",
+        "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://amg00312-amg00312c43-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c43-amgplt0022/playlist.m3u8"
+      },
+      {
         "name": "Fox KRIV (1080p)",
         "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
         "group": "General",
@@ -7195,6 +7293,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://amg00488-foxdigital-fox11losangeleskttv-vizious-a7b8z.amagi.tv/playlist/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8"
+      },
+      {
+        "name": "Fox KTVU (1080p)",
+        "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8"
       },
       {
         "name": "Fox KVVU-TV (1080p) [Geo-blocked]",
@@ -7232,11 +7337,11 @@
         "url": "https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c33-amgplt0022/playlist.m3u8"
       },
       {
-        "name": "Fox West (720p)",
+        "name": "Fox WFLD (1080p) [Geo-blocked]",
         "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "http://stream.cammonitorplus.net/1799/index.m3u8"
+        "url": "https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playlist.m3u8"
       },
       {
         "name": "Fox WFTX-TV (720p)",
@@ -7286,6 +7391,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wnyw-lgus/playlist.m3u8"
+      },
+      {
+        "name": "Fox WOFL (1080p)",
+        "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8"
       },
       {
         "name": "Fox WTTG (1080p)",
@@ -7414,13 +7526,6 @@
         "url": "https://reflect-watchkfon-fontana.cablecast.tv/live-3/live/live.m3u8"
       },
       {
-        "name": "KNXV-TV 61.1 (1080p)",
-        "logo": "https://i.imgur.com/43s7KXt.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg01438-amg01438c7-vizio-us-10930.playouts.now.amagi.tv/playlist.m3u8"
-      },
-      {
         "name": "KOCT Channel 18 (720p)",
         "logo": "https://i.imgur.com/6C71KwP.png",
         "group": "General",
@@ -7512,20 +7617,6 @@
         "url": "https://mdstrm.com/live-stream-playlist/67ed74e8af482ba71d47fd7b.m3u8"
       },
       {
-        "name": "MNT KCTV (1080p) [Geo-blocked]",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/960px-MyNetworkTV_2D_Logo.svg.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg00312-amg00312c41-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c41-amgplt0022/playlist.m3u8"
-      },
-      {
-        "name": "MNT KPTV (1080p) [Geo-blocked]",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/960px-MyNetworkTV_2D_Logo.svg.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg00312-amg00312c43-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c43-amgplt0022/playlist.m3u8"
-      },
-      {
         "name": "MNT WFLD (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/960px-MyNetworkTV_2D_Logo.svg.png",
         "group": "General",
@@ -7582,18 +7673,25 @@
         "url": "https://livestream.telvue.com/natickpegasus2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
       },
       {
-        "name": "NBC (1080p)",
-        "logo": "https://i.imgur.com/nxY84W5.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "http://stream.cammonitorplus.net/1785/index.m3u8"
-      },
-      {
         "name": "NBC KJRH-TV (1080p)",
         "logo": "https://i.imgur.com/nxY84W5.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://amg01438-amg01438c8-vizio-us-10941.playouts.now.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "NBC KNBC",
+        "logo": "https://i.imgur.com/nxY84W5.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/9ec16267-b02f-4553-8ced-eb5609a94412/4.m3u8"
+      },
+      {
+        "name": "NBC KNSD",
+        "logo": "https://i.imgur.com/nxY84W5.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/85a43b7d-9bec-4ab5-85a6-6d4a02b6c733/4.m3u8"
       },
       {
         "name": "NBC KNTV (1080p)",
@@ -7652,13 +7750,6 @@
         "url": "https://d368vp0qqzvkid.cloudfront.net/11603/88889713/hls/master.m3u8?ads.xumo_channelId=88889713a&ads.xumo_ifaType=&ads.xumo_providerId=3820&ads.xumo_providerName=NBCNBOS"
       },
       {
-        "name": "NBC West (720p)",
-        "logo": "https://i.imgur.com/nxY84W5.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "http://stream.cammonitorplus.net/1800/index.m3u8"
-      },
-      {
         "name": "NBC WGBA-TV (1080p)",
         "logo": "https://i.imgur.com/nxY84W5.png",
         "group": "General",
@@ -7708,6 +7799,13 @@
         "url": "https://townnews.g-mana.live/media/e6909128-cd42-4690-8340-4b8a49455666/main.m3u8"
       },
       {
+        "name": "NBC WNBC",
+        "logo": "https://i.imgur.com/nxY84W5.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/29b94913-6f38-4c8e-bc25-5dad02d3276f/4.m3u8"
+      },
+      {
         "name": "NBC WNYT (1080p)",
         "logo": "https://i.imgur.com/nxY84W5.png",
         "group": "General",
@@ -7755,6 +7853,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://d368vp0qqzvkid.cloudfront.net/11603/88889707/hls/master.m3u8?ads.xumo_channelId=88889707a&ads.xumo_ifaType=&ads.xumo_providerId=3832&ads.xumo_providerName=NBCNCT"
+      },
+      {
+        "name": "NBC WWBT (1080p) [Geo-blocked]",
+        "logo": "https://i.imgur.com/nxY84W5.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://amg00312-amg00312c35-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c35-amgplt0022/playlist.m3u8"
       },
       {
         "name": "NCM Main Channel",
@@ -8037,13 +8142,6 @@
         "url": "https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/burbank/G0240_009/playlist.m3u8"
       },
       {
-        "name": "The CW WWBT (1080p) [Geo-blocked]",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/The_CW_2024.svg/960px-The_CW_2024.svg.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg00312-amg00312c35-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c35-amgplt0022/playlist.m3u8"
-      },
-      {
         "name": "The Monterey Channel (720p)",
         "logo": "https://i.imgur.com/400m3ow.png",
         "group": "General",
@@ -8084,6 +8182,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8"
+      },
+      {
+        "name": "TV Daja (1080p)",
+        "logo": "https://dajatv.com/wp-content/uploads/2021/09/logo_daja_2.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://stream1.28tv.online/DajaTVCanal48/index.m3u8"
       },
       {
         "name": "TV Hispanic [Not 24/7]",
@@ -8965,27 +9070,6 @@
         "group": "Weather",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://aka-live1050.delivery.roku.com/2ff50939-341e-4fa8-becf-718769322f14/t2-origin/out/v1/live.m3u8"
-      },
-      {
-        "name": "Fox Weather KTVU (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fox_Weather_logo.svg/960px-Fox_Weather_logo.svg.png",
-        "group": "Weather",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8"
-      },
-      {
-        "name": "Fox Weather WFLD (1080p) [Geo-blocked]",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fox_Weather_logo.svg/960px-Fox_Weather_logo.svg.png",
-        "group": "Weather",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playlist.m3u8"
-      },
-      {
-        "name": "Fox Weather WOFL (1080p)",
-        "logo": "https://i.imgur.com/9zu00TZ.png",
-        "group": "Weather",
-        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8"
       },
       {
         "name": "NorCast Weather (1080p)",
