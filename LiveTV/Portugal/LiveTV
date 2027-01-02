@@ -596,19 +596,19 @@
   {
     "name": "Canal Málaga",
     "type": "TV",
-    "url": "http://canalmalaga-tv-live.flumotion.com/playlist.m3u8",
+    "url": "https://canalmalaga-tv-live.flumotion.com/playlist.m3u8",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CanalMalagaRTV.es.png"
   },
   {
     "name": "ETB 1",
     "type": "TV",
-    "url": "https://multimedia.eitb.eus/live-content/etb1eus-hls/master.m3u8",
+    "url": "https://cdn1.etbon.eus/etb1/index.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ETB1.es.png"
   },
   {
     "name": "ETB 2",
     "type": "TV",
-    "url": "https://multimedia.eitb.eus/live-content/etb2eus-hls/master.m3u8",
+    "url": "https://cdn1.etbon.eus/etb2/index.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ETB2.es.png"
   },
   {
@@ -650,7 +650,7 @@
   {
     "name": "Rai News 24",
     "type": "TV",
-    "url": "http://edge02.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8",
+    "url": "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RaiNews24.it.png"
   },
   {
@@ -714,6 +714,12 @@
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Locomotion.ar.png"
   },
   {
+    "name": "Gulli",
+    "type": "TV",
+    "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/gulli/live.livx/playlist.m3u8",
+    "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Gulli.fr.png"
+  },
+  {
     "name": "On FM Portugal",
     "type": "TV",
     "url": "https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8",
@@ -722,7 +728,7 @@
   {
     "name": "Rádio Sines",
     "type": "TV",
-    "url": "https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8",
+    "url": "https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RadioSines.pt.png"
   },
   {
@@ -800,13 +806,13 @@
   {
     "name": "DeeJay TV",
     "type": "TV",
-    "url": "https://streamcdng5-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8",
+    "url": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/myDeejay.it.png"
   },
   {
     "name": "4Fun.TV",
     "type": "TV",
-    "url": "https://stream.4fun.tv:8888/hls/4f_high/index.m3u8",
+    "url": "https://stream.4fun.tv:8888/hd/4fun.m3u8",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/4fun.pl.png"
   },
   {
@@ -818,7 +824,7 @@
   {
     "name": "Colosal TV",
     "type": "TV",
-    "url": "http://tv.ticosmedia.com:1935/COLOSAL/COLOSAL/playlist.m3u8",
+    "url": "http://tv.ticosmedia.com:1935/COLOSAL/COLOSAL/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ColosalTV.cr.png"
   },
   {
@@ -998,79 +1004,79 @@
   {
     "name": "Rádio RTP Antena 1",
     "type": "Rádios",
-    "url": "https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8",
+    "url": "https://streaming-live.rtp.pt/liveradio/antena180a/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena1.png"
   },
   {
     "name": "Rádio RTP Antena 2",
     "type": "Rádios",
-    "url": "https://streaming-live.rtp.pt/liveradio/antena280a/playlist.m3u8",
+    "url": "https://streaming-live.rtp.pt/liveradio/antena280a/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena2.png"
   },
   {
     "name": "Rádio RTP Antena 3",
     "type": "Rádios",
-    "url": "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8",
+    "url": "https://streaming-live.rtp.pt/liveradio/antena380a/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena3.png"
   },
   {
     "name": "RTP Antena 1 Açores",
     "type": "Rádios",
-    "url": "https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8",
+    "url": "https://streaming-live.rtp.pt/liveradio/antena1acores80a/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Antena1-Açores.png"
   },
   {
     "name": "RTP Antena 1 Madeira",
     "type": "Rádios",
-    "url": "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8",
+    "url": "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Antena1-Madeira.png"
   },
   {
     "name": "RTP Antena 3 Madeira",
     "type": "Rádios",
-    "url": "https://streaming-live.rtp.pt/liveradio/antena3madeira80a/playlist.m3u8",
+    "url": "https://streaming-live.rtp.pt/liveradio/antena3madeira80a/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Antena3-Madeira.png"
   },
   {
     "name": "Rádio RTP Mundo",
     "type": "Rádios",
-    "url": "https://streaming-live.rtp.pt/liveradio/rdpint80a/playlist.m3u8",
+    "url": "https://streaming-live.rtp.pt/liveradio/rdpint80a/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP-Mundo.png"
   },
   {
     "name": "Rádio RTP África",
     "type": "Rádios",
-    "url": "https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8",
+    "url": "https://streaming-live.rtp.pt/liveradio/rdpafrica80a/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP-África.png"
   },
   {
     "name": "Rádio RTP Vida",
     "type": "Rádios",
-    "url": "https://streaming-live.rtp.pt/liveradio/vida80a/playlist.m3u8",
+    "url": "https://streaming-live.rtp.pt/liveradio/vida80a/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena1vida.png"
   },
   {
     "name": "Rádio RTP Lusitânia",
     "type": "Rádios",
-    "url": "https://streaming-live.rtp.pt/liveradio/lusitania80a/playlist.m3u8",
+    "url": "https://streaming-live.rtp.pt/liveradio/lusitania80a/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/radiolusitania.png"
   },
   {
     "name": "Rádio RTP Fado",
     "type": "Rádios",
-    "url": "https://streaming-live.rtp.pt/liveradio/antena1fado80a/playlist.m3u8",
+    "url": "https://streaming-live.rtp.pt/liveradio/antena1fado80a/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena1fado.png"
   },
   {
     "name": "Rádio RTP Jazzin'",
     "type": "Rádios",
-    "url": "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8",
+    "url": "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena2jazzin.png"
   },
   {
     "name": "Rádio RTP Ópera",
     "type": "Rádios",
-    "url": "https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8",
+    "url": "https://streaming-live.rtp.pt/liveradio/antena2opera80a/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena2opera.png"
   },
   {
@@ -1292,7 +1298,7 @@
   {
     "name": "Rádio RTP Zig Zag",
     "type": "Rádios",
-    "url": "https://streaming-live.rtp.pt/liveradio/zigzag80a/playlist.m3u8",
+    "url": "https://streaming-live.rtp.pt/liveradio/zigzag80a/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_RadioZigZag.png"
   },
   {
@@ -1508,1165 +1514,1159 @@
   {
     "name": "Vila Praia de Âncora",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcvilapraiadeancora/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcvilapraiadeancora/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Viana do Castelo | Afife | Arda",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcafife/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcafife/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Viana do Castelo | Cabedelo",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bccabedeloviana/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bccabedeloviana/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Esposende",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcesposende/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcesposende/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Esposende | Foz Do Rio Cávado",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcfarolesposende/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcfarolesposende/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Ofir",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcofir/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcofir/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Apúlia",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcapulia/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcapulia/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Vila do Conde | Caxinas",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bccaxinas/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bccaxinas/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Leça da Palmeira",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/lecadapalmeira/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/lecadapalmeira/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Leça da Palmeira | Panorâmica | Aterro",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcfarolleca/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcfarolleca/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Matosinhos",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/matosinhos/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/matosinhos/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Porto | Homem do Leme",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bchomemdoleme/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bchomemdoleme/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Porto | Carneiro",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bccarneiro/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bccarneiro/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia Canide NORTE | SUL",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bccanidelo/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bccanidelo/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Espinho | Panorâmica",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/espinho/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/espinho/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Espinho | Pico do casino | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcespinhofixa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcespinhofixa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Espinho | Silvalde",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcsilvade/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcsilvade/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Espinho | Silvalde | Estática |",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcsilvadefixa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcsilvadefixa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Esmoriz",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/esmoriz/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/esmoriz/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Furadouro",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/furadouro/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/furadouro/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia da Torreira",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/torreira/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/torreira/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia de São Jacinto | Barra",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcfarolbarra/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcfarolbarra/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia da Barra",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/aveiro/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/aveiro/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Costa Nova (Ílhavo)",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/costanova/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/costanova/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Vagueira | Casablanca",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/vagueiracasablanca/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/vagueiracasablanca/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Vagueira | Labrego",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bclabrego/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bclabrego/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Vagueira | Areão",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcareao/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcareao/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia de Mira",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcmira/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcmira/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia da Tocha",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bctocha/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bctocha/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Murtinheira",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcmurtinheira/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcmurtinheira/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Figueira da Foz | Buarcos | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcbuarcos/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcbuarcos/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Figueira da Foz | Buarcos",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcfigueiradois/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcfigueiradois/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Figueira da Foz | Panorâmica",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/figueiradafoz/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/figueiradafoz/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Figueira da Foz | Cabedelo",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcfigueiracabeledo/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcfigueiracabeledo/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia Osso da Baleia",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/ossodabaleia/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/ossodabaleia/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia do Pedrógão",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/praiapedrogao/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/praiapedrogao/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia da Vieira",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcvieira/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcvieira/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "São Pedro de Moel",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcsaopedromoel/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcsaopedromoel/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Pedra do Ouro",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcpraiaouro/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcpraiaouro/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Paredes da Vitória",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcparedesvitoria/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcparedesvitoria/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Nazaré - Praia do Norte",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/canhaonazare/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/canhaonazare/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Nazaré | Praia do Norte Panorâmica",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/nazareparadonorte/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/nazareparadonorte/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Nazaré | Forte S. Miguel Arcanjo Panorâmica Norte",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcarcanjo1/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcarcanjo1/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Nazaré | Forte S. Miguel Arcanjo Panorâmica",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcarcanjo2/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcarcanjo2/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Nazaré | Forte S. Miguel Arcanjo",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcarcanjo3/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcarcanjo3/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Nazaré | Forte S. Miguel Arcanjo | Baía",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcarcanjopraia/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcarcanjopraia/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Nazaré | Praia da Vila",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/nazarepraiadavila/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/nazarepraiadavila/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Nazaré | Porto de Abrigo",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcportodeabrigo/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcportodeabrigo/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "São Martinho do Porto",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcsaomartinho/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcsaomartinho/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Foz do Arelho",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcfozdoarelho/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcfozdoarelho/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Peniche | Lagide | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bclagidefixa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bclagidefixa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Peniche | Lagide | Cantinho da baía",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/lagide/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/lagide/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Peniche | Cantinho da Baia | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcbalealcantinho/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcbalealcantinho/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Peniche | Baleal | Panorâmica",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcbalealgeral/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcbalealgeral/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Peniche | SuperTubos | Molhe Leste",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/supertubos/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/supertubos/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Peniche | Molhe Leste | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcmolheleste/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcmolheleste/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Peniche | Supertubos | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcsupertubosfixa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcsupertubosfixa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Peniche | Consolação",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcconsolacao/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcconsolacao/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Areia Branca",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcareiabranca/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcareiabranca/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia de Santa Rita",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/vimeiro/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/vimeiro/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Santa Cruz | Navio",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/santacruz/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/santacruz/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Santa Cruz | Praia Azul",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcpraiaazul/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcpraiaazul/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia da Calada",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/praiadacalada/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/praiadacalada/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "São Lourenço",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/saolourenco/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/saolourenco/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Ribeira D´Ilhas",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcmafraribeira/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcmafraribeira/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Ribeira D´Ilhas | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcribeirafixa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcribeirafixa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Ericeira | Reef | Pedra Branca",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/ericeiraspots/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/ericeiraspots/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Matadouro",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/matadouroskatepark/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/matadouroskatepark/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia dos Pescadores",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcpescadores/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcpescadores/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Ericeira | Praia do Sul",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/praiadosulericeira/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/praiadosulericeira/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Foz do Lizandro",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/fozdolizandro/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/fozdolizandro/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "São Julião",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcsaojuliao/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcsaojuliao/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia do Magoito",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcmagoito/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcmagoito/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia das Maçãs",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/praiadasmacas/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/praiadasmacas/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia Pequena",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcpraiapequena/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcpraiapequena/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia Grande | Norte",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/praiagrande/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/praiagrande/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia Grande | Sul",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/praiagrande2/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/praiagrande2/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia da Adraga",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcadraga/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcadraga/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia do Guincho | Norte",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/praiaguinchonorte/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/praiaguinchonorte/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia do Guincho | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcguinchofixa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcguinchofixa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia do Guincho | Sul",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/praiaguinchosul/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/praiaguinchosul/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia da Cresmina",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/crismina/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/crismina/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Baía de Cascais",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/praiadospescadores/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/praiadospescadores/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia da Conceição e Duquesa",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/conceicao/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/conceicao/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia das Moitas",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/moitas/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/moitas/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia das Moitas | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bctamarizfixa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bctamarizfixa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia do Tamariz",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/tamariz/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/tamariz/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "São João do Estoril",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/saojoaodoestoril/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/saojoaodoestoril/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "São Pedro do Estoril",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/saopedroestoria/playlist.m3u8",
-    "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
-  },
-  {
-    "name": "São Pedro do Estoril",
-    "type": "Beachcam",
-    "url": "http://video-auth1.iol.pt:1935/beachcam/saopedroestoria/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/saopedroestoria/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "São Pedro do Estoril | Bico Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcsaopedrofixa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcsaopedrofixa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Bafureira | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcbafureirafixa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcbafureirafixa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia das Avencas",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/praiadasavencas/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/praiadasavencas/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Parede",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/parede/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/parede/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Parede | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcparedefixa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcparedefixa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Carcavelos",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/carcavelos/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/carcavelos/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Carcavelos | Calhau",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/carcavelos2/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/carcavelos2/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Carcavelos | Calhau | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bccarcaveloscalhaufixa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bccarcaveloscalhaufixa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Carcavelos | Norte | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bccarcavelosnortefixa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bccarcavelosnortefixa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia da Torre",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bctorre/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bctorre/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Santo Amaro",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/santoamaro/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/santoamaro/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Santo Amaro | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/santoamarofixa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/santoamarofixa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Paço de Arcos",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/parcos/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/parcos/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Paço de Arcos | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/pacodearcosfixa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/pacodearcosfixa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Costa de Caparica | Praia Norte | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bccostasantoantonio/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bccostasantoantonio/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Costa de Caparica | São João | Cova do Vapor",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bccostasaojoao/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bccostasaojoao/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Costa de Caparica | São João | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bccostasaojoaofixa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bccostasaojoaofixa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Costa de Caparica | Praia do Norte",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/costacaparicasaojoao/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/costacaparicasaojoao/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Costa de Caparica | CDS NORTE | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bccaparicanortefixa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bccaparicanortefixa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Costa de Caparica | CDS NORTE",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/costacaparicacds/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/costacaparicacds/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Costa de Caparica | CDS SUL | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcdrbernard/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcdrbernard/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Costa de Caparica | CDS SUL",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/costacaparicabernard/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/costacaparicabernard/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Costa de Caparica | Tarquínio | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bctarquinho2/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bctarquinho2/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Costa de Caparica | Tarquínio",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bctarquinho/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bctarquinho/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Costa de Caparica | Praia Nova | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcnovapraia/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcnovapraia/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Costa de Caparica | Praia Nova",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bccaparicanovapraia/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bccaparicanovapraia/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Costa de Caparica | Nova Praia",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcbarracuda/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcbarracuda/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Costa de Caparica | Riviera",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/riviera/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/riviera/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Costa de Caparica | Praia da Sereia | Morena",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcwaikiki/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcwaikiki/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Fonte da Telha | Norte",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/fontedatelha/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/fontedatelha/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Fonte da Telha | SUL",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcbambu/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcbambu/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Lagoa de Albufeira",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bclagoaalbufeira/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bclagoaalbufeira/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia do Meco",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcmeco/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcmeco/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia das Bicas",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcpraiadasbicas/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcpraiadasbicas/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia Sesimbra",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/sesimbra/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/sesimbra/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Portinho da Arrábida",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcportinho/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcportinho/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Albarquel",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcalbarquel/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcalbarquel/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Troia",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bctroia/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bctroia/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Comporta",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bccomporta/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bccomporta/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia do Carvalhal",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/carvalhal/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/carvalhal/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Lagoa de Santo André",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcsantoandre/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcsantoandre/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "São Torpes",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/saotorpes/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/saotorpes/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "São Torpes | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcsaotorpes2/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcsaotorpes2/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "V.N.Milfontes | Farol",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcfarol/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcfarol/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "V.N.Milfontes | Franquia",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcfranquia/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcfranquia/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "V.N.Milfontes | Furnas Mar",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/furnasmar/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/furnasmar/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Almograve",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcalmograve/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcalmograve/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Zambujeira do Mar",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/zambujeira/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/zambujeira/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Carvalhal",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bccarvalhalodemira/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bccarvalhalodemira/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Odeceixe",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcodeceixe/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcodeceixe/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia da Amoreira",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcamoreira/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcamoreira/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Monte Clérigo",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcmonteclerigo/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcmonteclerigo/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Arrifana",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/arrifana/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/arrifana/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia do Amado",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcamado/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcamado/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Cordoama",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/cordoama/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/cordoama/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Sagres",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcsagres/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcsagres/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia da Luz",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/luz/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/luz/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Meia Praia",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/meiapraia/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/meiapraia/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Alvor",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/alvor/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/alvor/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Alvor Nascente",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcalvornascente/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcalvornascente/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia do Alemão",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcalemao/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcalemao/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia do Vau",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcvauportimao/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcvauportimao/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Portimão | Praia do Amado",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcamadoportimao/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcamadoportimao/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia da Rocha | Miradouro",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcmiradourorocha/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcmiradourorocha/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia da Rocha Panorâmica",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/praiadarocha/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/praiadarocha/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia da Rocha | Estática",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcrochaportimao/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcrochaportimao/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia da Rocha | Marina",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcrochaportimao2/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcrochaportimao2/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Ferragudo | Praia Grande",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/ferragudo/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/ferragudo/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Carvoeiro",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/carvoeiro/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/carvoeiro/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Senhora da Rocha e Praia Nova",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcigreja/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcigreja/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Armação de Pêra",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/armacaodepera/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/armacaodepera/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia da Galé",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcgale/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcgale/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia do Peneco",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/praiadopeneco/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/praiadopeneco/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia da Falésia",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/vilamoura/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/vilamoura/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Vilamoura",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcloule1/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcloule1/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia Quarteira | Oeste",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcloule2/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcloule2/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia Quarteira | Este",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcloule3/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcloule3/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Faro | Praia de Faro Oeste",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcfaropraia/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcfaropraia/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Faro | Praia de Faro Este",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcfaro/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcfaro/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Faro | Ilha da Culatra",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcfarolfaro/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcfarolfaro/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Alagoa | Altura",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcalagoa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcalagoa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia Verde | Castro Marim",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcpraiaverde/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcpraiaverde/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Porto Santo",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcportosanto/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcportosanto/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Madeira | Praia da Maiata",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcmaiata/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcmaiata/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Madeira | Fajã da Areia",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcfaja/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcfaja/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Madeira | Seixal",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcmadeiraseixal/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcmadeiraseixal/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Madeira | Paul do Mar",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcpauldomar2/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcpauldomar2/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Madeira | Ponta Pequena",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/madeirajardimdomar/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/madeirajardimdomar/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Madeira | Jardim do Mar",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/jardimdomardois/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/jardimdomardois/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Açores - Ribeira Grande",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcribeiragrande/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcribeiragrande/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia das Rocas",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/praiadasrocas/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/praiadasrocas/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia Fluvial do Cabril",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bccabril/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bccabril/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Praia Fluvial Lago Azul",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bclagoazul/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bclagoazul/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Ferreira do Zêzere | Dornes",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcdornes/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcdornes/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Ferreira do Zêzere | Wake Park",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bccableferreira/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bccableferreira/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Ski Clube Quinta Grande",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcquintagrande1/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcquintagrande1/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Lisboa | Belém",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/belem/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/belem/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Lisboa - Cais do Sodré",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/caisdosodre/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/caisdosodre/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Caxias",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/caxias/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/caxias/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Farol do Bugio Norte",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcbugio1/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcbugio1/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Farol do Bugio Sul",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bcbugio2/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bcbugio2/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Viana do Castelo | Wake Park",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/bccabedelocablepark/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/bccabedelocablepark/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Boardriders | Skatepark",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/matadouroskate/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/matadouroskate/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
     "name": "Ria de Aveiro - Murtosa",
     "type": "Beachcam",
-    "url": "https://video-auth1.iol.pt/beachcam/murtosa/playlist.m3u8",
+    "url": "https://video-auth1.iol.pt/beachcam/murtosa/manifest.mpd",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png"
   },
   {
@@ -3158,12 +3158,6 @@
   {
     "name": "Rai News 24",
     "type": "Fallback",
-    "url": "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8",
-    "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RaiNews24.it.png"
-  },
-  {
-    "name": "Rai News 24",
-    "type": "Fallback",
     "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_news_24/live.livx/playlist.m3u8",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RaiNews24.it.png"
   },
@@ -3244,6 +3238,24 @@
     "type": "Fallback",
     "url": "https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8",
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TraceUrban.fr.png"
+  },
+  {
+    "name": "ETB 1",
+    "type": "Fallback",
+    "url": "https://multimedia.eitb.eus/live-content/etb1eus-hls/master.m3u8",
+    "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ETB1.es.png"
+  },
+  {
+    "name": "ETB 2",
+    "type": "Fallback",
+    "url": "https://multimedia.eitb.eus/live-content/etb2eus-hls/master.m3u8",
+    "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ETB2.es.png"
+  },
+  {
+    "name": "Gulli",
+    "type": "Fallback",
+    "url": "http://99.27.51.147:8080/Gulli/index.mpd",
+    "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Gulli.fr.png"
   },
   {
     "name": "RTP 1 (DRM)",
@@ -3484,6 +3496,12 @@
     "type": "General",
     "url": "https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8",
     "img": "https://i.imgur.com/DwziwMY.png"
+  },
+  {
+    "name": "Radio Sines (720p) [Geo-blocked]",
+    "type": "General",
+    "url": "https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8",
+    "img": "https://i.imgur.com/Oe6F1nL.png"
   },
   {
     "name": "RTP 1 (720p) [Not 24/7]",
