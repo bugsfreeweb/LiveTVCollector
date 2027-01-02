@@ -60,7 +60,7 @@
     "img": "https://picserve.netplus.ch/channels/srfinfo.png"
   },
   {
-    "name": "zdf info HD",
+    "name": "INFO HD",
     "type": "news",
     "url": "https://viamotionhsi.netplus.ch/live/eds/zdfinfohd/browser-HLS8/zdfinfohd.m3u8",
     "img": "https://picserve.netplus.ch/channels/zdfinfohd.png"
@@ -216,7 +216,7 @@
     "img": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2023/01/1184/666/LiveNOW-logo-1280x720.jpg"
   },
   {
-    "name": "ARD tagesschau LIVE HD",
+    "name": "ARD tagesschau HD",
     "type": "news",
     "url": "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8",
     "img": "https://pbs.twimg.com/profile_images/469051707729518593/oYFP61lO_400x400.png"
@@ -240,9 +240,9 @@
     "img": "https://pbs.twimg.com/profile_images/2066845853541666817/IZ01FHWj_400x400.jpg"
   },
   {
-    "name": "DW english",
+    "name": "DW NEWS",
     "type": "news",
-    "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
+    "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream04/streamPlaylist.m3u8",
     "img": "https://admin.senderinfo.de/images/960pGD.png"
   },
   {
@@ -690,7 +690,7 @@
     "img": "https://picserve.netplus.ch/channels/mdr.png"
   },
   {
-    "name": "zdf neo HD",
+    "name": "neo HD",
     "type": "generalist",
     "url": "https://viamotionhsi.netplus.ch/live/eds/zdfneohd/browser-HLS8/zdfneohd.m3u8",
     "img": "https://picserve.netplus.ch/channels/zdfneohd.png"
@@ -1200,16 +1200,22 @@
     "img": "https://cdn-i.pr.trt.com.tr/trtportal/17776814_0-0-267-174.png"
   },
   {
-    "name": "MBC HD",
+    "name": "mbc HD",
     "type": "generalist",
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8",
     "img": "https://i.imgur.com/CiA3plN.png"
   },
   {
-    "name": "TV Tunisienne",
+    "name": "Watania 1",
     "type": "generalist",
-    "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist_w1580226866_DVR.m3u8",
-    "img": "https://pbs.twimg.com/profile_images/1142004165792751616/WpYzO0ZW_400x400.jpg"
+    "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8",
+    "img": "https://api.wataniaplus.tunisiatv.tn/uploads/program/cover-hqW3crpt.jpg"
+  },
+  {
+    "name": "Watania 2",
+    "type": "generalist",
+    "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8",
+    "img": "https://api.wataniaplus.tunisiatv.tn/uploads/program/cover-FIrqWK7n.jpg"
   },
   {
     "name": "TF1 CH HD",
@@ -1506,7 +1512,7 @@
     "img": "https://picserve.netplus.ch/channels/superrtl.png"
   },
   {
-    "name": "KIKA HD",
+    "name": "KiKA HD",
     "type": "kids",
     "url": "https://viamotionhsi.netplus.ch/live/eds/kikahd/browser-HLS8/kikahd.m3u8",
     "img": "https://picserve.netplus.ch/channels/kikahd.png"
@@ -2238,7 +2244,7 @@
     "img": "https://pbs.twimg.com/profile_images/1052852663749099520/qxy4hmiU_400x400.jpg"
   },
   {
-    "name": "MTV Lebanon",
+    "name": "mtv Lebanon",
     "type": "lifestyle",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8",
     "img": "https://pbs.twimg.com/profile_images/1486976555146518528/MjGtgcm-_400x400.png"
@@ -2432,7 +2438,7 @@
   {
     "name": "RTL102.5 HD",
     "type": "music",
-    "url": "https://live02-seg.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/index.m3u8",
+    "url": "https://streamcdng20-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/chunklist.m3u8",
     "img": "https://pbs.twimg.com/profile_images/1430098129702080512/nFxExVNB_400x400.jpg"
   },
   {
@@ -2464,6 +2470,12 @@
     "type": "music",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8",
     "img": "https://pbs.twimg.com/profile_images/1008663978002845696/ElCyn_w6_400x400.jpg"
+  },
+  {
+    "name": "Radio 105 TV",
+    "type": "music",
+    "url": "https://live02-seg.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/index.m3u8",
+    "img": "https://pbs.twimg.com/profile_images/1300362665840254976/Qpeo6I1T_400x400.jpg"
   },
   {
     "name": "kto HD",

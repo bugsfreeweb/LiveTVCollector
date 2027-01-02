@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01 11:14:13",
+  "date": "2027-01-02 10:39:57",
   "channels": {
     "news": [
       {
@@ -73,7 +73,7 @@
         "url": "https://viamotionhsi.netplus.ch/live/eds/srfinfo/browser-HLS8/srfinfo.m3u8"
       },
       {
-        "name": "zdf info HD",
+        "name": "INFO HD",
         "logo": "https://picserve.netplus.ch/channels/zdfinfohd.png",
         "group": "news",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
@@ -255,7 +255,7 @@
         "url": "https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8"
       },
       {
-        "name": "ARD tagesschau LIVE HD",
+        "name": "ARD tagesschau HD",
         "logo": "https://pbs.twimg.com/profile_images/469051707729518593/oYFP61lO_400x400.png",
         "group": "news",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
@@ -283,11 +283,11 @@
         "url": "https://edge16.vedge.infomaniak.com/livecast/ik:espacetv/chunklist.m3u8"
       },
       {
-        "name": "DW english",
+        "name": "DW NEWS",
         "logo": "https://admin.senderinfo.de/images/960pGD.png",
         "group": "news",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8"
+        "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream04/streamPlaylist.m3u8"
       },
       {
         "name": "GBN BRITAIN'S NEWS CHANNEL HD",
@@ -810,7 +810,7 @@
         "url": "https://viamotionhsi.netplus.ch/live/eds/mdr/browser-HLS8/mdr.m3u8"
       },
       {
-        "name": "zdf neo HD",
+        "name": "neo HD",
         "logo": "https://picserve.netplus.ch/channels/zdfneohd.png",
         "group": "generalist",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
@@ -1405,18 +1405,25 @@
         "url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8"
       },
       {
-        "name": "MBC HD",
+        "name": "mbc HD",
         "logo": "https://i.imgur.com/CiA3plN.png",
         "group": "generalist",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8"
       },
       {
-        "name": "TV Tunisienne",
-        "logo": "https://pbs.twimg.com/profile_images/1142004165792751616/WpYzO0ZW_400x400.jpg",
+        "name": "Watania 1",
+        "logo": "https://api.wataniaplus.tunisiatv.tn/uploads/program/cover-hqW3crpt.jpg",
         "group": "generalist",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist_w1580226866_DVR.m3u8"
+        "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8"
+      },
+      {
+        "name": "Watania 2",
+        "logo": "https://api.wataniaplus.tunisiatv.tn/uploads/program/cover-FIrqWK7n.jpg",
+        "group": "generalist",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8"
       },
       {
         "name": "TF1 CH HD",
@@ -1766,7 +1773,7 @@
         "url": "https://viamotionhsi.netplus.ch/live/eds/superrtl/browser-HLS8/superrtl.m3u8"
       },
       {
-        "name": "KIKA HD",
+        "name": "KiKA HD",
         "logo": "https://picserve.netplus.ch/channels/kikahd.png",
         "group": "kids",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
@@ -2630,7 +2637,7 @@
         "url": "https://sy.wns.live/hls/stream.m3u8"
       },
       {
-        "name": "MTV Lebanon",
+        "name": "mtv Lebanon",
         "logo": "https://pbs.twimg.com/profile_images/1486976555146518528/MjGtgcm-_400x400.png",
         "group": "lifestyle",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
@@ -2860,7 +2867,7 @@
         "logo": "https://pbs.twimg.com/profile_images/1430098129702080512/nFxExVNB_400x400.jpg",
         "group": "music",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://live02-seg.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/index.m3u8"
+        "url": "https://streamcdng20-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/chunklist.m3u8"
       },
       {
         "name": "M6music",
@@ -2896,6 +2903,13 @@
         "group": "music",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8"
+      },
+      {
+        "name": "Radio 105 TV",
+        "logo": "https://pbs.twimg.com/profile_images/1300362665840254976/Qpeo6I1T_400x400.jpg",
+        "group": "music",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "https://live02-seg.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/index.m3u8"
       }
     ],
     "religion": [

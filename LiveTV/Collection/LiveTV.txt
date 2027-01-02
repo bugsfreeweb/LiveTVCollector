@@ -362,7 +362,7 @@ URL: https://viamotionhsi.netplus.ch/live/eds/mdr/browser-HLS8/mdr.m3u8
 Logo: https://picserve.netplus.ch/channels/mdr.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
-Name: zdf neo HD
+Name: neo HD
 URL: https://viamotionhsi.netplus.ch/live/eds/zdfneohd/browser-HLS8/zdfneohd.m3u8
 Logo: https://picserve.netplus.ch/channels/zdfneohd.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
@@ -787,14 +787,19 @@ URL: https://tv-trtturk.medya.trt.com.tr/master.m3u8
 Logo: https://cdn-i.pr.trt.com.tr/trtportal/17776814_0-0-267-174.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
-Name: MBC HD
+Name: mbc HD
 URL: https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
 Logo: https://i.imgur.com/CiA3plN.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
-Name: TV Tunisienne
-URL: https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist_w1580226866_DVR.m3u8
-Logo: https://pbs.twimg.com/profile_images/1142004165792751616/WpYzO0ZW_400x400.jpg
+Name: Watania 1
+URL: https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
+Logo: https://api.wataniaplus.tunisiatv.tn/uploads/program/cover-hqW3crpt.jpg
+Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
+--------------------------------------------------
+Name: Watania 2
+URL: https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8
+Logo: https://api.wataniaplus.tunisiatv.tn/uploads/program/cover-FIrqWK7n.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: TF1 CH HD
@@ -874,7 +879,7 @@ URL: https://viamotionhsi.netplus.ch/live/eds/superrtl/browser-HLS8/superrtl.m3u
 Logo: https://picserve.netplus.ch/channels/superrtl.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
-Name: KIKA HD
+Name: KiKA HD
 URL: https://viamotionhsi.netplus.ch/live/eds/kikahd/browser-HLS8/kikahd.m3u8
 Logo: https://picserve.netplus.ch/channels/kikahd.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
@@ -1076,7 +1081,7 @@ URL: https://sy.wns.live/hls/stream.m3u8
 Logo: https://pbs.twimg.com/profile_images/1052852663749099520/qxy4hmiU_400x400.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
-Name: MTV Lebanon
+Name: mtv Lebanon
 URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8
 Logo: https://pbs.twimg.com/profile_images/1486976555146518528/MjGtgcm-_400x400.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
@@ -1376,7 +1381,7 @@ Logo: https://www.radioitalia.it/images/logo-radioitalia-200.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: RTL102.5 HD
-URL: https://live02-seg.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/index.m3u8
+URL: https://streamcdng20-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/chunklist.m3u8
 Logo: https://pbs.twimg.com/profile_images/1430098129702080512/nFxExVNB_400x400.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
@@ -1403,6 +1408,11 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 Name: Rotana music
 URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8
 Logo: https://pbs.twimg.com/profile_images/1008663978002845696/ElCyn_w6_400x400.jpg
+Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
+--------------------------------------------------
+Name: Radio 105 TV
+URL: https://live02-seg.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/index.m3u8
+Logo: https://pbs.twimg.com/profile_images/1300362665840254976/Qpeo6I1T_400x400.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 
@@ -1457,7 +1467,7 @@ URL: https://viamotionhsi.netplus.ch/live/eds/srfinfo/browser-HLS8/srfinfo.m3u8
 Logo: https://picserve.netplus.ch/channels/srfinfo.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
-Name: zdf info HD
+Name: INFO HD
 URL: https://viamotionhsi.netplus.ch/live/eds/zdfinfohd/browser-HLS8/zdfinfohd.m3u8
 Logo: https://picserve.netplus.ch/channels/zdfinfohd.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
@@ -1587,7 +1597,7 @@ URL: https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
 Logo: https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2023/01/1184/666/LiveNOW-logo-1280x720.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
-Name: ARD tagesschau LIVE HD
+Name: ARD tagesschau HD
 URL: https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 Logo: https://pbs.twimg.com/profile_images/469051707729518593/oYFP61lO_400x400.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
@@ -1607,8 +1617,8 @@ URL: https://edge16.vedge.infomaniak.com/livecast/ik:espacetv/chunklist.m3u8
 Logo: https://pbs.twimg.com/profile_images/2066845853541666817/IZ01FHWj_400x400.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
-Name: DW english
-URL: https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+Name: DW NEWS
+URL: https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream04/streamPlaylist.m3u8
 Logo: https://admin.senderinfo.de/images/960pGD.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
